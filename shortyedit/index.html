@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortyedit</title>
+<style>
+  :root {
+    --bg: #f5f5f7; --panel: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+    --border: #d2d2d7; --accent: #e0245e; --accent-text: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111114; --panel: #1c1c21; --text: #f2f2f5; --muted: #9a9aa3;
+            --border: #33333b; --accent: #ff4f81; --accent-text: #ffffff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         background: var(--bg); color: var(--text); }
+  header { padding: 16px; border-bottom: 1px solid var(--border); display: flex;
+           align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 22px; }
+  header span { color: var(--muted); font-size: 14px; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; padding: 16px; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+  .stage { background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+           padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  canvas { max-width: 100%; max-height: 70vh; background: #000; border-radius: 8px; }
+  .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+           padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+  .panel h2 { margin: 4px 0 0; font-size: 13px; text-transform: uppercase; letter-spacing: .05em;
+              color: var(--muted); }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+  label small { color: var(--muted); }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  input[type=text], select { padding: 8px; border: 1px solid var(--border); border-radius: 8px;
+                             background: var(--bg); color: var(--text); font-size: 14px; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  button { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border);
+           background: var(--bg); color: var(--text); font-size: 14px; cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  .drop { border: 2px dashed var(--border); border-radius: 12px; padding: 24px; text-align: center;
+          color: var(--muted); width: 100%; cursor: pointer; }
+  .drop.over { border-color: var(--accent); color: var(--text); }
+  #status { font-size: 13px; color: var(--muted); min-height: 1.2em; }
+  progress { width: 100%; accent-color: var(--accent); }
+  video { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Shortyedit</h1>
+  <span>Éditeur de vidéos courtes (Shorts, Reels, TikTok), directement dans le navigateur</span>
+</header>
+
+<main>
+  <section class="stage">
+    <div class="drop" id="drop">Glissez une vidéo ici ou <u>cliquez pour en choisir une</u></div>
+    <input type="file" id="file" accept="video/*" hidden>
+    <canvas id="canvas" width="720" height="1280"></canvas>
+    <div class="row">
+      <button id="play" disabled>▶ Lire</button>
+      <button id="toStart" disabled>⏮ Début</button>
+      <span id="time">0:00 / 0:00</span>
+    </div>
+    <progress id="progress" value="0" max="1" hidden></progress>
+    <div id="status"></div>
+  </section>
+
+  <aside class="panel">
+    <h2>Format</h2>
+    <label>Rapport d'aspect
+      <select id="ratio">
+        <option value="9:16" selected>9:16 — Shorts / Reels / TikTok</option>
+        <option value="1:1">1:1 — Carré</option>
+        <option value="4:5">4:5 — Portrait Instagram</option>
+        <option value="16:9">16:9 — Paysage</option>
+      </select>
+    </label>
+
+    <h2>Découpage</h2>
+    <label>Début : <b id="startVal">0.0 s</b>
+      <input type="range" id="start" min="0" max="0" step="0.1" value="0">
+    </label>
+    <label>Fin : <b id="endVal">0.0 s</b>
+      <input type="range" id="end" min="0" max="0" step="0.1" value="0">
+    </label>
+    <label>Vitesse
+      <select id="speed">
+        <option value="0.5">0,5×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.5">1,5×</option>
+        <option value="2">2×</option>
+      </select>
+    </label>
+
+    <h2>Recadrage</h2>
+    <label>Zoom <small>(1 = remplit le cadre)</small>
+      <input type="range" id="zoom" min="1" max="3" step="0.01" value="1">
+    </label>
+    <label>Position horizontale
+      <input type="range" id="panX" min="-1" max="1" step="0.01" value="0">
+    </label>
+    <label>Position verticale
+      <input type="range" id="panY" min="-1" max="1" step="0.01" value="0">
+    </label>
+
+    <h2>Texte</h2>
+    <label>Titre
+      <input type="text" id="text" placeholder="Votre texte…">
+    </label>
+    <div class="row">
+      <label style="flex:1">Position
+        <select id="textPos">
+          <option value="top">Haut</option>
+          <option value="middle">Milieu</option>
+          <option value="bottom" selected>Bas</option>
+        </select>
+      </label>
+      <label>Couleur
+        <input type="color" id="textColor" value="#ffffff">
+      </label>
+    </div>
+    <label>Taille
+      <input type="range" id="textSize" min="24" max="140" step="1" value="64">
+    </label>
+
+    <h2>Export</h2>
+    <button class="primary" id="export" disabled>Exporter la vidéo</button>
+    <small style="color:var(--muted)">L'export lit le passage choisi en temps réel et produit un fichier WebM (ou MP4 si votre navigateur le permet).</small>
+  </aside>
+</main>
+
+<video id="video" playsinline preload="auto"></video>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const video = $('video'), canvas = $('canvas'), ctx = canvas.getContext('2d');
+  const ui = ['play', 'toStart', 'export'].map($);
+  const state = { loaded: false, exporting: false, audioCtx: null, audioDest: null };
+
+  const RATIOS = { '9:16': [720, 1280], '1:1': [1080, 1080], '4:5': [864, 1080], '16:9': [1280, 720] };
+
+  const fmt = s => { s = Math.max(0, s || 0); return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0'); };
+  const status = msg => { $('status').textContent = msg; };
+  const val = id => parseFloat($(id).value);
+
+  // ---------- Chargement ----------
+  const drop = $('drop');
+  drop.onclick = () => $('file').click();
+  $('file').onchange = e => e.target.files[0] && load(e.target.files[0]);
+  drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
+  drop.ondragleave = () => drop.classList.remove('over');
+  drop.ondrop = e => {
+    e.preventDefault(); drop.classList.remove('over');
+    const f = e.dataTransfer.files[0];
+    if (f && f.type.startsWith('video/')) load(f); else status('Ce fichier n\'est pas une vidéo.');
+  };
+
+  function load(file) {
+    if (video.src) URL.revokeObjectURL(video.src);
+    video.src = URL.createObjectURL(file);
+    drop.textContent = '🎬 ' + file.name + ' — cliquez pour changer';
+    status('Chargement…');
+  }
+
+  video.onloadedmetadata = () => {
+    const d = video.duration;
+    for (const id of ['start', 'end']) $(id).max = d.toFixed(1);
+    $('start').value = 0;
+    $('end').value = Math.min(d, 60).toFixed(1); // 60 s max par défaut, format court
+    state.loaded = true;
+    ui.forEach(b => b.disabled = false);
+    updateLabels();
+    video.currentTime = 0;
+    status(`Vidéo chargée : ${video.videoWidth}×${video.videoHeight}, ${d.toFixed(1)} s`);
+  };
+  video.onerror = () => status('Impossible de lire cette vidéo dans ce navigateur.');
+
+  // ---------- Réglages ----------
+  function updateLabels() {
+    let s = val('start'), e = val('end');
+    if (e <= s) { e = Math.min(s + 0.1, video.duration || s + 0.1); $('end').value = e; }
+    $('startVal').textContent = s.toFixed(1) + ' s';
+    $('endVal').textContent = e.toFixed(1) + ' s (durée ' + ((e - s) / val('speed')).toFixed(1) + ' s)';
+  }
+  $('start').oninput = () => { updateLabels(); if (state.loaded) video.currentTime = val('start'); };
+  $('end').oninput = () => { updateLabels(); if (state.loaded) video.currentTime = val('end'); };
+  $('speed').onchange = () => { video.playbackRate = val('speed'); updateLabels(); };
+  $('ratio').onchange = () => { [canvas.width, canvas.height] = RATIOS[$('ratio').value]; };
+
+  // ---------- Rendu ----------
+  function draw() {
+    const W = canvas.width, H = canvas.height;
+    ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+    if (state.loaded && video.videoWidth) {
+      const vw = video.videoWidth, vh = video.videoHeight;
+      const scale = Math.max(W / vw, H / vh) * val('zoom');
+      const dw = vw * scale, dh = vh * scale;
+      const x = (W - dw) / 2 + val('panX') * (dw - W) / 2;
+      const y = (H - dh) / 2 + val('panY') * (dh - H) / 2;
+      ctx.drawImage(video, x, y, dw, dh);
+    }
+    drawText(W, H);
+  }
+
+  function drawText(W, H) {
+    const txt = $('text').value.trim();
+    if (!txt) return;
+    const size = val('textSize') * (W / 720);
+    ctx.font = `800 ${size}px system-ui, -apple-system, Segoe UI, Roboto, sans-serif`;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const lines = wrap(txt, W * 0.86);
+    const lh = size * 1.15, total = lh * lines.length;
+    const pos = $('textPos').value;
+    let y0 = pos === 'top' ? H * 0.12 : pos === 'middle' ? H / 2 - total / 2 + lh / 2 : H * 0.85 - total + lh;
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = size * 0.14;
+    ctx.strokeStyle = 'rgba(0,0,0,.85)';
+    ctx.fillStyle = $('textColor').value;
+    lines.forEach((l, i) => {
+      ctx.strokeText(l, W / 2, y0 + i * lh);
+      ctx.fillText(l, W / 2, y0 + i * lh);
+    });
+  }
+
+  function wrap(text, maxW) {
+    const out = [];
+    for (const para of text.split('\n')) {
+      let line = '';
+      for (const w of para.split(/\s+/)) {
+        const t = line ? line + ' ' + w : w;
+        if (ctx.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t;
+      }
+      out.push(line);
+    }
+    return out;
+  }
+
+  function loop() {
+    if (state.loaded && !video.paused && video.currentTime >= val('end')) {
+      if (state.exporting) finishExport();
+      else { video.pause(); video.currentTime = val('start'); }
+    }
+    draw();
+    $('time').textContent = fmt(video.currentTime) + ' / ' + fmt(video.duration);
+    if (state.exporting) $('progress').value = (video.currentTime - val('start')) / (val('end') - val('start'));
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  // ---------- Lecture ----------
+  $('play').onclick = () => {
+    if (video.paused) {
+      if (video.currentTime < val('start') || video.currentTime >= val('end')) video.currentTime = val('start');
+      video.playbackRate = val('speed');
+      video.play();
+    } else video.pause();
+  };
+  video.onplay = () => $('play').textContent = '⏸ Pause';
+  video.onpause = () => $('play').textContent = '▶ Lire';
+  $('toStart').onclick = () => { video.pause(); video.currentTime = val('start'); };
+
+  // ---------- Export ----------
+  let recorder, chunks;
+
+  function pickMime() {
+    const types = ['video/mp4;codecs=avc1,mp4a', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+    return types.find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
+  }
+
+  $('export').onclick = async () => {
+    if (!window.MediaRecorder) { status('Votre navigateur ne permet pas l\'export vidéo.'); return; }
+    const stream = canvas.captureStream(30);
+    try {
+      if (!state.audioCtx) {
+        state.audioCtx = new AudioContext();
+        const src = state.audioCtx.createMediaElementSource(video);
+        state.audioDest = state.audioCtx.createMediaStreamDestination();
+        src.connect(state.audioDest);
+        src.connect(state.audioCtx.destination);
+      }
+      await state.audioCtx.resume();
+      state.audioDest.stream.getAudioTracks().forEach(t => stream.addTrack(t));
+    } catch (e) { console.warn('Audio non disponible', e); }
+
+    const mime = pickMime();
+    chunks = [];
+    recorder = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 6e6 } : undefined);
+    recorder.ondataavailable = e => e.data.size && chunks.push(e.data);
+    recorder.onstop = () => {
+      const type = recorder.mimeType || 'video/webm';
+      const blob = new Blob(chunks, { type });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'shortyedit-' + Date.now() + (type.includes('mp4') ? '.mp4' : '.webm');
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+      status(`Export terminé (${(blob.size / 1e6).toFixed(1)} Mo).`);
+    };
+
+    video.pause();
+    video.currentTime = val('start');
+    await new Promise(r => video.addEventListener('seeked', r, { once: true }));
+    video.playbackRate = val('speed');
+    state.exporting = true;
+    setControls(true);
+    $('progress').hidden = false; $('progress').value = 0;
+    status('Export en cours… laissez cet onglet ouvert.');
+    recorder.start(250);
+    await video.play();
+  };
+
+  function finishExport() {
+    state.exporting = false;
+    video.pause();
+    if (recorder && recorder.state !== 'inactive') recorder.stop();
+    setControls(false);
+    $('progress').hidden = true;
+  }
+  video.onended = () => state.exporting && finishExport();
+
+  function setControls(disabled) {
+    document.querySelectorAll('aside input, aside select, aside button, .stage button').forEach(el => el.disabled = disabled);
+    drop.style.pointerEvents = disabled ? 'none' : '';
+  }
+})();
+</script>
+</body>
+</html>
