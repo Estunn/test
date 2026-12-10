@@ -1,4 +1,4 @@
-"""AgentOS d'Estunn Digit : les 4 mini agents, servis en API REST et en serveur MCP.
+"""AgentOS de Fabrice : mini agents LinkedIn et Estunn Digit, en API REST et en serveur MCP.
 
 En local :      python app.py        (http://localhost:7777, MCP sur /mcp)
 En production : définir AGENTOS_URL, MCP_CONNECT_SECRET, OS_SECURITY_KEY et
@@ -15,14 +15,24 @@ from agno.os import AgentOS, AgentOSBuiltinAuth, MCPConfig
 from agents import construire_agents
 
 INSTRUCTIONS_MCP = """\
-Mini agents d'Estunn Digit. Appelle run_agent avec l'un de ces agent_id :
+Mini agents de Fabrice. Appelle run_agent avec l'un de ces agent_id.
+
+Projet LinkedIn (personal branding de Fabrice) :
+- linkedin-veille : sujets et formats LinkedIn de la semaine, avec sources.
+- linkedin-analyste : décisions à partir des statistiques LinkedIn fournies.
+- linkedin-redacteur : les 3 posts de la semaine (mardi, mercredi, jeudi 8 h) et une
+  amélioration du profil.
+- linkedin-createur : brief visuel de chaque post.
+
+Page Facebook Estunn Digit :
 - analyste-stats : bilan de la semaine à partir des statistiques Facebook fournies.
 - redacteur-calendrier : calendrier de la semaine et légendes finales.
 - createur-visuels-voix : briefs visuels et scripts de voix off.
 - veille-tendances : tendances de la semaine, avec sources.
 Mets dans le message toutes les données utiles (statistiques, lignes du calendrier,
-décisions) : les agents n'ont pas accès à Windsor.ai, vidIQ ni au calendrier.
-Passe toujours le même session_id pour un agent (par exemple « hebdo-analyste-stats »)
+décisions, profil) : les agents n'ont pas accès à LinkedIn, Windsor.ai, vidIQ ni au
+calendrier.
+Passe toujours le même session_id pour un agent (par exemple « hebdo-linkedin-analyste »)
 pour qu'il se souvienne des semaines précédentes.
 """
 
@@ -65,13 +75,13 @@ db = creer_db()
 
 agent_os = AgentOS(
     id="estunn-digit-os",
-    name="Estunn Digit",
-    description="Mini agents IA d'Estunn Digit pour les tâches planifiées.",
+    name="Fabrice AgentOS",
+    description="Mini agents IA de Fabrice (LinkedIn et Estunn Digit) pour les tâches planifiées.",
     agents=construire_agents(db),
     db=db,
     mcp=MCPConfig(
         default_tools=True,
-        name="Estunn Digit AgentOS",
+        name="Fabrice AgentOS",
         instructions=INSTRUCTIONS_MCP,
         authorize=creer_autorisation(),
     ),

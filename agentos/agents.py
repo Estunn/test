@@ -11,6 +11,7 @@ import os
 from agno.agent import Agent
 from agno.db.base import BaseDb
 from agno.models.anthropic import Claude
+from agno.models.base import Model
 from agno.tools.websearch import WebSearchTools
 
 from marque import CONTEXTE_MARQUE, REGLES_MARQUE
@@ -25,8 +26,20 @@ MODELES_AVEC_REPLI = {
 }
 
 
-def modele() -> Claude:
-    """Modèle Claude commun, réglable par variables d'environnement."""
+def modele() -> Model:
+    """Modèle commun, réglable par variables d'environnement.
+
+    AGENTS_PROVIDER=gemini : Gemini (clé gratuite de aistudio.google.com dans GOOGLE_API_KEY).
+    AGENTS_PROVIDER=anthropic (par défaut) : Claude (clé payante dans ANTHROPIC_API_KEY).
+    """
+    if os.getenv("AGENTS_PROVIDER", "anthropic").lower() == "gemini":
+        from agno.models.google import Gemini
+
+        return Gemini(
+            id=os.getenv("AGENTS_MODEL", "gemini-3.7-flash"),
+            api_key=os.getenv("GOOGLE_API_KEY"),
+            max_output_tokens=8192,
+        )
     model_id = os.getenv("AGENTS_MODEL", "claude-opus-5-5")
     options = {
         "id": model_id,
@@ -39,12 +52,12 @@ def modele() -> Claude:
     return Claude(**options)
 
 
-def _agent(db: BaseDb, **champs) -> Agent:
-    """Réglages partagés : marque, règles, date de Cotonou, mémoire des 3 derniers passages."""
+def _agent(db: BaseDb, contexte: str = CONTEXTE_MARQUE, **champs) -> Agent:
+    """Réglages partagés : contexte, date de Cotonou, mémoire des 3 derniers passages."""
     return Agent(
         model=modele(),
         db=db,
-        additional_context=CONTEXTE_MARQUE,
+        additional_context=contexte,
         add_datetime_to_context=True,
         timezone_identifier="Africa/Porto-Novo",
         add_history_to_context=True,
@@ -153,4 +166,6 @@ def construire_agents(db: BaseDb) -> list[Agent]:
         ],
     )
 
-    return [analyste, redacteur, createur, veille]
+    from linkedin import construire_agents_linkedin
+
+    return [analyste, redacteur, createur, veille] + construire_agents_linkedin(db)

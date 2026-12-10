@@ -1,42 +1,95 @@
-# AgentOS Estunn Digit : 4 mini agents IA
+# AgentOS de Fabrice : mini agents IA
 
-Un serveur [AgentOS (Agno)](https://docs.agno.com/agent-os) avec 4 mini agents, un par section
-de la tâche planifiée du dimanche « Estunn Digit — bilan et préparation hebdo ».
+Un serveur [AgentOS (Agno)](https://docs.agno.com/agent-os) avec deux équipes de mini agents,
+une par projet. Chaque agent correspond à une section d'une tâche planifiée Claude.
 
-| Agent (`agent_id`) | Rôle | Section de la tâche du dimanche |
+### Projet LinkedIn (personal branding) — tâche du lundi « LinkedIn Fabrice — préparation hebdo »
+
+| Agent (`agent_id`) | Rôle | Section de la tâche du lundi |
 | --- | --- | --- |
-| `veille-tendances` | Tendances de la semaine, avec sources (recherche web) | 0. Veille (nouvelle) |
-| `analyste-stats` | Bilan chiffré, meilleurs et moins bons posts, décisions | 1. Audit et 2. Ajustement |
-| `redacteur-calendrier` | Lignes du calendrier et légendes finales | 3. Calendrier et 4. Contenus (textes) |
-| `createur-visuels-voix` | Briefs visuels, prompts d'image, scripts de voix off « Adina » | 4. Contenus (visuels et voix) |
+| `linkedin-veille` | Sujets et formats de la semaine, avec sources (recherche web) | 1. Veille |
+| `linkedin-analyste` | Bilan des statistiques LinkedIn et décisions | 2. Analyste |
+| `linkedin-redacteur` | 3 posts (mardi, mercredi, jeudi 8 h) et une amélioration du profil | 3. Rédacteur & calendrier |
+| `linkedin-createur` | Brief visuel de chaque post pour Canva | 4. Créateur visuels |
+
+Contexte et règles : `linkedin.py` (parcours de Fabrice, piliers, ton ; aucune invention de
+diplôme, d'expérience ni de chiffre ; les agents ne publient jamais rien).
+
+### Page Facebook Estunn Digit — tâche du dimanche (inchangée pour l'instant)
+
+| Agent (`agent_id`) | Rôle |
+| --- | --- |
+| `veille-tendances` | Tendances de la semaine, avec sources |
+| `analyste-stats` | Bilan chiffré, meilleurs et moins bons posts, décisions |
+| `redacteur-calendrier` | Lignes du calendrier et légendes finales |
+| `createur-visuels-voix` | Briefs visuels, prompts d'image, scripts de voix off « Adina » |
+
+La tâche du dimanche n'appelle pas encore ces agents. Le prompt prêt à l'emploi est dans
+[`tache-dimanche.md`](tache-dimanche.md), à utiliser plus tard si tu le souhaites.
+
+## Deux façons de faire tourner les agents
+
+1. **Sans serveur (déjà en place, gratuit)** : la tâche planifiée du lundi lance elle-même un
+   sous-agent par section, avec les mêmes consignes. Rien à installer.
+2. **Avec ce serveur AgentOS** : la tâche appelle les agents de ce serveur par le connecteur
+   « Fabrice AgentOS ». Les agents gardent une mémoire d'une semaine à l'autre. Avec Gemini,
+   le modèle est gratuit.
+
+La tâche du lundi utilise le serveur s'il est connecté et répond, sinon elle revient seule à la
+façon 1.
 
 ## Comment ça marche
 
 ```
-Tâche planifiée du dimanche (Claude)
- ├─ récupère les données : Windsor.ai, calendrier (Claude Docs), vidIQ
- ├─ appelle chaque mini agent via le connecteur « Estunn Digit AgentOS » (MCP)
- │     └─ AgentOS (ton serveur) ─ agents Agno ─ API Claude
- └─ agit sur leurs réponses : met à jour le calendrier, crée visuels, voix et brouillons
+Tâche planifiée Claude (lundi LinkedIn, ou dimanche Facebook)
+ ├─ récupère les données : profil LinkedIn (lecture seule), calendrier (Claude Docs), stats
+ ├─ appelle chaque mini agent via le connecteur « Fabrice AgentOS » (MCP)
+ │     └─ AgentOS (ton serveur) ─ agents Agno ─ Gemini (gratuit) ou Claude (payant)
+ └─ agit sur leurs réponses : met à jour le calendrier, prépare visuels et brouillons
 ```
 
-- Les agents **n'ont pas accès** à Windsor.ai, vidIQ ni au calendrier : la tâche planifiée leur
-  envoie les données dans le message.
+- Les agents **n'ont pas accès** à LinkedIn, Windsor.ai, vidIQ ni au calendrier : la tâche
+  planifiée leur envoie les données dans le message.
 - Chaque agent se souvient de ses 3 derniers passages (même `session_id` chaque semaine), donc
   l'analyste compare avec les semaines précédentes.
 - Les agents ne publient et ne programment rien.
 
-## Ce qu'il te faut
+## Ce qu'il te faut (version gratuite)
 
-1. **Une clé API Anthropic** : sur console.anthropic.com, rubrique API Keys. Elle est facturée à
-   part de ton abonnement Claude. Avec Claude Opus 5.5 (4 $ par million de jetons en entrée,
-   20 $ en sortie), compte environ 2 à 5 $ par mois pour 4 agents qui tournent une fois par
-   semaine. C'est une estimation : surveille la page Usage de la console.
-2. **Un hébergement public en HTTPS**. Les étapes ci-dessous utilisent
-   [Railway](https://railway.com) (environ 5 $ par mois). Render, Fly.io ou un VPS marchent
-   aussi avec le `Dockerfile`.
+1. **Une clé Gemini gratuite** : sur [aistudio.google.com](https://aistudio.google.com), connecte-toi
+   avec un compte Google, puis **Get API key → Create API key**. Pas de carte bancaire.
+   Limites à connaître : un nombre de requêtes par minute et par jour (largement suffisant pour
+   une tâche par semaine), et sur l'offre gratuite Google peut utiliser les échanges pour
+   améliorer ses produits. N'y mets donc rien de confidentiel.
+2. **Un hébergement public en HTTPS** : [Hugging Face Spaces](https://huggingface.co/spaces)
+   (gratuit, étapes ci-dessous), ou Railway (environ 5 $ par mois, plus fiable).
+3. **Facultatif, une base Postgres gratuite** : [Neon](https://neon.tech). Sans elle, la mémoire
+   des agents est effacée à chaque redémarrage du serveur.
 
-## Déploiement sur Railway
+## Déploiement gratuit sur Hugging Face Spaces
+
+1. Crée un compte sur huggingface.co, puis **New Space** : SDK **Docker**, modèle **Blank**,
+   matériel **CPU basic (free)**, visibilité **Public** (un Space privé demande un jeton que
+   claude.ai ne sait pas envoyer). Le code sera visible, mais pas tes secrets.
+2. Dans l'onglet **Files** du Space, envoie les fichiers du dossier `agentos` : `app.py`,
+   `agents.py`, `linkedin.py`, `marque.py`, `requirements.txt`, `Dockerfile`. Garde le
+   `README.md` créé par Hugging Face et ajoute dans son en-tête la ligne `app_port: 7860`.
+3. Dans **Settings → Variables and secrets** :
+   - Variables : `AGENTS_PROVIDER` = `gemini`, `PORT` = `7860`,
+     `AGENTOS_URL` = `https://<ton-pseudo>-<nom-du-space>.hf.space`.
+   - Secrets : `GOOGLE_API_KEY` (ta clé Gemini), `MCP_CONNECT_SECRET`, `OS_SECURITY_KEY`,
+     `AGENTOS_MCP_SIGNING_KEY` (trois secrets différents d'au moins 32 caractères, par exemple
+     avec un générateur de mots de passe), `OWNER_EMAILS` (ton e-mail), et `DATABASE_URL` si tu
+     as une base Neon.
+4. Attends que le Space affiche **Running**, puis ouvre
+   `https://<ton-pseudo>-<nom-du-space>.hf.space/mcp/server-card`.
+
+Limites honnêtes de l'offre gratuite : le Space **se met en veille après 48 h sans visite**.
+Comme la tâche ne tourne qu'une fois par semaine, il dormira souvent. Le réveil prend une à
+quelques minutes : si le serveur ne répond pas à temps, la tâche du lundi passe aux sous-agents
+(façon 1). Pour le réveiller à l'avance, ouvre la page du Space le lundi matin.
+
+## Déploiement sur Railway (payant, sans mise en veille)
 
 1. Sur Railway : **New Project → Deploy from GitHub repo**, choisis ce dépôt. Dans les réglages
    du service, mets **Root Directory** = `agentos` (Railway détecte le `Dockerfile`).
@@ -44,7 +97,8 @@ Tâche planifiée du dimanche (Claude)
 3. Dans le service : **Settings → Networking → Generate Domain**. Note l'adresse, par exemple
    `https://estunn-agentos.up.railway.app`.
 4. Dans **Variables**, ajoute (modèle complet dans `.env.example`) :
-   - `ANTHROPIC_API_KEY` : ta clé Anthropic.
+   - `AGENTS_PROVIDER` = `gemini` et `GOOGLE_API_KEY`, ou `ANTHROPIC_API_KEY` si tu préfères
+     Claude (payant, environ 2 à 5 $ par mois en plus).
    - `AGENTOS_URL` : l'adresse de l'étape 3, sans `/mcp` ni barre finale.
    - `MCP_CONNECT_SECRET`, `OS_SECURITY_KEY`, `AGENTOS_MCP_SIGNING_KEY` : trois secrets
      différents, chacun généré avec `openssl rand -base64 32` (ou un générateur de mots de
@@ -60,12 +114,12 @@ Le serveur refuse de démarrer si `AGENTOS_URL` est défini sans `MCP_CONNECT_SE
 ## Connecter AgentOS à Claude
 
 1. Dans claude.ai : **Paramètres → Connecteurs → Ajouter un connecteur personnalisé**.
-2. Nom : `Estunn Digit AgentOS`. URL : `https://<ton-domaine>/mcp`. Laisse vides les champs
+2. Nom : `Fabrice AgentOS`. URL : `https://<ton-domaine>/mcp`. Laisse vides les champs
    facultatifs « OAuth Client ID » et « Client Secret ».
 3. Sur la page de connexion qui s'ouvre : tape `MCP_CONNECT_SECRET` et ton e-mail (le même que
    dans `OWNER_EMAILS`).
-4. Ajoute ce connecteur à la tâche planifiée du dimanche, puis remplace son prompt par celui de
-   [`tache-dimanche.md`](tache-dimanche.md).
+4. Ajoute ce connecteur à la tâche planifiée du lundi « LinkedIn Fabrice — préparation hebdo »
+   (page de la tâche dans claude.ai, rubrique des connecteurs). Son prompt sait déjà l'utiliser.
 
 **Facultatif, os.agno.com** : pour discuter avec tes agents dans l'interface web d'Agno, ajoute
 ton serveur sur [os.agno.com](https://os.agno.com) avec son adresse et `OS_SECURITY_KEY`.
@@ -76,7 +130,7 @@ ton serveur sur [os.agno.com](https://os.agno.com) avec son adresse et `OS_SECUR
 cd agentos
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=...
+export AGENTS_PROVIDER=gemini GOOGLE_API_KEY=...
 python app.py            # http://localhost:7777, MCP sur http://localhost:7777/mcp
 ```
 
@@ -84,9 +138,10 @@ En local, sans `AGENTOS_URL`, le point MCP n'accepte que les requêtes de la mac
 
 ## Modifier les agents
 
-- Marque, couleurs, règles communes : `marque.py`.
-- Rôle et consignes de chaque agent : `agents.py`.
-- Modèle et effort : variables `AGENTS_MODEL` (par défaut `claude-opus-5-5`) et `AGENTS_EFFORT`
-  (`low`, `medium`, `high`, `xhigh`, `max` ; par défaut `medium`).
-- Si une requête est refusée par les filtres de sécurité, l'API bascule automatiquement sur un
+- Projet LinkedIn (parcours, piliers, règles, agents) : `linkedin.py`.
+- Estunn Digit (marque, couleurs, règles) : `marque.py` ; ses agents : `agents.py`.
+- Fournisseur : `AGENTS_PROVIDER` = `gemini` (gratuit) ou `anthropic` (par défaut, payant).
+- Modèle : `AGENTS_MODEL` (par défaut `gemini-3.7-flash` avec Gemini, `claude-opus-5-5` avec
+  Claude). Effort (Claude seulement) : `AGENTS_EFFORT`, par défaut `medium`.
+- Avec Claude, si une requête est refusée par les filtres de sécurité, l'API bascule automatiquement sur un
   autre modèle Claude (repli côté serveur, activé dans `agents.py`).
