@@ -17,6 +17,7 @@ sortie = os.path.join(W, cfg.get("sortie", "montage.mp4"))
 mus = {"niveau": 0.5, "sous_voix": 0.08, "ambiance": 0.25, "graine": 7, **cfg.get("musique", {})}
 os.makedirs(os.path.join(W, "seg"), exist_ok=True)
 HAB = os.path.join(W, "habillage")
+PHOTOS = (".jpg", ".jpeg", ".png", ".webp", ".heic")
 
 ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
        "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
@@ -59,9 +60,18 @@ liste, t, niveaux = [], 0.0, []
 for n, (f, debut, duree, son, leg) in enumerate(plan, 1):
     src = os.path.join(clips, f)
     hdr = probe(src, "-select_streams", "v:0", "-show_entries", "stream=color_transfer") in ("arib-std-b67", "smpte2084")
-    v = "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1," + (TONEMAP + "," if hdr else "") + "fps=30,format=yuv420p[v];"
+    if f.lower().endswith(PHOTOS):
+        # Photo : lent zoom (avant sur les plans impairs, arrière sur les pairs), 4 % sur la durée
+        nb = int(duree * 30)
+        z = f"1+0.04*on/{nb}" if n % 2 else f"1.04-0.04*on/{nb}"
+        v = ("[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,setsar=1,"
+             f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,format=yuv420p[v];")
+        inputs = ["-loop", "1", "-framerate", "30", "-t", str(duree), "-i", src]
+    else:
+        v = "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1," + (TONEMAP + "," if hdr else "") + "fps=30,format=yuv420p[v];"
+        inputs = ["-ss", str(debut), "-t", str(duree), "-i", src]
     v += "[v][1:v]overlay=0:0:format=auto"
-    inputs = ["-ss", str(debut), "-t", str(duree), "-i", src, "-i", os.path.join(HAB, "habillage.png")]
+    inputs += ["-i", os.path.join(HAB, "habillage.png")]
     if leg != "-":
         inputs += ["-i", os.path.join(HAB, f"legende_{leg}.png")]
         v += "[c];[c][2:v]overlay=0:0:enable='gte(t,1.0)':format=auto"
