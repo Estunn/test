@@ -61,33 +61,40 @@ Tâche planifiée Claude (lundi LinkedIn, ou dimanche Facebook)
    Limites à connaître : un nombre de requêtes par minute et par jour (largement suffisant pour
    une tâche par semaine), et sur l'offre gratuite Google peut utiliser les échanges pour
    améliorer ses produits. N'y mets donc rien de confidentiel.
-2. **Un hébergement public en HTTPS** : [Hugging Face Spaces](https://huggingface.co/spaces)
-   (gratuit, étapes ci-dessous), ou Railway (environ 5 $ par mois, plus fiable).
+2. **Un hébergement public en HTTPS** : [Render](https://render.com) (gratuit, étapes
+   ci-dessous), ou Railway (environ 5 $ par mois, sans mise en veille).
 3. **Facultatif, une base Postgres gratuite** : [Neon](https://neon.tech). Sans elle, la mémoire
    des agents est effacée à chaque redémarrage du serveur.
 
-## Déploiement gratuit sur Hugging Face Spaces
+## Déploiement gratuit sur Render
 
-1. Crée un compte sur huggingface.co, puis **New Space** : SDK **Docker**, modèle **Blank**,
-   matériel **CPU basic (free)**, visibilité **Public** (un Space privé demande un jeton que
-   claude.ai ne sait pas envoyer). Le code sera visible, mais pas tes secrets.
-2. Dans l'onglet **Files** du Space, envoie les fichiers du dossier `agentos` : `app.py`,
-   `agents.py`, `linkedin.py`, `marque.py`, `requirements.txt`, `Dockerfile`. Garde le
-   `README.md` créé par Hugging Face et ajoute dans son en-tête la ligne `app_port: 7860`.
-3. Dans **Settings → Variables and secrets** :
-   - Variables : `AGENTS_PROVIDER` = `gemini`, `PORT` = `7860`,
-     `AGENTOS_URL` = `https://<ton-pseudo>-<nom-du-space>.hf.space`.
-   - Secrets : `GOOGLE_API_KEY` (ta clé Gemini), `MCP_CONNECT_SECRET`, `OS_SECURITY_KEY`,
-     `AGENTOS_MCP_SIGNING_KEY` (trois secrets différents d'au moins 32 caractères, par exemple
-     avec un générateur de mots de passe), `OWNER_EMAILS` (ton e-mail), et `DATABASE_URL` si tu
-     as une base Neon.
-4. Attends que le Space affiche **Running**, puis ouvre
-   `https://<ton-pseudo>-<nom-du-space>.hf.space/mcp/server-card`.
+Hugging Face demande maintenant un abonnement PRO pour ce type de serveur. Render a une offre
+gratuite sans carte bancaire.
 
-Limites honnêtes de l'offre gratuite : le Space **se met en veille après 48 h sans visite**.
-Comme la tâche ne tourne qu'une fois par semaine, il dormira souvent. Le réveil prend une à
-quelques minutes : si le serveur ne répond pas à temps, la tâche du lundi passe aux sous-agents
-(façon 1). Pour le réveiller à l'avance, ouvre la page du Space le lundi matin.
+1. Crée un compte sur [render.com](https://render.com) avec ton compte GitHub, et autorise Render
+   à lire ce dépôt.
+2. **New → Web Service**, choisis ce dépôt, puis :
+   - Branch : `claude/bold-newton-yc7wrb` (ou `main` une fois la branche fusionnée).
+   - Root Directory : `agentos`. Language : **Docker**.
+   - Instance Type : **Free**.
+3. Dans **Environment Variables** (Render fournit `PORT` tout seul) :
+   - `AGENTS_PROVIDER` = `gemini` ; `GOOGLE_API_KEY` = ta clé Gemini.
+   - `AGENTOS_URL` = `https://<nom-du-service>.onrender.com` (l'adresse s'affiche en haut de la
+     page du service ; tu peux l'ajouter après le premier déploiement).
+   - `MCP_CONNECT_SECRET`, `OS_SECURITY_KEY`, `AGENTOS_MCP_SIGNING_KEY` : trois mots de passe
+     différents d'au moins 32 caractères.
+   - `OWNER_EMAILS` : ton e-mail.
+   - `DATABASE_URL` : l'adresse de ta base Neon (conseillé, voir plus bas).
+4. **Create Web Service**, attends **Live**, puis ouvre
+   `https://<nom-du-service>.onrender.com/mcp/server-card`.
+
+Limites honnêtes de l'offre gratuite :
+- Le serveur **s'endort après 15 minutes sans requête** et met environ une minute à se réveiller.
+  Si le réveil est trop lent le lundi, la tâche passe aux sous-agents (façon 1).
+- Le disque est effacé à chaque mise en veille : sans `DATABASE_URL`, les agents oublient les
+  semaines précédentes. La base Postgres gratuite de Render expire après 30 jours ; prends plutôt
+  [Neon](https://neon.tech) (gratuite, sans carte) et colle son adresse de connexion dans
+  `DATABASE_URL`.
 
 ## Déploiement sur Railway (payant, sans mise en veille)
 
