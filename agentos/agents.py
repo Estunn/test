@@ -39,13 +39,13 @@ def modele(recherche: bool = False) -> Model:
     if _gemini_actif():
         from agno.models.google import Gemini
 
-        # recherche=True : Gemini cherche lui-même sur Google (plus rapide et plus fiable
-        # depuis un serveur que l'outil de recherche web).
         return Gemini(
             id=os.getenv("AGENTS_MODEL", "gemini-3.7-flash"),
             api_key=os.getenv("GOOGLE_API_KEY"),
             max_output_tokens=8192,
-            search=recherche,
+            # La recherche Google intégrée n'est pas comprise dans l'offre gratuite :
+            # elle ne s'active qu'avec GEMINI_RECHERCHE=oui (clé payante).
+            search=recherche and os.getenv("GEMINI_RECHERCHE", "non").lower() == "oui",
         )
     model_id = os.getenv("AGENTS_MODEL", "claude-opus-5-5")
     options = {
@@ -62,8 +62,9 @@ def modele(recherche: bool = False) -> Model:
 def _agent(db: BaseDb, contexte: str = CONTEXTE_MARQUE, recherche: bool = False, **champs) -> Agent:
     """Réglages partagés : contexte, date de Cotonou, mémoire des 3 derniers passages.
 
-    recherche=True donne à l'agent la recherche web : Google intégré avec Gemini,
-    l'outil WebSearchTools avec Claude.
+    recherche=True donne à l'agent la recherche web : l'outil WebSearchTools avec Claude ;
+    avec Gemini, la recherche Google seulement si GEMINI_RECHERCHE=oui. Sinon, la tâche
+    planifiée fait les recherches et met les résultats dans le message.
     """
     if recherche and not _gemini_actif():
         champs["tools"] = [WebSearchTools(timelimit="w", fixed_max_results=6)]
@@ -168,7 +169,8 @@ def construire_agents(db: BaseDb) -> list[Agent]:
         recherche=True,
         instructions=REGLES_MARQUE
         + [
-            "Cherche sur le web ce qui marche cette semaine : formats et tendances Facebook et "
+            "Si tu as un outil de recherche, utilise-le ; sinon, travaille seulement à partir "
+            "des résultats de recherche fournis dans le message. Cherche ce qui marche cette semaine : formats et tendances Facebook et "
             "Reels, sujets d'actualité business au Bénin et en Afrique francophone, nouveautés "
             "IA utiles aux commerçants, dates et événements à venir.",
             "Retiens 3 à 5 tendances seulement. Pour chacune : ce que c'est, pourquoi c'est "

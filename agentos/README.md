@@ -148,6 +148,9 @@ En local, sans `AGENTOS_URL`, le point MCP n'accepte que les requêtes de la mac
 - Projet LinkedIn (parcours, piliers, règles, agents) : `linkedin.py`.
 - Estunn Digit (marque, couleurs, règles) : `marque.py` ; ses agents : `agents.py`.
 - Fournisseur : `AGENTS_PROVIDER` = `gemini` (gratuit) ou `anthropic` (par défaut, payant).
+- Avec Gemini gratuit, les agents de veille ne cherchent pas eux-mêmes sur le web (la recherche
+  Google de Gemini est payante) : la tâche planifiée fait les recherches et leur envoie les
+  résultats. `GEMINI_RECHERCHE=oui` active la recherche Google avec une clé payante.
 - Modèle : `AGENTS_MODEL` (par défaut `gemini-3.7-flash` avec Gemini, `claude-opus-5-5` avec
   Claude). Effort (Claude seulement) : `AGENTS_EFFORT`, par défaut `medium`.
 - Avec Claude, si une requête est refusée par les filtres de sécurité, l'API bascule automatiquement sur un

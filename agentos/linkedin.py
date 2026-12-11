@@ -63,7 +63,9 @@ def construire_agents_linkedin(db: BaseDb) -> list[Agent]:
         recherche=True,
         instructions=REGLES_LINKEDIN
         + [
-            "Cherche sur le web ce qui compte cette semaine pour un jeune diplômé en marketing, "
+            "Si tu as un outil de recherche, utilise-le ; sinon, travaille seulement à partir "
+            "des résultats de recherche fournis dans le message (ne cite que leurs liens). "
+            "Retiens ce qui compte cette semaine pour un jeune diplômé en marketing, "
             "communication et commerce : actualité business et emploi au Bénin et en Afrique "
             "francophone, nouveautés marketing digital et IA, journées et événements à venir, "
             "formats qui marchent sur LinkedIn.",
