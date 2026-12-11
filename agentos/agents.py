@@ -26,19 +26,26 @@ MODELES_AVEC_REPLI = {
 }
 
 
-def modele() -> Model:
+def _gemini_actif() -> bool:
+    return os.getenv("AGENTS_PROVIDER", "anthropic").lower() == "gemini"
+
+
+def modele(recherche: bool = False) -> Model:
     """Modèle commun, réglable par variables d'environnement.
 
     AGENTS_PROVIDER=gemini : Gemini (clé gratuite de aistudio.google.com dans GOOGLE_API_KEY).
     AGENTS_PROVIDER=anthropic (par défaut) : Claude (clé payante dans ANTHROPIC_API_KEY).
     """
-    if os.getenv("AGENTS_PROVIDER", "anthropic").lower() == "gemini":
+    if _gemini_actif():
         from agno.models.google import Gemini
 
+        # recherche=True : Gemini cherche lui-même sur Google (plus rapide et plus fiable
+        # depuis un serveur que l'outil de recherche web).
         return Gemini(
             id=os.getenv("AGENTS_MODEL", "gemini-3.7-flash"),
             api_key=os.getenv("GOOGLE_API_KEY"),
             max_output_tokens=8192,
+            search=recherche,
         )
     model_id = os.getenv("AGENTS_MODEL", "claude-opus-5-5")
     options = {
@@ -52,10 +59,16 @@ def modele() -> Model:
     return Claude(**options)
 
 
-def _agent(db: BaseDb, contexte: str = CONTEXTE_MARQUE, **champs) -> Agent:
-    """Réglages partagés : contexte, date de Cotonou, mémoire des 3 derniers passages."""
+def _agent(db: BaseDb, contexte: str = CONTEXTE_MARQUE, recherche: bool = False, **champs) -> Agent:
+    """Réglages partagés : contexte, date de Cotonou, mémoire des 3 derniers passages.
+
+    recherche=True donne à l'agent la recherche web : Google intégré avec Gemini,
+    l'outil WebSearchTools avec Claude.
+    """
+    if recherche and not _gemini_actif():
+        champs["tools"] = [WebSearchTools(timelimit="w", fixed_max_results=6)]
     return Agent(
-        model=modele(),
+        model=modele(recherche=recherche),
         db=db,
         additional_context=contexte,
         add_datetime_to_context=True,
@@ -152,7 +165,7 @@ def construire_agents(db: BaseDb) -> list[Agent]:
             "Tu fais la veille marketing et réseaux sociaux d'Estunn Digit pour le Bénin et "
             "l'Afrique francophone."
         ),
-        tools=[WebSearchTools(timelimit="w", fixed_max_results=6)],
+        recherche=True,
         instructions=REGLES_MARQUE
         + [
             "Cherche sur le web ce qui marche cette semaine : formats et tendances Facebook et "

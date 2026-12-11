@@ -8,7 +8,6 @@ sur sa réponse. Les agents ne publient jamais rien eux-mêmes.
 
 from agno.agent import Agent
 from agno.db.base import BaseDb
-from agno.tools.websearch import WebSearchTools
 
 CONTEXTE_LINKEDIN = """\
 Projet : personal branding LinkedIn de Fabrice, jeune diplômé basé à Cotonou (Bénin).
@@ -61,7 +60,7 @@ def construire_agents_linkedin(db: BaseDb) -> list[Agent]:
         name="LinkedIn — Veille",
         role="Repère les sujets et formats LinkedIn utiles à Fabrice cette semaine.",
         description="Tu fais la veille LinkedIn de Fabrice pour le Bénin et l'Afrique francophone.",
-        tools=[WebSearchTools(timelimit="w", fixed_max_results=6)],
+        recherche=True,
         instructions=REGLES_LINKEDIN
         + [
             "Cherche sur le web ce qui compte cette semaine pour un jeune diplômé en marketing, "
