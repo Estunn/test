@@ -2,7 +2,7 @@
 ### Formation « Crée et monte tes vidéos avec l'IA » · 15 000 FCFA au lieu de 25 000
 
 **Format :** vertical 9:16 (1080 × 1920) · 40 secondes · sous-titres incrustés (mot par mot, gros, centrés dans le tiers inférieur) · pour TikTok, Reels Facebook/Instagram, Shorts YouTube.
-**Statut :** prêt pour validation du directeur. Aucune génération lancée.
+**Statut :** validé par le directeur (voir RAPPORT_DIRECTEUR.md). Aucune génération lancée.
 
 > **Règle d'honnêteté (à respecter dans tous les visuels et textes) :** on ne dit jamais « ChatGPT crée tes vidéos ». Sora est fermé depuis 2026. ChatGPT = script, images, et montage via l'app CapCut dans ChatGPT (selon pays). Les plans vidéo viennent de Gemini / Google Flow (Veo) ou d'outils comme HeyGen. Promesse : *« Utilise l'IA que tu as déjà pour créer et monter tes vidéos, même gratuitement. »*
 
@@ -19,9 +19,9 @@
 | 5 | 15,0 – 19,0 s | Enregistrement d'écran Google Flow : un prompt, puis un clip généré qui se lance. | **« 2. Elle crée tes images et tes plans »** | créer tes images et tes plans, |
 | 6 | 19,0 – 24,0 s | Timeline CapCut en accéléré : coupes, sous-titres automatiques qui s'ajoutent, export 9:16. | **« 3. Tu montes avec sous-titres »** | puis monter ta vidéo avec les sous-titres. |
 | 7 | 24,0 – 26,5 s | Tampon animé « GRATUIT » sur l'écran. | **« Même en version gratuite ✅ »** | Même avec les versions gratuites. |
-| 8 | 26,5 – 32,0 s | Défilé rapide des vignettes des modules + mockup du PDF « 100 prompts » + icône WhatsApp/Telegram. | **« 24 leçons · 100 prompts · Groupe d'entraide »** | Vingt-quatre leçons courtes. Cent prompts prêts à copier. Et un groupe d'entraide. |
+| 8 | 26,5 – 32,0 s | Défilé rapide des vignettes des modules + mockup du PDF « 100 prompts » + icône WhatsApp/Telegram. | **« 27 leçons · 100 prompts · Groupe d'entraide »** | Vingt-sept leçons courtes. Cent prompts prêts à copier. Et un groupe d'entraide. |
 | 9 | 32,0 – 36,5 s | Retour présentateur face caméra. Carte prix animée : « 25 000 » barré en rouge, « 15 000 FCFA » qui grossit. | **« ~~25 000~~ → 15 000 FCFA · Prix de lancement »** | Prix de lancement : quinze mille francs, au lieu de vingt-cinq mille. |
-| 10 | 36,5 – 40,0 s | Présentateur pointe vers le bas (bouton de l'annonce). Écran final : titre de la formation + flèche. | **« 👇 Clique sur le lien · Commence aujourd'hui »** | Clique sur le lien, et fais ta première vidéo… dès aujourd'hui. » |
+| 10 | 36,5 – 40,0 s | Présentateur pointe vers le bas (bouton de l'annonce). Écran final : titre de la formation + flèche. | **« 👇 Clique sur le bouton · Commence aujourd'hui »** | Clique sur le bouton, et fais ta première vidéo… dès aujourd'hui. » |
 
 **Musique :** beat afro-pop / amapiano léger, sans paroles, libre de droits, à −18 dB sous la voix. Un « whoosh » sur chaque coupe des plans 3 à 6, un « ding » sur l'apparition du prix.
 **Mention obligatoire :** activer l'étiquette « contenu généré par IA » sur TikTok et Meta.
@@ -38,11 +38,11 @@ Fichier brut : `03b_VOIX_OFF_promo.txt`
 >
 > Dans ma formation, je te montre, étape par étape, comment utiliser Claude, ChatGPT ou Gemini pour écrire ton script, créer tes images et tes plans, puis monter ta vidéo avec les sous-titres. Même avec les versions gratuites.
 >
-> Vingt-quatre leçons courtes. Cent prompts prêts à copier. Et un groupe d'entraide.
+> Vingt-sept leçons courtes. Cent prompts prêts à copier. Et un groupe d'entraide.
 >
 > Prix de lancement : quinze mille francs, au lieu de vingt-cinq mille.
 >
-> Clique sur le lien, et fais ta première vidéo… dès aujourd'hui.
+> Clique sur le bouton, et fais ta première vidéo… dès aujourd'hui.
 
 **Consignes de lecture :** ton chaleureux et complice (on tutoie), énergie montante, débit ≈ 2,6 mots/s. Légère pause sur les points de suspension. Appuyer sur « ni caméra, ni monteur, ni budget » et sur « quinze mille ». Sourire dans la voix sur la dernière phrase.
 
@@ -108,7 +108,7 @@ Si H2 ou H3 est utilisé, enchaîner directement sur la phrase « Tu veux des vi
 > ✅ comment publier et booster pour vendre
 >
 > 📦 Ce que tu reçois :
-> • 24 leçons vidéo courtes (environ 3 h 30)
+> • 27 leçons vidéo courtes (environ 4 h 15)
 > • 100 prompts prêts à copier
 > • la fiche « Gratuit vs Payant » à jour
 > • un groupe d'entraide WhatsApp / Telegram
@@ -121,7 +121,7 @@ Si H2 ou H3 est utilisé, enchaîner directement sur la phrase « Tu veux des vi
 > Ta 1re vidéo pro avec l'IA, même en gratuit 🎬 15 000 FCFA au lieu de 25 000 👉 lien en bio
 
 ### TikTok — version longue (légende)
-> Pas de caméra, pas de monteur, pas de budget ? 🤷🏾‍♂️ Avec Claude, ChatGPT ou Gemini + des outils gratuits, tu peux écrire, créer et monter tes vidéos toi-même. 24 leçons + 100 prompts + groupe d'entraide. Prix de lancement : 15 000 FCFA au lieu de 25 000 🔥 Lien en bio 👆
+> Pas de caméra, pas de monteur, pas de budget ? 🤷🏾‍♂️ Avec Claude, ChatGPT ou Gemini + des outils gratuits, tu peux écrire, créer et monter tes vidéos toi-même. 27 leçons + 100 prompts + groupe d'entraide. Prix de lancement : 15 000 FCFA au lieu de 25 000 🔥 Lien en bio 👆
 
 ### 15 hashtags
 `#IA` `#IntelligenceArtificielle` `#MontageVideo` `#CreationDeContenu` `#ChatGPT` `#Claude` `#Gemini` `#CapCut` `#FormationEnLigne` `#Entrepreneuriat` `#MarketingDigital` `#ReelsInstagram` `#TikTokAfrique` `#EntrepreneurAfricain` `#VideoIA`

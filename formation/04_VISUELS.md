@@ -7,8 +7,8 @@
 ## 1. Charte graphique
 
 ### Nom et logo texte
-- **Nom court :** **MONTE TA VIDÉO IA**
-- **Logo texte :** `MONTE TA VIDÉO` en Montserrat ExtraBold (blanc ou nuit) + `IA` dans une pastille arrondie orange (#FF7A1A), texte nuit. Petit symbole devant : un triangle « lecture » ▶ orange.
+- **Nom unique de la formation :** **Crée et monte tes vidéos avec l'IA** (aucun autre nom, nulle part).
+- **Logo texte :** `CRÉE & MONTE TES VIDÉOS` en Montserrat ExtraBold (blanc ou nuit) + `IA` dans une pastille arrondie orange (#FF7A1A), texte nuit. Petit symbole devant : un triangle « lecture » ▶ orange.
 - **Signature :** « De l'idée à la vidéo publiée, avec l'IA que tu as déjà. »
 - **Titre complet :** « Crée et monte tes vidéos avec l'IA », sous-titre « Claude · ChatGPT · Gemini, gratuit ou payant ».
 
@@ -76,10 +76,10 @@ Conseil : générer l'image **sans texte**, puis ajouter tous les textes dans Ca
 
 ### V1 — Couverture carrée (1:1)
 **Texte à afficher :**
-- Haut : logo `MONTE TA VIDÉO IA`
+- Haut : logo `CRÉE & MONTE TES VIDÉOS IA`
 - Titre : **Crée et monte tes vidéos avec l'IA**
 - Sous-titre : Claude · ChatGPT · Gemini, gratuit ou payant
-- Pastille orange : 24 leçons + 100 prompts
+- Pastille orange : 27 leçons + 100 prompts
 
 **Prompt image :**
 > Photo carrée. Awa, femme ivoirienne de 28 ans (peau brun foncé chaude, visage ovale, pommettes hautes, petite cicatrice claire au-dessus du sourcil gauche, taches de rousseur sombres sur le nez, tresses fines noires en demi-queue, créoles dorées, chemise wax orange et vert sur débardeur blanc), assise à une table en bois dans un maquis à Cocody, Abidjan, tient son téléphone Android en mode vertical et regarde l'écran avec un sourire satisfait et naturel, la bouche légèrement entrouverte comme si elle venait de réussir quelque chose. Sur la table : un petit trépied de téléphone, une bouteille de bissap embuée, un carnet avec des notes manuscrites. Arrière-plan flou : chaises en plastique colorées, plantes, guirlande d'ampoules éteinte. Cadrage plan poitrine, sujet placé à droite pour laisser l'espace du titre à gauche, regard vers l'écran. Objectif 50 mm, f/2, lumière dorée de fin d'après-midi venant de la gauche, ombres douces. Ambiance chaleureuse et fière. + bloc réalisme.
@@ -134,7 +134,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Surtitre (Vert) : FORMATION EN LIGNE · 7 JOURS
 - Titre : **Fais des vidéos pro avec l'IA, même sans monteur ni budget**
 - Sous-titre : ChatGPT, Claude, Gemini + CapCut, en version gratuite ou payante.
-- Puces : ✅ 24 leçons vidéo courtes ✅ 100 prompts prêts à copier ✅ Groupe d'entraide
+- Puces : ✅ 27 leçons vidéo courtes ✅ 100 prompts prêts à copier ✅ Groupe d'entraide
 - Prix : ~~25 000 FCFA~~ **15 000 FCFA** (prix de lancement)
 - Bouton orange : **Je commence aujourd'hui**
 
@@ -145,7 +145,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 **Texte :**
 - Haut : **J'ai fait cette vidéo avec l'IA 🎬**
 - Milieu : Sans caméra. Sans monteur. Sans budget.
-- Bas : ~~25 000~~ **15 000 FCFA** · 72 h seulement
+- Bas : ~~25 000~~ **15 000 FCFA** · Prix de lancement
 - Bouton : 👉 Envoie « VIDÉO » en message
 
 **Prompt image :**
@@ -165,7 +165,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 **Texte :**
 - Haut : **Tu veux des vidéos pro pour ton business ?**
 - Milieu : Je te montre étape par étape, même avec les versions gratuites.
-- Puces : ✅ 24 leçons ✅ 100 prompts ✅ Entraide
+- Puces : ✅ 27 leçons ✅ 100 prompts ✅ Entraide
 - Bas : **15 000 FCFA** · Clique et commence aujourd'hui
 
 **Prompt image :**
@@ -178,8 +178,8 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Centre gauche : titre de la leçon (Montserrat ExtraBold, Sable, 72 pt, 2 lignes max).
 - Sous le titre : « Durée : X min » (Inter, Sable 70 %).
 - Moitié droite : photo du module (V3 à V11) recadrée dans un rectangle à coins arrondis 24 px.
-- En bas à droite : logo `MONTE TA VIDÉO IA`.
-- Exemple rempli : `MODULE 2 · LEÇON 2.2` / **Écrire un script qui accroche** / Durée : 10 min.
+- En bas à droite : logo `CRÉE & MONTE TES VIDÉOS IA`.
+- Exemple rempli : `MODULE 2 · LEÇON 2.2` / **Écrire un script qui accroche** / Durée : 12 min.
 
 **Prompt image de fond optionnel (texture) :**
 > Photo macro d'un tissu wax plié, motifs orange et vert sur fond bleu nuit, fibres de coton visibles, légère lumière rasante de côté, très faible profondeur de champ, objectif macro 100 mm. À utiliser à 15 % d'opacité derrière le fond Nuit. Sans texte, sans logo.
@@ -188,7 +188,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 
 ## 6. Six prompts de plans VIDÉO pour la publicité (9:16, 6 à 8 s)
 
-*Cohérents avec la Version B de 03_VIDEO_PROMO.md (personne qui galère → même personne souriante qui publie → vues qui montent → écran final). Outil conseillé : Google Flow / Veo 3.1 (« Ingredients » avec une photo de référence d'Awa générée en V1 pour garder le même visage), sinon Kling, Seedance ou HeyGen. Aucune parole dans les clips : la voix off est ajoutée au montage.*
+*Plans d'illustration pour la Version B de 03_VIDEO_PROMO.md : ils servent pour les plans 1-3 et 9-10 de la promo (ou pour une variante 100 % IA). Les plans 4 à 6 de la promo restent de **vrais enregistrements d'écran**. Outil conseillé : Google Flow / Veo 3.1 (« Ingredients » avec une photo de référence d'Awa générée en V1 pour garder le même visage), sinon Kling, Seedance ou HeyGen. Aucune parole dans les clips : la voix off est ajoutée au montage.*
 
 **Description identique d'Awa à coller dans CHAQUE prompt :**
 > Awa, femme ivoirienne de 28 ans, peau brun foncé chaude, visage ovale, pommettes hautes, petite cicatrice claire au-dessus du sourcil gauche, taches de rousseur sombres sur le nez, cheveux naturels en tresses fines noires mi-longues attachées en demi-queue, petites créoles dorées, chemise en wax à motifs orange et vert ouverte sur un débardeur blanc, montre à bracelet en cuir marron, téléphone Android noir dans une coque transparente légèrement jaunie.
@@ -214,7 +214,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 **Plan 6 — L'appel à l'action (0-8 s)**
 > [Description d'Awa]. Même terrasse, lumière dorée. Awa face caméra, regarde directement l'objectif avec un sourire confiant et chaleureux, fait un signe de la main pour inviter à la rejoindre, puis pointe le doigt vers le bas du cadre (là où sera le bouton). Elle laisse de l'espace en haut et en bas du cadre pour les textes ajoutés au montage. Caméra fixe à hauteur des yeux, plan taille. Objectif 35 mm. Durée 8 s. [Bloc commun].
 
-**Montage conseillé (CapCut) :** plans 1-2-3-4-5-6 = environ 41 s, voix off de 03_VIDEO_PROMO.md par-dessus, sous-titres selon la charte (section 1), compteur de vues animé ajouté en surimpression sur le plan 5, écran final Nuit + prix Orange sur les 2 dernières secondes du plan 6.
+**Montage conseillé (CapCut) :** plans 1-2-3-4-5-6 = environ 41 s, voix off de 03_VIDEO_PROMO.md par-dessus, sous-titres selon la charte (section 1), pas de faux compteur de vues ni de faux chiffres de ventes en surimpression (publicité trompeuse, refusée par Meta/TikTok), écran final Nuit + prix Orange sur les 2 dernières secondes du plan 6.
 
 ---
 

@@ -13,7 +13,7 @@
 - **Texte à dire :** tout ce qui est entre guillemets ou dans les paragraphes « Texte » se lit tel quel. Tu peux reformuler avec tes mots : l'important, c'est de rester naturel.
 - **Noms de boutons :** les applications changent souvent leurs menus. Quand le script dit « le nom peut varier », montre simplement à l'écran le bouton tel qu'il apparaît le jour du tournage.
 - **Les chiffres qui bougent** (crédits gratuits, prix, pays disponibles) sont toujours accompagnés de « vérifie dans ton compte ». Garde ces phrases : elles te protègent et rassurent l'élève.
-- **Note :** le programme annonce 24 leçons ; la liste détaillée en compte 27 (des leçons courtes ont été dédoublées). Toutes sont écrites ci-dessous.
+- **Repère :** 27 leçons, environ 4 h 15 au total, identiques au programme (01_PROGRAMME.md).
 
 ---
 
@@ -320,7 +320,7 @@ Troisième signe : tes vidéos commencent à te rapporter de l'argent. Là, l'ab
 
 🎥 **Texte :**
 
-Parlons d'argent. La plupart de ces abonnements tournent autour de vingt dollars par mois, soit environ douze à treize mille francs CFA. Mais attention : le prix exact dépend de ton pays, du taux de change et des taxes. Et certains abonnements ne sont pas vendus dans tous les pays. Donc avant de payer, regarde le prix affiché dans ton compte, au moment où tu paies.
+Parlons d'argent. La plupart de ces abonnements tournent autour de vingt dollars par mois, soit environ onze à treize mille francs CFA. Mais attention : le prix exact dépend de ton pays, du taux de change et des taxes. Et certains abonnements ne sont pas vendus dans tous les pays. Donc avant de payer, regarde le prix affiché dans ton compte, au moment où tu paies.
 
 Pour payer, il te faut en général une carte bancaire qui accepte les paiements internationaux. Beaucoup de gens en Afrique utilisent une carte virtuelle prépayée, rechargeable par Mobile Money. Renseigne-toi auprès de ta banque ou de ton opérateur. Et jamais, jamais tu ne donnes tes codes à quelqu'un qui te propose de « payer pour toi ».
 
@@ -1673,7 +1673,7 @@ Maintenant, tu as la méthode. Cerveau plus Mains. L'IA réfléchit et écrit. L
 
 La première vidéo prend une heure. La dixième prendra trente minutes. La trentième, tu la feras presque les yeux fermés.
 
-Et maintenant, c'est ton tour. Fais ta vidéo, en suivant exactement ces étapes. Et poste-la dans le groupe d'entraide. Je la regarde, et je te fais un retour. Tu n'es pas seul.
+Et maintenant, c'est ton tour. Fais ta vidéo, en suivant exactement ces étapes. Et poste-la dans le groupe d'entraide : tu auras des retours. Et si tu as pris l'offre Premium, envoie-la-moi pour ta correction personnalisée. Tu n'es pas seul.
 
 N'oublie pas ton bonus : les cent prompts prêts à copier. Ils vont te faire gagner un temps énorme.
 
