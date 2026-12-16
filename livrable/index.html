@@ -25,6 +25,10 @@ h1{font-size:clamp(34px,5vw,52px);font-weight:800;margin:0 0 16px}
 audio{width:100%;margin-top:8px}
 .phone{justify-self:center;width:min(300px,80%);aspect-ratio:9/18.5;border-radius:38px;background:#05080f;padding:12px;box-shadow:0 30px 60px #0008,inset 0 0 0 2px #2a3a5a}
 .screen{height:100%;border-radius:28px;overflow:hidden;position:relative;background:linear-gradient(180deg,#ffb067 0%,#ff7a1a 38%,#7a3f1e 70%,#1a1a2a 100%)}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,46%),1fr));gap:14px}
+.gal figure{margin:0}.gal img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block}
+.gal figcaption{font-size:14px;margin-top:6px}
 .sun{position:absolute;width:46%;aspect-ratio:1;border-radius:50%;background:#ffe2b0;left:27%;top:14%;opacity:.9}
 .hill{position:absolute;bottom:0;left:-10%;width:120%;height:42%;background:#0F1B2D;border-radius:50% 50% 0 0}
 .person{position:absolute;bottom:22%;left:50%;transform:translateX(-50%);width:34%;aspect-ratio:1/1.9}
@@ -61,15 +65,27 @@ footer{background:var(--night);color:#b9c3d6;font-size:14px}
 <div>
 <span class="ok">Validé par le directeur : bon pour la production</span>
 <h1>Crée et monte tes vidéos avec l'IA</h1>
-<p class="lead">Le dossier complet de la formation : 9 modules, 27 leçons rédigées mot à mot (environ 4 h 15), la vidéo promo, la charte visuelle et les premières voix off. Écoute, relis, puis on passe au tournage.</p>
+<p class="lead">Le dossier complet de la formation : 9 modules, 27 leçons rédigées mot à mot (environ 4 h 15), la vidéo promo, les images de la pub et les premières voix off avec ta voix. Écoute, relis, puis on passe au tournage.</p>
 <div class="players">
-<div class="pl"><b>Voix off de la publicité</b><span>Voix « Tony », ElevenLabs, 34 secondes</span><audio controls preload="none" src="audio/promo_voix_off_Tony.mp3"></audio></div>
-<div class="pl"><b>Voix off de la leçon 0.1</b><span>Voix « Ash », ElevenLabs, 2 min 05</span><audio controls preload="none" src="audio/lecon_0-1_voix_off_Ash.mp3"></audio></div>
+<div class="pl"><b>Voix off de la publicité</b><span>Ta voix clonée « Voix Fabrice », ElevenLabs, 35 secondes</span><audio controls preload="none" src="audio/promo_voix_off_Fabrice.mp3"></audio></div>
+<div class="pl"><b>Voix off de la leçon 0.1</b><span>Ta voix clonée « Voix Fabrice », ElevenLabs, 2 min 14</span><audio controls preload="none" src="audio/lecon_0-1_voix_off_Fabrice.mp3"></audio></div>
 </div>
 </div>
-<div class="phone" aria-label="Aperçu de la vidéo promo au format vertical"><div class="screen"><span class="rec">9:16 · 0:01</span><div class="sun"></div><div class="hill"></div><div class="person"><u></u><i></i></div><p class="sub">Cette vidéo… je l'ai faite avec <em>l'intelligence artificielle</em>.</p></div></div>
+<div class="phone" aria-label="Aperçu de la vidéo promo au format vertical"><div class="screen"><img class="shot" src="img/06_appel_action.jpg" alt="Awa face caméra sur une terrasse d'Abidjan"><span class="rec">9:16 · 0:01</span><p class="sub">Cette vidéo… je l'ai faite avec <em>l'intelligence artificielle</em>.</p></div></div>
 </div></header>
-<nav aria-label="Sections"><a href="#rapport">Rapport du directeur</a><a href="#programme">Programme</a><a href="#lecons">Scripts des leçons</a><a href="#promo">Vidéo promo</a><a href="#visuels">Visuels</a><a href="#recherche">Recherche gratuit / payant</a></nav>
+<nav aria-label="Sections"><a href="#images">Images</a><a href="#rapport">Rapport du directeur</a><a href="#programme">Programme</a><a href="#lecons">Scripts des leçons</a><a href="#promo">Vidéo promo</a><a href="#visuels">Visuels</a><a href="#recherche">Recherche gratuit / payant</a></nav>
+<section class="band" id="images"><div class="wrap">
+<h2>Les images de la publicité</h2>
+<p>Générées avec Nano Banana 3 (Google) dans ElevenLabs, toutes à partir du même portrait d'Awa pour garder le même visage. Sans texte : les sous-titres et le prix s'ajoutent au montage.</p>
+<div class="gal">
+<figure><img src="img/00_awa_reference.jpg" alt="Portrait de référence d'Awa" loading="lazy"><figcaption>Référence : Awa</figcaption></figure>
+<figure><img src="img/01_probleme.jpg" alt="Awa découragée devant son téléphone" loading="lazy"><figcaption>Plan 1 : le problème</figcaption></figure>
+<figure><img src="img/02_declic.jpg" alt="Awa souriante devant son ordinateur" loading="lazy"><figcaption>Plan 2 : le déclic</figcaption></figure>
+<figure><img src="img/03_tournage.jpg" alt="Awa filme un pagne dans sa boutique" loading="lazy"><figcaption>Plan 3 : elle filme</figcaption></figure>
+<figure><img src="img/04_montage.jpg" alt="Awa monte sa vidéo sur son téléphone" loading="lazy"><figcaption>Plan 4 : elle monte</figcaption></figure>
+<figure><img src="img/05_succes.jpg" alt="Awa ravie en regardant son téléphone" loading="lazy"><figcaption>Plan 5 : ça marche</figcaption></figure>
+<figure><img src="img/06_appel_action.jpg" alt="Awa face caméra pointe vers le bas" loading="lazy"><figcaption>Plan 6 : l'appel à l'action</figcaption></figure>
+</div></div></section>
 <section class="band"><div class="wrap">
 <h2>Comment l'équipe d'agents a travaillé</h2>
 <div class="steps">
