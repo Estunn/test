@@ -1,8 +1,8 @@
 # Visuels de la formation « Monte tes vidéos avec l'IA dans CapCut »
 
-*Document du directeur artistique. Aucune génération lancée : tout est prêt à copier dans Gemini (Nano Banana), ChatGPT Images, Canva (Magic Media) ou Google Flow / Veo. Le directeur valide avant production.*
+*Document du directeur artistique. Aucune génération lancée. **Outil de production retenu pour les images réalistes : Nano Banana 3 via ElevenLabs**, en donnant toujours le portrait de référence `00_awa_reference.jpg` (ou celui de Koffi une fois validé) pour garder le même personnage d'une image à l'autre. Aucune génération payante sans annoncer le coût à Fabrice et obtenir son accord. Les textes s'ajoutent ensuite dans Canva. Le directeur valide avant production.*
 
-*Orientation : la formation apprend à MONTER ses vidéos dans CapCut grâce à ses fonctions IA (sous-titres automatiques, suppression des silences, détourage, recadrage, voix, effets). Claude, ChatGPT et Gemini servent d'assistants (plan de montage, textes, accroches). Les visuels montrent donc des gestes de montage, pas de tournage.*
+*Orientation : la formation apprend à **connecter une IA (ChatGPT ou Claude) à CapCut pour qu'elle monte tes propres vidéos**, puis à ouvrir le projet dans CapCut, le retoucher (sous-titres IA, son, cadrage) et publier. Les visuels montrent donc des gestes de montage et le duo « ordinateur avec une discussion d'IA + timeline de montage », pas de génération de vidéo par IA.*
 
 ---
 
@@ -11,8 +11,8 @@
 ### Nom et logo texte
 - **Nom unique de la formation :** **Monte tes vidéos avec l'IA dans CapCut** (aucun autre nom, nulle part).
 - **Logo texte :** `MONTE TES VIDÉOS` en Montserrat ExtraBold (blanc ou nuit) + `IA` dans une pastille arrondie orange (#FF7A1A), texte nuit, puis `dans CapCut` en Inter SemiBold, Sable, plus petit, sur la ligne du dessous. Petit symbole devant : deux barres de timeline décalées (orange et vert) avec une tête de lecture verticale, dessinées dans Canva (jamais le logo CapCut).
-- **Signature :** « Tes rushs bruts deviennent une vidéo pro, en quelques clics d'IA. »
-- **Titre complet :** « Monte tes vidéos avec l'IA dans CapCut », sous-titre « Sous-titres, silences, détourage, voix : l'IA fait le gros du travail. Gratuit ou Pro. »
+- **Signature :** « L'IA monte. Tu retouches. Tu publies. »
+- **Titre complet :** « Monte tes vidéos avec l'IA dans CapCut », sous-titre « Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies ».
 - **Règle de marque :** CapCut est une marque de ByteDance. Le nom peut être écrit en texte (usage descriptif), mais on ne reproduit **jamais** son logo, son icône ni son interface exacte dans les visuels générés : écran flou ou interface de montage générique (pistes colorées, forme d'onde, tête de lecture). Ajouter en bas de la page de vente : « CapCut est une marque de ses propriétaires respectifs. Formation indépendante, non affiliée. »
 
 ### Couleurs
@@ -40,7 +40,7 @@ Fine bande horizontale en bas des visuels (hauteur 6 % du visuel) : 3 pistes arr
 - Emojis autorisés avec parcimonie (1 par phrase maximum : 🎬 ✅ 🔥 ✂️).
 
 ### Ambiance
-Chaleureuse, vraie, accessible. On montre des gens ordinaires d'Afrique francophone (commerçantes, étudiants, formateurs) en train de **monter** leurs vidéos, sur téléphone ou ordinateur portable, dans des lieux réels : maquis, boutique, salon, terrasse, cybercafé. Gestes typiques : doigt qui fait glisser un clip, pouce qui coupe, casque audio sur les oreilles, micro-cravate posé sur la table, écran avec timeline colorée floue, sous-titres qui apparaissent sur une vidéo verticale. Lumière naturelle (fin d'après-midi dorée, lumière de fenêtre). Pas de décor futuriste, pas de robots, pas d'hologrammes, pas de « néons bleus IA ». Le message visuel : « le montage, c'est simple et c'est pour toi ».
+Chaleureuse, vraie, accessible. On montre des gens ordinaires d'Afrique francophone (commerçantes, étudiants, formateurs) en train de **faire monter et retoucher** leurs vidéos : ordinateur portable avec une fenêtre de discussion générique à côté d'une timeline, puis retouches sur ordinateur ou téléphone, dans des lieux réels : maquis, boutique, salon, terrasse, cybercafé. Gestes typiques : doigt qui fait glisser un clip, pouce qui coupe, casque audio sur les oreilles, micro-cravate posé sur la table, écran avec timeline colorée floue, sous-titres qui apparaissent sur une vidéo verticale. Lumière naturelle (fin d'après-midi dorée, lumière de fenêtre). Pas de décor futuriste, pas de robots, pas d'hologrammes, pas de « néons bleus IA ». Le message visuel : « le montage, c'est simple et c'est pour toi ».
 
 ---
 
@@ -86,12 +86,12 @@ Conseil : générer l'image **sans texte**, puis ajouter tous les textes, la ban
 **Texte à afficher :**
 - Haut : logo `MONTE TES VIDÉOS IA` / `dans CapCut`
 - Titre : **Monte tes vidéos avec l'IA dans CapCut**
-- Sous-titre : Sous-titres, silences, détourage, voix : l'IA fait le gros du travail
-- Pastille orange : 10 modules + 100 prompts
+- Sous-titre : Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies
+- Pastille orange : 28 leçons + 100 prompts
 - Bas : bande timeline
 
 **Prompt image :**
-> Photo carrée. Awa, femme ivoirienne de 28 ans (peau brun foncé chaude, visage ovale, pommettes hautes, petite cicatrice claire au-dessus du sourcil gauche, taches de rousseur sombres sur le nez, tresses fines noires en demi-queue, créoles dorées, chemise wax orange et vert sur débardeur blanc, montre en cuir marron), assise à une table en bois dans un maquis à Cocody, Abidjan, tient son téléphone Android à deux mains à l'horizontale, le pouce droit posé sur l'écran comme pour faire glisser un clip. L'écran, légèrement flou, montre une interface de montage générique : une vidéo en haut et dessous des pistes colorées orange et verte avec une forme d'onde audio. Elle sourit en coin, satisfaite, les sourcils légèrement levés. Sur la table : des écouteurs filaires enroulés, une bouteille de bissap embuée, un carnet avec des notes manuscrites illisibles. Arrière-plan flou : chaises en plastique colorées, plantes. Cadrage plan poitrine, sujet à droite pour laisser l'espace du titre à gauche. Objectif 50 mm, f/2, lumière dorée de fin d'après-midi venant de la gauche, ombres douces. Ambiance chaleureuse et fière. + bloc réalisme.
+> Photo carrée. Awa, femme ivoirienne de 28 ans (peau brun foncé chaude, visage ovale, pommettes hautes, petite cicatrice claire au-dessus du sourcil gauche, taches de rousseur sombres sur le nez, tresses fines noires en demi-queue, créoles dorées, chemise wax orange et vert sur débardeur blanc, montre en cuir marron), assise à une table en bois dans un maquis à Cocody, Abidjan, devant un ordinateur portable ouvert dont l'écran, légèrement flou, montre à gauche une fenêtre de discussion générique (blocs de texte, sans logo) et à droite une interface de montage générique : une vidéo verticale en aperçu et dessous des pistes colorées orange et verte avec une forme d'onde audio. Elle tient son téléphone Android dans la main gauche, la main droite sur le pavé tactile. Elle sourit en coin, satisfaite, les sourcils légèrement levés, comme si le montage venait d'apparaître tout seul. Sur la table : des écouteurs filaires enroulés, une bouteille de bissap embuée, un carnet avec des notes manuscrites illisibles. Arrière-plan flou : chaises en plastique colorées, plantes. Cadrage plan poitrine, sujet à droite pour laisser l'espace du titre à gauche. Objectif 50 mm, f/2, lumière dorée de fin d'après-midi venant de la gauche, ombres douces. Ambiance chaleureuse et fière. + bloc réalisme.
 
 ### V2 — Couverture large (16:9)
 **Texte :** identique à V1, titre à gauche sur 2 lignes, bouton orange « Commencer maintenant ».
@@ -103,53 +103,54 @@ Conseil : générer l'image **sans texte**, puis ajouter tous les textes, la ban
 Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module en très grand (Montserrat 800, Orange), titre en Sable (4 mots maximum), petite ligne d'accroche en Inter, bande timeline en bas.
 
 **V3 — M0 : Bienvenue**
-- Texte : `MODULE 0` / **Bienvenue !** / « Ce que tu vas savoir monter »
+- Texte : `MODULE 0` / **Bienvenue !** / « L'IA monte, tu retouches »
 - Prompt : Koffi (homme ivoirien de 34 ans, peau brun moyen, barbe courte avec quelques poils gris au menton, lunettes à monture noire rectangulaire, chemise en lin bleu clair manches retroussées) assis dans son salon à Dakar, quartier Mermoz, fait un signe de bienvenue de la main face caméra, sourire franc, légèrement penché en avant. À côté de lui sur la table basse : son ordinateur portable gris ouvert, écran flou montrant une timeline de montage colorée, un casque audio posé dessus. Canapé en tissu beige, rideaux légers, ventilateur sur pied flou en arrière-plan. Plan poitrine, regard caméra, sujet à droite. Objectif 50 mm, f/2.2, lumière de fenêtre douce à gauche. Ambiance accueillante. + bloc réalisme.
 
-**V4 — M1 : Prise en main CapCut, gratuit vs Pro**
-- Texte : `MODULE 1` / **Prise en main** / « Gratuit ou Pro ? »
+**V4 — M1 : Préparer ton poste de montage**
+- Texte : `MODULE 1` / **Ton poste de montage** / « CapCut, fichiers, couronne »
 - Prompt : Plongée à 60° sur une table en bois éraflée à Lomé. Les mains d'Awa (peau brun foncé, ongles courts au vernis orange un peu écaillé, montre en cuir marron) tiennent le téléphone Android noir à coque transparente jaunie à côté d'un ordinateur portable ouvert. Les deux écrans, flous, affichent la même interface de montage générique (pistes colorées, tête de lecture), sans aucun logo. L'index d'Awa touche l'écran du téléphone comme pour découvrir un menu. Tasse de café, chargeur emmêlé, petit carnet avec deux colonnes manuscrites illisibles. Objectif 35 mm, f/2.8, lumière naturelle de matinée. + bloc réalisme.
 
-**V5 — M2 : Préparer son montage avec l'IA**
-- Texte : `MODULE 2` / **Prépare ton montage** / « L'IA fait ton plan »
-- Prompt : Awa (même description que V1) assise sur une terrasse d'immeuble à Cotonou, ordinateur portable sur les genoux (écran flou montrant une fenêtre de discussion générique avec des blocs de texte, sans logo), téléphone posé à côté d'elle avec une liste de clips vidéo en vignettes floues. Elle relit en tenant un stylo entre les dents, un carnet ouvert avec une liste numérotée manuscrite illisible. Linge qui sèche, antennes paraboliques, ciel légèrement voilé en arrière-plan. Plan taille, sujet à droite. Objectif 50 mm, f/2, lumière de fin d'après-midi rasante. Ambiance organisée, détendue. + bloc réalisme.
+**V5 — M2 : Connecter l'IA à CapCut** ⭐
+- Texte : `MODULE 2` / **Connecte l'IA** / « 3 chemins : A, B, C »
+- Prompt : Plan par-dessus l'épaule d'Awa (même description que V1), assise à une table en bois dans son salon à Abidjan devant un ordinateur portable ouvert. L'écran, légèrement flou, est partagé en deux fenêtres côte à côte : à gauche une fenêtre de discussion générique avec des bulles de texte, à droite une interface de montage générique avec des pistes colorées orange et verte qui viennent d'apparaître (sans aucun logo ni texte lisible). Awa a la main droite sur le pavé tactile, la gauche levée en petit geste de victoire, on devine son sourire de profil. Sur la table : son téléphone, un carnet avec trois lignes manuscrites illisibles cochées. Rideaux légers, lumière de fenêtre de matinée. Objectif 35 mm, f/2.2. Ambiance « ça marche ! ». + bloc réalisme.
 
-**V6 — M3 : Couper vite avec l'IA**
-- Texte : `MODULE 3` / **Coupe vite** / « Silences supprimés en 1 clic »
-- Prompt : Gros plan serré sur le téléphone tenu à l'horizontale par les deux mains d'Awa (ongles courts au vernis orange écaillé, montre en cuir marron). L'écran, légèrement flou mais compréhensible, montre une timeline générique : une longue piste vidéo découpée en plusieurs morceaux avec des petits vides entre eux, et une forme d'onde audio verte avec des parties plates. Le pouce droit appuie sur l'écran. En arrière-plan très flou : son visage concentré, lèvres pincées. Table de maquis en bois, lumière dorée de fin d'après-midi. Objectif 85 mm, f/2, profondeur de champ très faible. + bloc réalisme.
+**V6 — M3 : Écrire le script avec l'IA**
+- Texte : `MODULE 3` / **Ton script** / « Une phrase par ligne »
+- Prompt : Awa (même description que V1) assise sur une terrasse d'immeuble à Cotonou, ordinateur portable sur les genoux (écran flou montrant une fenêtre de discussion générique avec des blocs de texte, sans logo), téléphone posé à côté d'elle. Elle relit en tenant un stylo entre les dents, un carnet ouvert avec un texte court manuscrit illisible, une phrase par ligne. Linge qui sèche, antennes paraboliques, ciel légèrement voilé en arrière-plan. Plan taille, sujet à droite. Objectif 50 mm, f/2, lumière de fin d'après-midi rasante. Ambiance organisée, détendue. + bloc réalisme.
 
-**V7 — M4 : Sous-titres IA**
-- Texte : `MODULE 4` / **Sous-titres IA** / « Automatiques et animés »
+**V7 — M4 : Le prompt de montage et l'envoi des rushes** ⭐
+- Texte : `MODULE 4` / **L'IA monte** / « Prompt + rushes = projet »
+- Prompt : Awa (même description que V1) assise à une table dans sa boutique de pagnes à Treichville, son téléphone relié par un câble USB à un ordinateur portable ouvert. L'écran de l'ordinateur, flou, montre à gauche un dossier de vignettes vidéo numérotées (illisibles) et à droite une fenêtre de discussion générique avec un long bloc de texte en cours d'envoi. Elle tape au clavier, concentrée, la langue légèrement coincée au coin des lèvres. Pagnes colorés empilés en arrière-plan, lumière du jour filtrée par une bâche orange. Plan taille trois quarts, sujet à droite. Objectif 35 mm, f/2.8. + bloc réalisme.
+
+**V8 — M5 : Retoucher dans CapCut, coupes et sous-titres IA**
+- Texte : `MODULE 5` / **Coupes et sous-titres** / « Tu retouches le brouillon »
 - Prompt : Par-dessus l'épaule d'Awa (même description que V1), on voit l'écran de son téléphone tenu verticalement : une vidéo verticale d'une vendeuse de jus de gingembre souriante, avec en bas de l'image deux lignes de sous-titres blancs épais à contour sombre, un mot surligné en orange (lettres floues, non lisibles). Awa sourit en regardant le résultat. Ruelle animée du Plateau à Abidjan floue en arrière-plan, bouteilles de jus dorées. Objectif 35 mm, f/2.8, lumière de midi tamisée par un auvent. Ambiance « ça y est, c'est pro ». + bloc réalisme. *(Astuce : remplacer les faux sous-titres de l'écran par de vrais sous-titres lisibles dans Canva.)*
 
-**V8 — M5 : Image et cadrage IA**
-- Texte : `MODULE 5` / **Image et cadrage** / « Détourage et format auto »
-- Prompt : Koffi (même description que V3) assis à son bureau dans une petite pièce à Abidjan, devant son ordinateur portable. Sur l'écran flou, deux aperçus côte à côte d'une même personne : à gauche une vidéo horizontale, à droite la même vidéo recadrée en vertical, le fond remplacé par une couleur unie orange (détourage). Koffi pointe l'écran avec un stylo, sourcils levés, impressionné. Lampe de bureau, plante, post-it orange sur le bord de l'écran. Plan taille trois quarts. Objectif 35 mm, f/2.2, lumière de fenêtre latérale mêlée à la lampe chaude. + bloc réalisme.
-
-**V9 — M6 : Son IA**
-- Texte : `MODULE 6` / **Son IA** / « Voix claire, bruit en moins »
-- Prompt : Awa (même description que V1) dans sa chambre à Abidjan, assise au bord du lit, casque audio fermé sur les oreilles, les yeux mi-clos, concentrée sur l'écoute. Un micro-cravate avec son fil est posé sur la table de chevet à côté de son téléphone, dont l'écran flou montre une grande forme d'onde verte. Une couverture épaisse accrochée au mur derrière elle pour étouffer l'écho. Plan poitrine, profil trois quarts. Objectif 85 mm, f/1.8, lumière de lampe de chevet chaude + lumière de fenêtre bleutée. Ambiance studio fait maison. + bloc réalisme.
+**V9 — M6 : Retoucher l'image et le son avec l'IA**
+- Texte : `MODULE 6` / **Image et son** / « Cadrage net, voix claire »
+- Prompt : Koffi (même description que V3), un casque audio fermé autour du cou, assis à son bureau dans une petite pièce à Abidjan, devant son ordinateur portable. Sur l'écran flou, deux aperçus côte à côte d'une même personne : à gauche une vidéo horizontale, à droite la même vidéo recadrée en vertical, le fond remplacé par une couleur unie orange (détourage). Koffi pointe l'écran avec un stylo, sourcils levés, impressionné. Lampe de bureau, plante, post-it orange sur le bord de l'écran. Plan taille trois quarts. Objectif 35 mm, f/2.2, lumière de fenêtre latérale mêlée à la lampe chaude. + bloc réalisme.
 
 **V10 — M7 : Style pro**
 - Texte : `MODULE 7` / **Style pro** / « Transitions, effets, couleurs »
 - Prompt : Awa (même description que V1) assise à un bureau dans un cybercafé de Douala, ordinateur portable ouvert. L'écran flou montre une timeline générique et, au-dessus, un aperçu vidéo d'une femme en pagne avec des couleurs chaudes et un petit panneau de réglages de couleur avec des curseurs. Sa main fait glisser le doigt sur le pavé tactile, l'autre main posée sur son menton, expression appliquée et fière. Autres clients flous en arrière-plan, néon blanc au plafond mélangé à la lumière du jour. Plan taille trois quarts. Objectif 35 mm, f/2. + bloc réalisme.
 
-**V11 — M8 : Atelier pub qui vend**
-- Texte : `MODULE 8` / **Atelier pub** / « Une vidéo qui vend »
+**V11 — M8 : Atelier, l'IA monte notre pub de A à Z**
+- Texte : `MODULE 8` / **Atelier pub** / « L'IA monte, tu finis »
 - Prompt : Awa (même description que V1) dans sa boutique de pagnes à Treichville, montre fièrement l'écran de son téléphone à une cliente (femme d'une cinquantaine d'années, foulard vert, lunettes de lecture sur le front) qui sourit, surprise. Sur l'écran flou : une vidéo verticale de pagnes avec de grands sous-titres et un bandeau orange en bas (texte illisible). Pagnes colorés en arrière-plan. Plan moyen des deux femmes, Awa à droite. Objectif 35 mm, f/2.8, lumière naturelle chaude. Ambiance de réussite partagée. + bloc réalisme.
 
-**V12 — M9 : Bonus et publication**
-- Texte : `MODULE 9` / **Publie !** / « + 100 prompts bonus »
+**V12 — M9 : Publier, vendre et aller plus loin**
+- Texte : `MODULE 9` / **Publie et vends** / « + 100 prompts bonus »
 - Prompt : Awa (même description que V1) debout sur la terrasse d'un immeuble à Abidjan au coucher du soleil, téléphone dans une main, le pouce au-dessus de l'écran comme pour appuyer sur « publier » (écran flou, une barre de progression verte visible), l'autre bras levé en signe de victoire, rire spontané les yeux plissés. Skyline flou du Plateau et lagune Ébrié en arrière-plan. Plan taille, contre-jour doux avec halo doré dans les cheveux. Objectif 50 mm, f/2. Ambiance de célébration authentique. + bloc réalisme. *(Alternative sans génération : utiliser `05_succes.jpg`.)*
 
 ### V13 — Visuel de la page de vente (bannière héros 16:9, recadrage 4:5 pour mobile)
 **Texte :**
-- Surtitre (Vert) : FORMATION EN LIGNE · CAPCUT + IA
-- Titre : **Monte des vidéos pro en quelques clics, grâce à l'IA de CapCut**
-- Sous-titre : Sous-titres automatiques, silences coupés, détourage, voix propre. Claude, ChatGPT ou Gemini comme assistants. Version gratuite ou Pro.
-- Puces : ✅ 10 modules courts et pratiques ✅ 100 prompts prêts à copier ✅ Atelier : ta pub qui vend
-- Prix : ~~25 000 FCFA~~ **15 000 FCFA** (prix de lancement)
+- Surtitre (Vert) : FORMATION EN LIGNE · L'IA CONNECTÉE À CAPCUT
+- Titre : **Monte tes vidéos avec l'IA dans CapCut**
+- Sous-titre : Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies.
+- Puces : ✅ 28 leçons en 10 modules (≈ 4 h 25) ✅ ChatGPT ou Claude connecté à CapCut, ou la méthode sans connecteur ✅ 100 prompts pour monter avec l'IA dans CapCut ✅ Atelier : l'IA monte une vraie pub
+- Prix : ~~25 000 FCFA~~ **15 000 FCFA** (prix de lancement) · Premium ~~50 000~~ **30 000 FCFA**
 - Bouton orange : **Je commence aujourd'hui**
+- Petite ligne sous le bouton : « Ordinateur (Windows ou Mac) nécessaire pour la connexion. App CapCut dans ChatGPT selon ton pays ; connecteur Claude communautaire, non officiel, selon ta version de CapCut. »
 - Mention bas de page : « CapCut est une marque de ses propriétaires respectifs. Formation indépendante, non affiliée. »
 
 **Prompt image :**
@@ -157,8 +158,8 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 
 ### V14 — Publicité 9:16 (Story / Reel)
 **Texte :**
-- Haut : **J'ai monté cette vidéo en 10 min avec l'IA 🎬**
-- Milieu : Sous-titres auto. Silences coupés. Son propre.
+- Haut : **L'IA monte. Je retouche. Je publie. 🎬**
+- Milieu : Connecte l'IA à CapCut. Envoie tes vidéos. Ouvre le projet.
 - Bas : ~~25 000~~ **15 000 FCFA** · Prix de lancement
 - Bouton : 👉 Envoie « MONTAGE » en message
 
@@ -168,9 +169,9 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 
 ### V15 — Publicité 1:1 (fil Facebook / Instagram), avant / après
 **Texte :**
-- Titre : **Tes rushs bruts → une vidéo pro, avec l'IA de CapCut**
-- Étiquettes : à gauche « AVANT : 2 h de montage » / à droite « APRÈS : 10 min avec l'IA »
-- Bandeau : Sous-titres · Silences · Détourage · Voix
+- Titre : **Tes vidéos brutes → l'IA monte dans CapCut → tu retouches**
+- Étiquettes : à gauche « AVANT : tu montes tout seul » / à droite « APRÈS : l'IA monte, tu retouches »
+- Bandeau : Script · Prompt · L'IA monte · Tu publies
 - Prix : **15 000 FCFA** au lieu de 25 000
 - Bouton : Envoyer un message
 
@@ -180,9 +181,9 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 
 ### V16 — Publicité 4:5 (fil portrait)
 **Texte :**
-- Haut : **Tu filmes, mais tu bloques au montage ?**
-- Milieu : Je te montre comment l'IA de CapCut monte pour toi, même en version gratuite.
-- Puces : ✅ 10 modules ✅ 100 prompts ✅ Atelier pub
+- Haut : **Tu filmes, mais le montage te bloque ?**
+- Milieu : Je te montre comment connecter l'IA à CapCut pour qu'elle monte tes vidéos. Toi, tu retouches.
+- Puces : ✅ 28 leçons ✅ 100 prompts ✅ Atelier pub
 - Bas : **15 000 FCFA** · Clique et commence aujourd'hui
 
 **Prompt image :**
@@ -196,7 +197,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Sous le titre : « Durée : X min » (Inter, Sable 70 %).
 - Moitié droite : photo du module (V3 à V12) recadrée dans un rectangle à coins arrondis 24 px.
 - En bas : bande timeline sur toute la largeur ; en bas à droite, logo `MONTE TES VIDÉOS IA` / `dans CapCut`.
-- Exemple rempli : `MODULE 4 · LEÇON 4.1` / **Générer les sous-titres automatiques** / Durée : 8 min.
+- Exemple rempli : `MODULE 4 · LEÇON 4.1` / **Écrire un prompt de montage que l'IA comprend** / Durée : 10 min.
 
 **Prompt image de fond optionnel (texture) :**
 > Photo macro d'un tissu wax plié, motifs orange et vert sur fond bleu nuit, fibres de coton visibles, légère lumière rasante de côté, très faible profondeur de champ, objectif macro 100 mm. À utiliser à 15 % d'opacité derrière le fond Nuit. Sans texte, sans logo.
@@ -205,7 +206,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 
 ## 6. Six prompts de plans VIDÉO pour la publicité (9:16, 6 à 8 s) — OPTIONNELS
 
-*Ces prompts sont **optionnels** : la pub sera montée dans CapCut à partir des 7 images existantes (`/home/user/test/formation/images/`, avec mouvements de caméra, zooms lents et transitions), plus de vrais enregistrements d'écran du montage. Ne les utiliser que si le directeur valide un budget pour une variante animée. Outil conseillé : Google Flow / Veo 3.1 (« Ingredients » avec `00_awa_reference.jpg` pour garder le même visage), sinon Kling, Seedance ou HeyGen. Aucune parole dans les clips : la voix off est ajoutée au montage.*
+*Ces prompts sont **optionnels** : la pub est montée (par l'IA, dans l'atelier du module 8) à partir des 6 images existantes `01_probleme` à `06_appel_action` (`/home/user/test/formation/images/`, avec zooms lents), `00_awa_reference.jpg` servant seulement de référence de visage. Ne les utiliser que si Fabrice valide un budget (coût annoncé avant) pour une variante animée. Outil conseillé : Google Flow / Veo 3.1 (« Ingredients » avec `00_awa_reference.jpg` pour garder le même visage), sinon Kling, Seedance ou HeyGen. Aucune parole dans les clips : la voix off est ajoutée au montage.*
 
 **Description identique d'Awa à coller dans CHAQUE prompt :**
 > Awa, femme ivoirienne de 28 ans, peau brun foncé chaude, visage ovale, pommettes hautes, petite cicatrice claire au-dessus du sourcil gauche, taches de rousseur sombres sur le nez, cheveux naturels en tresses fines noires mi-longues attachées en demi-queue, petites créoles dorées, chemise en wax à motifs orange et vert ouverte sur un débardeur blanc, montre à bracelet en cuir marron, téléphone Android noir dans une coque transparente légèrement jaunie.
@@ -231,9 +232,9 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 **Plan 6 — L'appel à l'action (0-8 s)**
 > [Description d'Awa]. Même terrasse, lumière dorée. Awa face caméra, regarde directement l'objectif avec un sourire confiant et chaleureux, fait un signe de la main pour inviter à la rejoindre, puis pointe le doigt vers le bas du cadre (là où sera le bouton). Elle laisse de l'espace en haut et en bas du cadre pour les textes ajoutés au montage. Caméra fixe à hauteur des yeux, plan taille. Objectif 35 mm. Durée 8 s. [Bloc commun].
 
-**Correspondance avec les images existantes (montage principal, sans génération vidéo) :** Plan 1 → `01_probleme.jpg` · Plan 2 → `02_declic.jpg` · Plan 3 → `03_tournage.jpg` · Plan 4 → `04_montage.jpg` · Plan 5 → `05_succes.jpg` · Plan 6 → `06_appel_action.jpg`. Dans CapCut : effet zoom lent (« Ken Burns ») ou mouvement de caméra IA sur chaque image, insérer entre les plans 4 et 5 de vrais enregistrements d'écran (sous-titres auto, suppression des silences, détourage).
+**Correspondance avec les images existantes (montage principal, sans génération vidéo) :** Plan 1 → `01_probleme.jpg` · Plan 2 → `02_declic.jpg` · Plan 3 → `03_tournage.jpg` · Plan 4 → `04_montage.jpg` · Plan 5 → `05_succes.jpg` · Plan 6 → `06_appel_action.jpg`. Ordre dans la pub (voir 03_VIDEO_PROMO.md) : 01 → 03 → 02 → 04 → 05 → 06. Dans CapCut : zoom lent (images clés) sur chaque image. Variante possible pour un second angle (J7 du plan de boost) : insérer après le plan 4 un vrai enregistrement d'écran où l'on envoie les fichiers à l'IA puis où le projet s'ouvre dans CapCut.
 
-**Montage conseillé (CapCut) :** environ 40 s, voix off de 03_VIDEO_PROMO.md par-dessus, sous-titres selon la charte (section 1), pas de faux compteur de vues ni de faux chiffres de ventes en surimpression (publicité trompeuse, refusée par Meta/TikTok), écran final Nuit + prix Orange sur les 2 dernières secondes.
+**Montage conseillé (CapCut) :** environ 39,5 s, voix off de 03_VIDEO_PROMO.md par-dessus, sous-titres selon la charte (section 1), pas de faux compteur de vues ni de faux chiffres de ventes en surimpression (publicité trompeuse, refusée par Meta/TikTok), écran final Nuit + prix Orange sur les 2 dernières secondes.
 
 ---
 
@@ -244,5 +245,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - [ ] Mains et doigts vérifiés sur chaque image (régénérer sinon).
 - [ ] Aucun logo ni interface exacte de CapCut (ou d'une autre marque) : écrans flous ou génériques.
 - [ ] Mention « Formation indépendante, non affiliée » sur la page de vente.
-- [ ] Prix identiques partout : 15 000 FCFA au lieu de 25 000.
+- [ ] Prix identiques partout : 15 000 FCFA au lieu de 25 000 (Premium 30 000 au lieu de 50 000) ; « 28 leçons », « 10 modules ».
+- [ ] Aucun chiffre non prouvé (« en 10 min », « 2 h de montage », vues, ventes) et aucune fonction CapCut présentée comme gratuite.
+- [ ] Page de vente : ligne « ordinateur nécessaire · ChatGPT selon pays · connecteur Claude non officiel » visible sous le bouton.
 - [ ] Zones de sécurité respectées sur les formats 9:16.

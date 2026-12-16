@@ -1,7 +1,7 @@
 # Formation : « Monte tes vidéos avec l'IA dans CapCut »
 ### Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies
 
-**Promesse :** en 7 jours, tu sais connecter une IA (ChatGPT ou Claude) à CapCut, lui donner ton script, tes rushes et un prompt de montage, la laisser préparer le projet dans CapCut, puis le retoucher toi-même (sous-titres IA, son, cadrage) et publier une vidéo prête à vendre.
+**Promesse :** en 7 jours, tu sais connecter une IA (ChatGPT ou Claude) à CapCut, lui donner ton script, tes rushes et un prompt de montage, la laisser préparer le projet dans CapCut (ou, sans connecteur, te dicter la recette de montage), puis le retoucher toi-même (sous-titres IA, son, cadrage) et publier une vidéo prête à vendre.
 
 **Ce qui nous rend différents :** les formations « crée des vidéos avec l'IA » sont partout. Ici, on t'apprend ce que presque personne ne montre : **faire monter tes propres vidéos par l'IA, directement dans CapCut**, puis finir le travail comme un pro avec les fonctions IA de CapCut.
 

@@ -1160,8 +1160,10 @@ Produit : la formation « Monte tes vidéos avec l'IA dans CapCut »
 Prix : 15 000 FCFA au lieu de 25 000, prix de lancement
 Cible : commerçants et créateurs d'Afrique francophone qui filment au téléphone mais bloquent au montage
 Action finale : cliquer sur le bouton
-J'ai 6 images dans cet ordre : 1. femme découragée devant son téléphone, 2. déclic devant l'ordinateur, 3. elle se filme dans sa boutique, 4. elle monte sur son téléphone, 5. elle est heureuse du résultat, 6. elle invite à la rejoindre.
-Le texte suit ces images dans l'ordre. 100 mots maximum, phrases courtes, tutoiement, aucune promesse de gain chiffré.
+Message central : l'IA, connectée à CapCut, monte TES propres vidéos ; tu ouvres le projet dans CapCut, tu retouches, tu publies.
+Contenu : 28 leçons, 100 prompts pour monter avec l'IA dans CapCut, un groupe d'entraide.
+J'ai 6 images dans cet ordre : 1. femme découragée devant son téléphone, 2. elle se filme dans sa boutique, 3. déclic devant l'ordinateur, 4. elle monte sur son téléphone, 5. elle est heureuse du résultat, 6. elle invite à la rejoindre.
+Le texte suit ces images dans l'ordre. 100 mots maximum, phrases courtes, tutoiement, aucune promesse de gain chiffré, aucune fausse urgence.
 ```
 
 🎥 **Texte :**
@@ -1174,11 +1176,11 @@ Je range mon dossier : les six images numérotées, « voix-off.mp3 », « musiq
 Tu es un monteur vidéo professionnel spécialisé dans les publicités courtes.
 Monte une publicité à partir des fichiers du dossier [CHEMIN OU FICHIERS JOINTS].
 
-1. FORMAT : 9:16, 1080x1920, durée = durée de voix-off.mp3 + 1 seconde.
-2. ORDRE : 01_probleme.jpg, 02_declic.jpg, 03_tournage.jpg, 04_montage.jpg, 05_succes.jpg, 06_appel_action.jpg. Chaque image commence quand la phrase correspondante de la voix off commence. Texte de la voix off : [COLLER].
+1. FORMAT : 9:16, 1080x1920, durée = durée de voix-off.mp3 + 2 secondes (écran final avec le prix).
+2. ORDRE : 01_probleme.jpg, 03_tournage.jpg, 02_declic.jpg, 04_montage.jpg, 05_succes.jpg, 06_appel_action.jpg. Chaque image commence quand la phrase correspondante de la voix off commence. Texte de la voix off : [COLLER].
 3. COUPES : changement d'image au début des phrases, jamais au milieu d'un mot.
-4. TEXTES : accroche « Tu filmes… mais tu bloques au montage ? » en gros sur les 3 premières secondes ; « 25 000 FCFA » barré puis « 15 000 FCFA » en très gros quand la voix annonce le prix ; pas de sous-titres (je les ferai dans CapCut).
-5. MOUVEMENTS : zoom lent sur chaque image, 10 à 15 %, en alternant : avant, avant, glissement à droite, avant vers le téléphone, arrière, avant vers le visage.
+4. TEXTES : accroche « Tu filmes… mais le montage te bloque ? » en gros sur les 3 premières secondes ; « 25 000 FCFA » barré puis « 15 000 FCFA » en très gros quand la voix annonce le prix ; pas de sous-titres (je les ferai dans CapCut).
+5. MOUVEMENTS : zoom lent sur chaque image, 10 à 15 %, dans cet ordre : avant vers le visage, glissement à droite, arrière, avant vers le téléphone, avant, avant vers le visage.
 6. SON : voix-off.mp3 au premier plan ; musique.mp3 à 15 %, fondu de sortie.
 7. FIN : « Clique sur le bouton » sur les 3 dernières secondes.
 8. À ÉVITER : transitions, effets clignotants, éléments payants.
@@ -1242,7 +1244,7 @@ Le brouillon est prêt. Dans la leçon suivante, on fait la finition : sous-titr
 
 🖥️ **Étapes :**
 1. **Sous-titres :** « Texte », « Sous-titres automatiques », français, sur la voix off. Corrige, surtout le nom de la formation et le prix.
-2. **Style :** police épaisse, blanc, contour sombre, 3 à 5 mots, zone sûre. Mots-clés en orange : « CapCut », « IA », « 15 000 », « aujourd'hui ».
+2. **Style :** police épaisse, blanc, contour sombre, 3 à 5 mots, zone sûre. Mots-clés en orange : « CapCut », « IA », « 15 000 », « bouton ».
 3. **Prix :** vérifie le « 25 000 » barré et le « 15 000 FCFA » en très gros. Si l'IA ne l'a pas fait, ajoute-les toi-même avec deux textes et une animation d'entrée courte sans couronne.
 4. **Son :** réduction de bruit sur la voix si besoin, musique à environ 15 %, un « ding » au moment du prix.
 5. **Appel à l'action :** « 👇 Clique sur le bouton » sur les 3 dernières secondes, dans la zone sûre, avec une petite flèche animée sans couronne.

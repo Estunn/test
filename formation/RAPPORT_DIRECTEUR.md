@@ -1,52 +1,60 @@
 # Rapport du directeur de production
-*Formation « Crée et monte tes vidéos avec l'IA » · relecture du 16 décembre 2026*
+*Formation « Monte tes vidéos avec l'IA dans CapCut » · sous-titre « Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies » · relecture complète du 16 décembre 2026, après le recentrage décidé par Fabrice*
 
 ## Verdict par livrable
 
 | Livrable | Verdict | Commentaire |
 |---|---|---|
-| 00_RECHERCHE_faisabilite.md | ✅ validé | Faits conformes à la référence (Sora fermé : app 26/04/2026, API 24/09/2026 ; CapCut dans ChatGPT selon pays ; Flow ≈ 50 crédits/jour, Lite ≈ 10/clip ; Vids : quelques vidéos/mois ; pas de vidéo dans Gemini gratuit ; AI Pro ≈ 1 000 crédits ; Claude : connecteurs + Claude Code). Promesse honnête. |
-| 01_PROGRAMME.md | ⚠️ corrigé | « 24 leçons » faux (27 en réalité), durées des modules et durée totale fausses, contenu des offres Essentiel/Premium contradictoire avec la pub. |
-| 02_SCRIPTS_LECONS.md | ⚠️ corrigé | Très bon : ton humain, pédagogie claire, chiffres toujours suivis de « vérifie dans ton compte », exercices concrets. 3 petites corrections. |
-| 02b_VOIX_OFF_lecon_0-1.txt | ✅ validé | Texte brut, nombres en lettres, aucune indication de mise en scène, nom de formation correct. |
-| 03_VIDEO_PROMO.md | ⚠️ corrigé | Script 40 s solide, hooks A/B, plan de boost chiffré et cohérent (total 21 000 FCFA). Nombre de leçons et durée à corriger. |
-| 03b_VOIX_OFF_promo.txt | ⚠️ corrigé | Texte brut conforme (≈ 104 mots, ≈ 40 s). Nombre de leçons corrigé. |
-| 04_VISUELS.md | ⚠️ corrigé | Charte et prompts réalistes de grande qualité. Deuxième nom de formation, fausse urgence et faux compteur de vues retirés. |
+| 00_RECHERCHE_faisabilite.md | ⚠️ corrigé | Faits justes (chemin A selon pays, chemin B non officiel et lié à la version de CapCut, Sora fermé, prix de CapCut Pro à revérifier). Le sous-titre était incomplet, la règle « CapCut dans ChatGPT = leçon bonus » était périmée, et l'ancienne promesse « créer et monter » restait affichée. |
+| 01_PROGRAMME.md | ⚠️ corrigé | Conforme : titre, sous-titre, 10 modules, 28 leçons, ≈ 4 h 25 (somme vérifiée : 265 min), prix, offres, bonus « 100 prompts pour monter avec l'IA dans CapCut ». Une seule retouche sur la promesse (chemin C). |
+| 02_SCRIPTS_LECONS.md | ⚠️ corrigé | Très bon : ton humain, pédagogie claire, les trois chemins présentés honnêtement, la règle de la couronne respectée, toujours un plan B. Durées identiques au programme. L'atelier du module 8 n'était plus aligné sur la nouvelle pub. |
+| 02b_VOIX_OFF_lecon_0-1.txt | ✅ validé | Identique au texte de la leçon 0.1, texte brut, bon titre, honnêteté sur les trois chemins et sur l'ordinateur. |
+| 03_VIDEO_PROMO.md | ⚠️ corrigé (réécrit en grande partie) | Il vendait l'ancien cœur (« les fonctions IA de CapCut + Claude/ChatGPT/Gemini pour le script ») et parlait de « plus de vingt-cinq leçons ». Positionnement, script plan par plan, accroches, annonces, légendes, hashtags et fiche de montage réécrits pour le nouveau cœur. Le plan de boost est conservé (total vérifié : 21 000 FCFA). |
+| 03b_VOIX_OFF_promo.txt | ⚠️ corrigé (réécrit) | Nouvelle voix off de 100 mots (≈ 37-38 s) : accroche → différence → méthode → offre → prix → appel à l'action. |
+| 04_VISUELS.md | ⚠️ corrigé | Charte et bloc réalisme excellents. Mais : ancien sous-titre « Gratuit ou Pro », miniatures calées sur les anciens modules, faux chiffres (« en 10 min », « 2 h de montage »), « même en version gratuite », outil de génération différent de la règle du projet. Tout est corrigé. |
 
 ## Corrections faites
 
-**Cohérence (nom, leçons, durée, prix)**
-1. **Nom unique retenu : « Crée et monte tes vidéos avec l'IA ».** Le nom concurrent « MONTE TA VIDÉO IA » (04_VISUELS) est supprimé ; logo devenu `CRÉE & MONTE TES VIDÉOS` + pastille `IA`.
-2. **27 leçons partout** (programme, script promo, voix off promo « Vingt-sept leçons courtes », textes d'annonce, visuels V1/V12/V15). La note « 24 vs 27 » dans les scripts est remplacée par un repère cohérent.
-3. **Durée totale : environ 4 h 15** (somme réelle des scripts : 254 min) au lieu de « 3 h 30 » (programme et annonce longue). Leçons de 4 à 15 min, 9 modules (0 à 8).
-4. **Durées des modules alignées sur les scripts** : M1 27, M2 32, M4 41, M5 23, M6 50, M7 31 min (M0, M3, M8 déjà justes).
-5. **Prix vérifiés partout** : 15 000 FCFA lancement / 25 000 normal (Premium 30 000 / 50 000). Conversions en euros justes.
-6. **Offres clarifiées** : la pub vend « groupe d'entraide » à 15 000 FCFA, alors le groupe est désormais inclus dans l'Essentiel ; le Premium = Essentiel + correction personnalisée de la vidéo du projet final.
+**Cohérence (titre, modules, leçons, prix, offres)**
+1. Le sous-titre officiel est maintenant complet partout (00, 04 : couverture, bannière, titre complet).
+2. **28 leçons** affichées partout dans la pub (voix off « Vingt-huit leçons », texte à l'écran « 28 LEÇONS », annonces, légendes, visuels V1, V13, V16). Il ne reste aucun « plus de vingt-cinq ».
+3. 04_VISUELS : les miniatures V3 à V12 suivent maintenant les 10 vrais modules (M1 Poste de montage, M2 Connecter l'IA, M3 Script, M4 Prompt et rushes, M5 Coupes et sous-titres, M6 Image et son, M7 Style pro, M8 Atelier « l'IA monte notre pub », M9 Publier et vendre). Deux nouveaux prompts d'image (M2 : discussion d'IA et timeline côte à côte ; M4 : téléphone relié à l'ordinateur, envoi des rushes). Exemple de la diapositive V17 aligné sur la leçon 4.1 (10 min).
+4. Les prix ont été vérifiés dans tous les fichiers : Essentiel 15 000 FCFA au lieu de 25 000, Premium 30 000 au lieu de 50 000. Les conversions en euros sont justes. L'option Premium est ajoutée dans l'annonce longue et dans la bannière V13.
+5. Plus aucune trace de l'ancien titre « Crée et monte tes vidéos avec l'IA » (recherche faite dans tous les livrables). Dans 00_RECHERCHE, les anciennes sections sur la génération (Flow, Vids) sont rangées sous « Contexte de la première orientation », et la promesse retenue y est mise à jour.
 
-**Exactitude et honnêteté**
-7. Leçon 1.3 : « vingt dollars ≈ douze à treize mille FCFA » → « onze à treize mille » (taux plus réaliste).
-8. Leçon 8.1 : « je la regarde et je te fais un retour » (promesse faite à tous) → retours dans le groupe + correction personnalisée réservée au Premium.
-9. Visuel V13 : « 72 h seulement » supprimé (fausse urgence, contredite par le plan de boost de 7 jours) → « Prix de lancement ».
-10. Visuels, montage de la pub : « compteur de vues animé » supprimé (faux chiffres = pub trompeuse, risque de refus Meta/TikTok).
-11. Visuels section 6 : précisé que les clips d'Awa illustrent les plans 1-3 et 9-10 ; les plans 4-6 de la promo restent de vrais enregistrements d'écran.
-12. Exemple V16 : durée de la leçon 2.2 corrigée (12 min).
+**La pub vend le nouveau cœur**
+6. 03 et 03b réécrits. Message : « l'IA connectée à CapCut monte TES vidéos, tu ouvres le projet dans CapCut, tu retouches, tu publies ». Les 6 images d'Awa sont gardées. L'ordre est 01 → 03 → 02 → 04 → 05 → 06, et 02_declic (Awa devant son ordinateur) est utilisée deux fois : un plan large, puis un cadrage serré sur l'écran au moment de « Sur ton ordinateur, tu connectes ChatGPT ou Claude à CapCut ». Cinq cartes numérotées montrent la méthode. Durée : 39,5 s.
+7. Quatre nouvelles accroches A/B (A : la question, B : le contre-pied, C : la curiosité, D : la douleur du soir). Chacune fait 14 à 15 mots, sans aucun chiffre inventé.
+8. **Point ouvert du producteur tranché :** la dernière ligne de l'annonce longue (« la formation te montre aussi comment t'en sortir sans elles ») est **gardée, car elle est vraie** : la leçon 1.2 a un tableau de plans B, et les modules 5 à 7 donnent un plan B à chaque fonction qui peut porter la couronne. Elle est complétée par ce qui est vrai sur la connexion (ordinateur, chemin A selon pays, chemin B non officiel, chemin C sans connecteur). La note au directeur est supprimée.
+9. Leçon 8.1 (02_SCRIPTS) alignée sur la pub : même ordre d'images, même accroche à l'écran (« Tu filmes… mais le montage te bloque ? »), mouvements dans le bon ordre, message central et contenu ajoutés au prompt de la voix off, durée « voix + 2 s ». Leçon 8.3 : le mot-clé « aujourd'hui », qui n'est plus dans la voix off, est remplacé par « bouton ».
 
-**Vente**
-13. Voix off et écran final de la promo : « Clique sur le lien » → « Clique sur le bouton » (cohérent avec l'objectif Messages et le bouton « Envoyer un message »).
+**Honnêteté**
+10. Écran final de la pub, annonce longue, légende TikTok longue et bannière V13 : mention « Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse ».
+11. Faux chiffres supprimés dans les visuels : « J'ai monté cette vidéo en 10 min » (V14) et « AVANT : 2 h / APRÈS : 10 min » (V15). « Même en version gratuite » (V16) et « Version gratuite ou Pro » (V13) sont aussi supprimés. Les nouvelles formulations décrivent la méthode, sans chiffre.
+12. La phrase « presque personne ne te le montre » est retirée de l'annonce longue, car on ne peut pas la prouver.
+13. 00_RECHERCHE : il n'y a pas de connecteur officiel en dehors de l'app ChatGPT ; c'est maintenant écrit clairement. Le chemin A n'est jamais présenté comme le seul passage possible.
+14. 01_PROGRAMME : la promesse mentionne maintenant le chemin C (« ou, sans connecteur, te dicter la recette de montage »).
+15. La règle de la couronne est respectée partout : aucune fonction CapCut n'est affirmée gratuite (une vérification a été ajoutée dans la checklist de 04 et dans la fiche d'export de 03).
 
-## À vérifier par le formateur avant le tournage
-- [ ] CapCut dans ChatGPT : disponible dans ton pays et sur ton ordinateur ? Sinon, tourner la leçon 6.3 en mode « aperçu + solution de secours » (déjà prévu dans le script).
-- [ ] Google Flow : crédits gratuits du jour et coût d'un clip Lite affichés dans ton compte.
-- [ ] Google Vids : compteur de vidéos gratuites du mois.
-- [ ] Connecteurs Claude (Canva, HeyGen, ElevenLabs) actifs sur ton abonnement, et crédits restants chez HeyGen / ElevenLabs.
-- [ ] Prix des abonnements (ChatGPT Plus, Google AI Pro, Claude Pro) dans ta devise.
-- [ ] Offre Premium : es-tu prêt à corriger personnellement chaque vidéo finale ? Sinon, ajuster l'offre avant la pub.
-- [ ] Groupe WhatsApp / Telegram créé, lien prêt ; plateforme de paiement (Mobile Money / Chariow / Systeme.io) et réponses rapides prêtes (répondre en moins de 15 min).
-- [ ] Bonus « 100 prompts » : il est promis partout (pub, programme, leçon 8.1) mais **pas encore écrit**. À livrer avant le lancement de la pub.
-- [ ] Jumeau numérique HeyGen : consentement enregistré. Étiquette « contenu généré par IA » activée sur chaque publication.
-- [ ] Clip raté réel pour la leçon 4.1 et vidéo finale de démo pour la leçon 0.1 (à produire pendant le tournage).
+**Règles du projet**
+16. 04_VISUELS : l'outil de production indiqué est maintenant **Nano Banana 3 via ElevenLabs**, avec le portrait de référence `00_awa_reference.jpg`. Le document rappelle aussi qu'aucune génération payante ne se fait sans annoncer le coût et obtenir l'accord de Fabrice. Les clips vidéo optionnels sont soumis à ce même accord.
+17. 03 : voix off avec la voix clonée « Voix Fabrice » dans ElevenLabs, générée seulement après annonce du coût et accord de Fabrice.
+
+**Bonus**
+18. « 100 prompts pour monter avec l'IA dans CapCut » : formulation exacte vérifiée dans le programme (bonus et tableau des offres), la leçon 9.3, la voix off, les annonces et la bannière V13.
+
+## Points restant à confirmer sur le PC du client
+- [ ] **Chemin B (bloquant pour tourner les leçons 2.3, 4.3 et 8.2) :** quel connecteur MCP CapCut choisir, son lien, ses prérequis (Python ou Node.js), la commande d'installation, le bloc de configuration pour Claude (app ordinateur) et pour Claude Code, le chemin du dossier des brouillons CapCut et les **versions de CapCut compatibles**. Il faut aussi vérifier qu'un brouillon s'ouvre vraiment et se lit sans média manquant.
+- [ ] **Chemin A :** l'app CapCut apparaît-elle dans ChatGPT pour ordinateur, sur le compte de Fabrice et dans son pays ? Où le projet s'ouvre-t-il (CapCut en ligne ou CapCut ordinateur) ? Quelles limites (durée, nombre de fichiers, abonnement) ?
+- [ ] Leçon 1.1 : le nom exact de l'option « emplacement des brouillons » dans les paramètres de CapCut, et l'endroit où s'affiche le numéro de version.
+- [ ] Prix de CapCut Pro affiché dans l'application (environ 19,99 $/mois aux États-Unis, prix local à relever), et les fonctions qui portent la couronne le jour du tournage.
+- [ ] La voix off de la pub : la générer avec « Voix Fabrice » (après accord sur le coût), mesurer la durée réelle (cible 37-38 s), puis recaler les temps du tableau de 03 sur l'audio.
+- [ ] La pub doit réellement être montée par l'IA pendant l'atelier du module 8 : l'accroche C et la promesse de la leçon 0.1 (démo) supposent que la démo est vraie.
+- [ ] À produire avant de lancer la pub boostée : le bonus « 100 prompts pour monter avec l'IA dans CapCut » et le guide d'installation des connecteurs (promis dans la pub et le programme).
+- [ ] Offre Premium : Fabrice confirme qu'il corrige lui-même chaque vidéo finale.
+- [ ] Groupe WhatsApp / Telegram, paiement Mobile Money et réponses rapides prêts (avec la phrase « ordinateur nécessaire pour la connexion »).
 
 ## Verdict global
 
-**✅ BON POUR PRODUCTION** (tournage des leçons, voix off et visuels).
-Condition avant de lancer la pub boostée : le bonus « 100 prompts » doit être rédigé et la vérification des chiffres ci-dessus faite le jour du tournage.
+**✅ BON POUR PRODUCTION** pour les leçons des modules 0, 1, 3, 5, 6, 7 et 9, pour la voix off de la pub et pour les visuels, après accord de Fabrice sur les coûts de génération.
+**En attente des tests sur le PC du client** pour les leçons 2.2, 2.3, 4.3 et 8.2. Ne pas lancer la pub boostée avant que le bonus « 100 prompts » et le guide des connecteurs soient rédigés.
