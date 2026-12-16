@@ -1,43 +1,29 @@
-Cette vidéo que tu viens de voir… je ne l'ai pas tournée avec une équipe. Pas de caméra à un million. Pas de monteur payé à la journée.
+Regarde bien ce qui vient de se passer.
 
-Je l'ai faite avec l'intelligence artificielle. Et une bonne partie, gratuitement.
+Dans ce dossier, j'avais mes vidéos brutes, celles que j'ai filmées avec mon téléphone. Et ma voix off.
 
-Bienvenue dans la formation « Crée et monte tes vidéos avec l'IA ».
+J'ai écrit à l'intelligence artificielle ce que je voulais. Mon script. Et comment je voulais que ma vidéo soit montée : l'ordre des plans, le rythme, les textes, la musique.
 
-Pendant les prochaines leçons, je vais te prendre par la main, étape par étape, pour que toi aussi, tu puisses faire des vidéos comme celle-là.
+L'IA a analysé mes fichiers. Et elle a préparé le montage, directement dans CapCut.
 
-Peut-être que tu as une boutique. Peut-être que tu vends des pagnes, des cosmétiques, des plats, des services. Peut-être que tu es formateur, ou que tu veux simplement lancer ta page TikTok ou Facebook.
+Quand j'ouvre CapCut, le projet est là. Les plans sont dans la timeline. Je n'ai plus qu'à vérifier, retoucher deux ou trois choses, ajouter mes sous-titres, et exporter.
 
-Dans tous les cas, tu as le même problème que tout le monde : tu sais que la vidéo, c'est ce qui marche aujourd'hui. Mais tu te dis : « Je ne sais pas monter. Je n'ai pas le matériel. Je n'ai pas le temps. »
+Bienvenue dans la formation « Monte tes vidéos avec l'IA dans CapCut ».
 
-Bonne nouvelle : avec l'IA, tout ça devient beaucoup plus simple.
+Tu as sûrement déjà vu des formations qui te disent : « l'IA crée ta vidéo à ta place ». Ici, c'est autre chose. Ici, l'IA monte TES vidéos. Avec ton visage, tes produits, ta boutique. Parce que c'est ça qui fait vendre.
 
-Regarde. Derrière cette vidéo, il y a trois choses.
+Peut-être que tu vends des pagnes, des cosmétiques, des plats, des services. Peut-être que tu es formateur, ou que tu veux faire grandir ta page TikTok ou Facebook. Tu filmes déjà avec ton téléphone. Mais au moment de monter, tu bloques. C'est long, c'est compliqué, tu ne sais pas par où commencer.
 
-Un script, écrit avec l'aide d'une IA : Claude, ChatGPT ou Gemini, peu importe.
+Dans cette formation, je te montre, étape par étape, comment connecter une IA à CapCut. Comment écrire ton script. Comment écrire le prompt de montage. Comment envoyer tes vidéos à l'IA. Et comment ouvrir le projet dans CapCut pour le retoucher toi-même, avec les outils d'IA de CapCut : sous-titres automatiques, nettoyage du son, recadrage.
 
-Des images et des petits plans vidéo, créés avec l'IA de Google ou filmés au téléphone.
+Je vais être honnête avec toi dès le début, parce que c'est important.
 
-Et un montage, fait dans une application gratuite, avec des sous-titres automatiques.
+Il y a plusieurs façons de connecter l'IA à CapCut. Il y a une façon officielle, avec ChatGPT, qui n'est pas encore disponible dans tous les pays. Il y a une façon avec Claude, grâce à un outil créé par la communauté, qui marche sur ordinateur mais qui n'est pas officiel. Et si aucune des deux ne marche chez toi, je te montre une troisième façon, qui marche partout : l'IA te dicte le montage, et tu l'exécutes dans CapCut en quelques minutes.
 
-À la fin de cette formation, tu sauras faire six choses.
+Donc personne n'est laissé de côté.
 
-Un : trouver des idées de vidéos, sans jamais être en panne.
+Et dans CapCut, certaines fonctions sont gratuites, d'autres sont payantes. Je t'apprendrai à les reconnaître, et je te donnerai toujours une solution gratuite.
 
-Deux : écrire un script qui accroche dès les trois premières secondes.
+Pour la connexion, il te faudra un ordinateur. Pour filmer et pour certaines retouches, ton téléphone suffit.
 
-Trois : créer tes plans vidéo et tes images avec l'IA.
-
-Quatre : mettre une voix off, ta voix ou une voix IA, et de la musique.
-
-Cinq : monter ta vidéo, avec les sous-titres, au bon format.
-
-Et six : la publier, et la booster avec un petit budget pour vendre.
-
-Je vais être honnête avec toi dès le début, parce que c'est important. Aucune IA ne fait tout toute seule. Celui qui te dit « tape une phrase et ta vidéo parfaite sort toute seule », il te vend du rêve.
-
-Ce que je vais te montrer, c'est une méthode qui marche vraiment. Avec la version gratuite si tu n'as pas de budget. Et avec la version payante si tu veux aller plus vite.
-
-Et à chaque fois qu'un chiffre peut changer, un nombre de crédits, un prix, je te dirai de vérifier dans ton compte. Parce que ces outils évoluent tous les mois.
-
-Prends un cahier, ou ouvre les notes de ton téléphone. On commence tout de suite avec la méthode qui va tout changer pour toi. On se retrouve dans la leçon suivante.
+Installe-toi. On se retrouve dans la leçon suivante.

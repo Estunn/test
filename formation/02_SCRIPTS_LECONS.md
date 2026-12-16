@@ -1,1689 +1,1429 @@
-# Scripts complets des leçons : « Crée et monte tes vidéos avec l'IA »
-### Claude · ChatGPT · Gemini, en version gratuite ou payante
+# Scripts complets des leçons : « Monte tes vidéos avec l'IA dans CapCut »
+### Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies
 
-*Version complète, mot à mot. Rédigée le 16 décembre 2026. Les offres d'IA changent vite : avant chaque tournage, revérifie les chiffres (crédits, prix, disponibilité par pays) dans ton propre compte.*
+*Version complète, mot à mot. Rédigée le 16 décembre 2026. CapCut, ChatGPT, Claude et les connecteurs changent souvent : avant chaque tournage, vérifie les menus, la disponibilité dans ton pays et les fonctions qui portent la couronne le jour J.*
 
 ---
 
 ## Mode d'emploi pour le tournage
 
-- **Légende :** 🎥 = face caméra · 🖥️ = enregistrement d'écran · ✍️ = texte à afficher à l'écran
+- **Légende :** 🎥 = face caméra · 🖥️ = enregistrement d'écran (ordinateur ou téléphone) · ✍️ = texte à afficher à l'écran
 - **Face caméra :** téléphone à hauteur des yeux, lumière de fenêtre devant toi, micro-cravate si possible.
-- **Écran :** OBS Studio (gratuit) sur ordinateur, ou l'enregistreur d'écran intégré du téléphone.
-- **Texte à dire :** tout ce qui est entre guillemets ou dans les paragraphes « Texte » se lit tel quel. Tu peux reformuler avec tes mots : l'important, c'est de rester naturel.
-- **Noms de boutons :** les applications changent souvent leurs menus. Quand le script dit « le nom peut varier », montre simplement à l'écran le bouton tel qu'il apparaît le jour du tournage.
-- **Les chiffres qui bougent** (crédits gratuits, prix, pays disponibles) sont toujours accompagnés de « vérifie dans ton compte ». Garde ces phrases : elles te protègent et rassurent l'élève.
-- **Repère :** 27 leçons, environ 4 h 15 au total, identiques au programme (01_PROGRAMME.md).
+- **Écran ordinateur :** OBS Studio (gratuit) ou l'enregistreur du système. Grossis le curseur de la souris. **Écran téléphone :** enregistreur intégré, affichage des appuis activé si possible.
+- **Texte à dire :** tout ce qui suit « 🎥 Texte » se lit tel quel. Tu peux reformuler avec tes mots : reste naturel.
+- **Étapes cliquables :** numérotées pour être montrées clic par clic. Elles décrivent l'action. **Les noms des boutons et des menus peuvent varier** selon la version, l'appareil, la langue et le pays : montre-les tels qu'ils apparaissent le jour du tournage.
+- **Notes de production** (en italique, entre crochets) : à ne pas lire. Les passages marqués **[À CONFIRMER SUR LE PC DU CLIENT]** seront complétés avec les détails techniques exacts testés (nom du connecteur, commande d'installation, chemin des brouillons).
+- **Règle « couronne » :** on ne dit jamais « cette fonction est gratuite ». On dit « regarde s'il y a la couronne ou le badge Pro chez toi », et on donne toujours le **plan B gratuit**.
+- **Règle « connecteurs » :** on présente toujours le chemin officiel (ChatGPT + CapCut, selon pays), le chemin communautaire (Claude + connecteur MCP, non officiel) et le chemin universel (recette de montage). On rappelle de **vérifier que le brouillon s'ouvre** et de **garder une copie de ses fichiers**.
+- **Projet fil rouge :** l'élève fait monter par l'IA sa propre vidéo au fil des modules. Au Module 8, on fait monter la publicité de la formation (6 images d'Awa, dossier `images/`, + voix off).
+- **Repère :** 28 leçons, environ 4 h 25, identiques au programme (01_PROGRAMME.md).
 
 ---
 
 # MODULE 0 : BIENVENUE
 
-## Leçon 0.1 : Ce que tu vas savoir faire à la fin
-**Durée :** 4 min
-**Objectif :** donner envie, montrer le résultat final et rassurer : pas besoin d'être monteur ni de payer pour commencer.
-
-🖥️ *Ouvrir directement sur la vidéo finale du projet du Module 8 (30 à 45 secondes), en plein écran, sans introduction.*
-
-🎥 **Texte :**
-
-Cette vidéo que tu viens de voir… je ne l'ai pas tournée avec une équipe. Pas de caméra à un million. Pas de monteur payé à la journée.
-
-Je l'ai faite avec l'intelligence artificielle. Et une bonne partie, gratuitement.
-
-Bienvenue dans la formation « Crée et monte tes vidéos avec l'IA ».
-
-Moi, c'est [TON PRÉNOM]. Et pendant les prochaines leçons, je vais te prendre par la main, étape par étape, pour que toi aussi, tu puisses faire des vidéos comme celle-là.
-
-Peut-être que tu as une boutique. Peut-être que tu vends des pagnes, des cosmétiques, des plats, des services. Peut-être que tu es formateur, ou que tu veux simplement lancer ta page TikTok ou Facebook.
-
-Dans tous les cas, tu as le même problème que tout le monde : tu sais que la vidéo, c'est ce qui marche aujourd'hui. Mais tu te dis : « Je ne sais pas monter. Je n'ai pas le matériel. Je n'ai pas le temps. »
-
-Bonne nouvelle : avec l'IA, tout ça devient beaucoup plus simple.
-
-🖥️ *Montrer rapidement la timeline CapCut de la vidéo finale, puis les plans générés dans Google Flow, puis le script dans une conversation avec l'IA.*
-
-🎥 **Texte :**
-
-Regarde. Derrière cette vidéo, il y a trois choses.
-
-Un script, écrit avec l'aide d'une IA : Claude, ChatGPT ou Gemini, peu importe.
-
-Des images et des petits plans vidéo, créés avec l'IA de Google ou filmés au téléphone.
-
-Et un montage, fait dans une application gratuite, avec des sous-titres automatiques.
-
-À la fin de cette formation, tu sauras faire six choses.
-
-Un : trouver des idées de vidéos, sans jamais être en panne.
-
-Deux : écrire un script qui accroche dès les trois premières secondes.
-
-Trois : créer tes plans vidéo et tes images avec l'IA.
-
-Quatre : mettre une voix off, ta voix ou une voix IA, et de la musique.
-
-Cinq : monter ta vidéo, avec les sous-titres, au bon format.
-
-Et six : la publier, et la booster avec un petit budget pour vendre.
-
-✍️ *Afficher la liste : 1. Idée · 2. Script · 3. Plans · 4. Voix · 5. Montage · 6. Publication*
-
-🎥 **Texte :**
-
-Je vais être honnête avec toi dès le début, parce que c'est important. Aucune IA ne fait tout toute seule. Celui qui te dit « tape une phrase et ta vidéo parfaite sort toute seule », il te vend du rêve.
-
-Ce que je vais te montrer, c'est une méthode qui marche vraiment. Avec la version gratuite si tu n'as pas de budget. Et avec la version payante si tu veux aller plus vite.
-
-Et à chaque fois qu'un chiffre peut changer, un nombre de crédits, un prix, je te dirai de vérifier dans ton compte. Parce que ces outils évoluent tous les mois.
-
-Prends un cahier, ou ouvre les notes de ton téléphone. On commence tout de suite avec la méthode qui va tout changer pour toi. On se retrouve dans la leçon suivante.
-
-**🎯 Exercice :** note en une phrase la vidéo que tu rêves de faire à la fin de cette formation (exemple : « une vidéo de 30 secondes pour présenter mes jus naturels à Abidjan »). Garde cette phrase, elle te servira de fil rouge.
-
----
-
-## Leçon 0.2 : La méthode « Cerveau + Mains »
+## Leçon 0.1 : Démo, je donne mes rushes à l'IA, elle monte dans CapCut
 **Durée :** 6 min
-**Objectif :** comprendre que l'IA conversationnelle écrit et organise, et que les outils vidéo fabriquent. Éviter l'erreur numéro un.
+**Objectif :** montrer dès la première minute le résultat promis (l'IA prépare le montage dans CapCut), donner envie et poser les limites honnêtes.
+
+🖥️ *Ouvrir sur l'écran de l'ordinateur, sans introduction. On voit : un dossier avec 6 rushes et une voix off ; une conversation avec l'IA où l'on envoie le script et le prompt de montage ; l'IA qui répond « projet créé » ; puis CapCut qui s'ouvre avec le projet monté dans la timeline. Accélérer les temps d'attente. Finir sur la vidéo exportée, plein écran, 15 secondes.*
 
 🎥 **Texte :**
 
-Avant de toucher au moindre outil, je veux te donner la méthode. Parce que si tu comprends ça, tu ne seras jamais perdu, même quand les applications changent.
+Regarde bien ce qui vient de se passer.
 
-L'erreur numéro un des débutants, c'est de croire qu'on ouvre ChatGPT, qu'on écrit « fais-moi une vidéo pour ma boutique », et que la vidéo sort, prête à publier.
+Dans ce dossier, j'avais mes vidéos brutes, celles que j'ai filmées avec mon téléphone. Et ma voix off.
 
-Ça ne marche pas comme ça.
+J'ai écrit à l'intelligence artificielle ce que je voulais. Mon script. Et comment je voulais que ma vidéo soit montée : l'ordre des plans, le rythme, les textes, la musique.
 
-D'ailleurs, petite info importante : ChatGPT ne génère plus de vidéo. OpenAI avait un outil vidéo, qui s'appelait Sora. Il a été fermé : l'application a fermé le 26 avril 2026. Donc si quelqu'un te dit aujourd'hui « ChatGPT fait tes vidéos », ce n'est pas exact.
+L'IA a analysé mes fichiers. Et elle a préparé le montage, directement dans CapCut.
 
-Mais attention : ça ne veut pas dire que ChatGPT ne sert à rien pour la vidéo. Au contraire. Il te sert énormément. Simplement, pas pour la même chose.
+Quand j'ouvre CapCut, le projet est là. Les plans sont dans la timeline. Je n'ai plus qu'à vérifier, retoucher deux ou trois choses, ajouter mes sous-titres, et exporter.
 
-Alors voilà la méthode. Je l'appelle « Cerveau plus Mains ».
+Bienvenue dans la formation « Monte tes vidéos avec l'IA dans CapCut ».
 
-✍️ *Afficher : CERVEAU = l'IA qui réfléchit et écrit · MAINS = les outils qui fabriquent*
+Tu as sûrement déjà vu des formations qui te disent : « l'IA crée ta vidéo à ta place ». Ici, c'est autre chose. Ici, l'IA monte TES vidéos. Avec ton visage, tes produits, ta boutique. Parce que c'est ça qui fait vendre.
 
-🎥 **Texte :**
+Peut-être que tu vends des pagnes, des cosmétiques, des plats, des services. Peut-être que tu es formateur, ou que tu veux faire grandir ta page TikTok ou Facebook. Tu filmes déjà avec ton téléphone. Mais au moment de monter, tu bloques. C'est long, c'est compliqué, tu ne sais pas par où commencer.
 
-Le cerveau, c'est l'IA avec laquelle tu discutes : Claude, ChatGPT ou Gemini. Elle est très forte pour réfléchir, écrire, organiser. Elle te trouve des idées. Elle écrit ton script. Elle découpe ton script en plans. Elle écrit les consignes pour générer tes images. Elle te propose un titre, une description, des hashtags.
+Dans cette formation, je te montre, étape par étape, comment connecter une IA à CapCut. Comment écrire ton script. Comment écrire le prompt de montage. Comment envoyer tes vidéos à l'IA. Et comment ouvrir le projet dans CapCut pour le retoucher toi-même, avec les outils d'IA de CapCut : sous-titres automatiques, nettoyage du son, recadrage.
 
-Les mains, ce sont les outils qui fabriquent vraiment la vidéo. Un outil pour générer des plans vidéo, comme Google Flow. Ton téléphone pour filmer. Un outil de voix. Et une application de montage, comme CapCut.
-
-Le cerveau prépare tout. Les mains exécutent.
-
-🖥️ *Afficher le schéma suivant, en l'animant flèche par flèche :*
-
-✍️ **Idée → Script (IA) → Plans (Google Flow / téléphone) → Voix → Montage (CapCut) → Publication**
+✍️ *Afficher : 1. Connecter · 2. Script · 3. Prompt · 4. Envoyer · 5. L'IA monte · 6. Tu retouches · 7. Tu publies*
 
 🎥 **Texte :**
 
-Regarde ce schéma. C'est la colonne vertébrale de toute la formation. Chaque module correspond à une étape.
+Je vais être honnête avec toi dès le début, parce que c'est important.
 
-L'idée et le script : c'est le cerveau.
+Il y a plusieurs façons de connecter l'IA à CapCut. Il y a une façon officielle, avec ChatGPT, qui n'est pas encore disponible dans tous les pays. Il y a une façon avec Claude, grâce à un outil créé par la communauté, qui marche sur ordinateur mais qui n'est pas officiel. Et si aucune des deux ne marche chez toi, je te montre une troisième façon, qui marche partout : l'IA te dicte le montage, et tu l'exécutes dans CapCut en quelques minutes.
 
-Le découpage en plans : encore le cerveau.
+Donc personne n'est laissé de côté.
 
-La création des plans : là, ce sont les mains. Google Flow, Google Vids, ton téléphone.
+Et dans CapCut, certaines fonctions sont gratuites, d'autres sont payantes. Je t'apprendrai à les reconnaître, et je te donnerai toujours une solution gratuite.
 
-La voix et le son : les mains.
+Pour la connexion, il te faudra un ordinateur. Pour filmer et pour certaines retouches, ton téléphone suffit.
 
-Le montage : les mains. Mais attention, et c'est là que ça devient intéressant : aujourd'hui, le cerveau commence à pouvoir piloter les mains. Par exemple, il existe une application CapCut à l'intérieur de ChatGPT, qui permet de monter en écrivant ce que tu veux. Et Claude peut se connecter à des outils comme Canva ou HeyGen. On verra tout ça dans le module 6.
+Installe-toi. On se retrouve dans la leçon suivante.
 
-Et enfin, la publication : le cerveau t'écrit les textes, et toi tu publies.
-
-Pourquoi cette méthode est puissante ? Pour trois raisons.
-
-Première raison : tu n'es plus bloqué devant une page blanche. L'IA te donne toujours un point de départ.
-
-Deuxième raison : tu gagnes un temps fou. Ce qui te prenait une journée, tu le fais en une heure.
-
-Troisième raison : tu ne dépends pas d'un seul outil. Si demain une application ferme, comme Sora a fermé, tu la remplaces par une autre. La méthode, elle, reste la même.
-
-Retiens bien cette phrase : la méthode compte plus que l'outil.
-
-Dans le prochain module, on va justement regarder les outils. Ce que chaque IA sait vraiment faire, ce qui est gratuit, et ce qui est payant.
-
-**🎯 Exercice :** recopie le schéma « Idée → Script → Plans → Voix → Montage → Publication » sur une feuille et colle-la à côté de ton écran. À chaque leçon, coche l'étape que tu viens d'apprendre.
+**🎯 Exercice :** choisis une vidéo que tu veux faire monter par l'IA pendant la formation (présentation de produit, témoignage, conseil). Rassemble dans un dossier sur ton ordinateur 4 à 8 rushes pour cette vidéo. Écris en une phrase ce que tu veux que les gens fassent après l'avoir vue.
 
 ---
 
-# MODULE 1 : LES BONS OUTILS, GRATUITS ET PAYANTS
-
-## Leçon 1.1 : Ce que Claude, ChatGPT et Gemini savent vraiment faire en vidéo
-**Durée :** 9 min
-**Objectif :** connaître les forces et les limites réelles de chaque IA, sans fausse promesse.
-
-🎥 **Texte :**
-
-On va parler franchement. Trois IA sont très connues : Claude, ChatGPT et Gemini. Et sur internet, on lit tout et son contraire sur ce qu'elles font en vidéo.
-
-Moi, je vais te dire ce qui est vrai à l'heure où j'enregistre cette leçon. Et je te le redis : ces outils changent vite. Si tu regardes cette formation dans plusieurs mois, vérifie toujours dans ton application.
-
-🖥️ *Afficher le tableau ci-dessous, ligne par ligne.*
-
-✍️
-| | Écrire (idées, script, prompts) | Générer des plans vidéo | Aider au montage |
-|---|---|---|---|
-| **ChatGPT** | ✅ Oui | ❌ Non (Sora fermé) | ✅ Via l'app CapCut dans ChatGPT (selon pays) |
-| **Gemini** | ✅ Oui | ✅ Via Google Flow et Google Vids | ✅ Google Vids (montage simple) |
-| **Claude** | ✅ Oui, très fort | ❌ Non | ✅ Via connecteurs (Canva, HeyGen, ElevenLabs) et Claude Code |
-
-🎥 **Texte :**
-
-On commence par ChatGPT.
-
-ChatGPT est excellent pour écrire : idées, scripts, titres, descriptions. Il sait aussi créer des images, avec des limites dans la version gratuite.
-
-Par contre, il ne génère plus de vidéo. Son outil vidéo, Sora, a été fermé en 2026. Donc pas de vidéo qui sort directement de ChatGPT.
-
-Ce qui est nouveau, c'est qu'il existe maintenant une application CapCut à l'intérieur de ChatGPT. Tu lui donnes tes clips, tu lui écris ce que tu veux, et elle prépare un montage. Mais attention : c'est arrivé d'abord aux États-Unis, ça fonctionne surtout sur l'application ChatGPT pour ordinateur, et ce n'est peut-être pas encore disponible dans ton pays. On le verra en détail dans la leçon 6.3.
-
-Deuxième IA : Gemini, de Google.
-
-Gemini, c'est la seule des trois qui peut réellement générer des plans vidéo. Mais pas n'importe où. Dans l'application Gemini gratuite, tu n'as pas de génération vidéo. Pour générer gratuitement, tu passes par deux outils de Google.
-
-Le premier, c'est Google Flow. Il utilise le modèle vidéo de Google, qui s'appelle Veo. Avec un compte gratuit, tu reçois chaque jour une petite quantité de crédits, autour de cinquante crédits par jour au moment où j'enregistre. Et un petit clip avec le modèle le plus léger, le modèle « Lite », coûte environ dix crédits. Donc tu peux faire à peu près cinq petits clips par jour gratuitement. Vérifie le nombre exact dans ton compte, ça change.
-
-Le deuxième, c'est Google Vids. C'est un outil pour faire des vidéos complètes, avec des avatars, de la musique, des textes. Il donne quelques vidéos gratuites par mois. Le nombre a déjà changé plusieurs fois, donc regarde le compteur dans ton compte.
-
-Et si tu prends l'abonnement payant de Google, Google AI Pro, là tu as la vidéo directement dans l'application Gemini, et environ mille crédits Flow par mois.
-
-Troisième IA : Claude.
-
-Claude ne génère pas de vidéo. Ni gratuit, ni payant. Mais c'est, à mon avis, le meilleur pour écrire et structurer : des scripts naturels, des découpages précis, des prompts bien construits.
-
-Et Claude a une force cachée : les connecteurs. Ce sont des branchements vers d'autres applications. Par exemple, Claude peut se connecter à Canva pour créer un design, à HeyGen pour faire une vidéo avec un avatar qui parle, ou à ElevenLabs pour créer une voix off. Et pour les plus avancés, il existe Claude Code, qui peut assembler des fichiers vidéo automatiquement. On verra ça dans la leçon 6.4.
-
-🎥 **Texte :**
-
-Alors, laquelle choisir ?
-
-Ma réponse honnête : celle que tu as déjà. Si tu utilises ChatGPT tous les jours, garde ChatGPT pour écrire. Si tu préfères Claude, garde Claude. Pour générer des plans vidéo, de toute façon, tu passeras par les outils de Google ou par ton téléphone.
-
-Souviens-toi : le cerveau, c'est l'IA que tu préfères. Les mains, ce sont les outils vidéo.
-
-✍️ *Afficher : « Écrire : l'IA que tu préfères. Générer : Google Flow / Vids ou ton téléphone. Monter : CapCut. »*
-
-**🎯 Exercice :** ouvre l'IA que tu utilises le plus et demande-lui : « Qu'est-ce que tu peux faire et ne pas faire pour m'aider à créer une vidéo ? » Compare sa réponse avec le tableau de cette leçon. Note les différences.
-
----
-
-## Leçon 1.2 : Le kit 100 % gratuit
-**Durée :** 10 min
-**Objectif :** installer et ouvrir les trois outils gratuits : une IA gratuite, Google Flow, CapCut.
-
-🎥 **Texte :**
-
-Dans cette leçon, on installe ton kit. Le kit 100 % gratuit. Avec lui, tu peux déjà publier une vidéo par jour, sans payer un franc.
-
-Le kit, c'est trois choses.
-
-Une IA gratuite pour écrire : Claude, ChatGPT ou Gemini.
-
-Google Flow pour générer des petits plans vidéo.
-
-Et CapCut pour monter.
-
-Tu as juste besoin d'un compte Google, c'est-à-dire une adresse Gmail, et d'une connexion internet. Petit conseil : la génération vidéo et le téléchargement des clips consomment des données. Si tu peux, fais-le en wifi, ou prends un forfait internet adapté.
-
-🖥️ *Étape 1 : l'IA gratuite.*
-
-🎥 **Texte :**
-
-Première étape : ton IA pour écrire.
-
-Tu peux utiliser l'une des trois, ou même les trois. Elles ont toutes une version gratuite. Tu vas sur le site, ou tu télécharges l'application sur ton téléphone, et tu crées un compte. Tu peux te connecter avec ton adresse Gmail, c'est le plus simple.
-
-Une fois connecté, tu tapes un premier message pour vérifier que tout marche. Par exemple : « Bonjour, je vais créer des vidéos pour mon activité. Réponds-moi toujours en français simple. »
-
-```
-Bonjour ! Je vais créer des vidéos courtes pour mon activité : [TON ACTIVITÉ], à [TA VILLE].
-Réponds-moi toujours en français simple, avec des phrases courtes.
-Pour commencer, pose-moi 5 questions pour bien comprendre mon activité et mes clients.
-```
-
-🎥 **Texte :**
-
-Réponds à ses cinq questions. Comme ça, l'IA te connaît mieux, et la suite sera plus précise.
-
-🖥️ *Étape 2 : Google Flow.*
-
-🎥 **Texte :**
-
-Deuxième étape : Google Flow.
-
-Sur ton ordinateur, ouvre ton navigateur, Chrome de préférence, et cherche « Google Flow ». Connecte-toi avec ton compte Google.
-
-Selon ton pays, tu peux avoir un message qui te demande d'accepter des conditions, ou qui t'indique que le service n'est pas encore disponible. Si c'est le cas, ne t'inquiète pas : je te donnerai des solutions de remplacement dans le module 4, notamment Google Vids, et surtout ton téléphone.
-
-Une fois dedans, cherche l'endroit où s'affichent tes crédits. En général, c'est en haut, ou dans ton profil. Le nom peut varier. Regarde combien tu as de crédits aujourd'hui. Au moment où j'enregistre, c'est autour de cinquante par jour sur un compte gratuit. Note ce chiffre.
-
-Important : ces crédits gratuits sont journaliers. Ils ne s'accumulent pas forcément d'un jour à l'autre. Donc l'idée, c'est de les utiliser un peu chaque jour.
-
-🖥️ *Étape 3 : CapCut.*
-
-🎥 **Texte :**
-
-Troisième étape : CapCut.
-
-CapCut, c'est l'application de montage la plus utilisée pour TikTok, Reels et Shorts. Elle existe sur téléphone, sur ordinateur, et même en version web, dans le navigateur.
-
-Sur téléphone, va dans le Play Store ou l'App Store, cherche « CapCut », installe. Sur ordinateur, va sur le site officiel de CapCut et télécharge la version pour ton ordinateur. Attention : télécharge toujours depuis le site officiel, jamais depuis un lien envoyé sur WhatsApp.
-
-Crée ton compte. Tu peux te connecter avec Google.
-
-CapCut a une version gratuite, très complète pour commencer, et une version payante, CapCut Pro. Certaines fonctions sont marquées d'un petit badge « Pro ». Pour l'instant, on va rester sur le gratuit. Si tu utilises un effet marqué Pro, CapCut te demandera de payer au moment de l'export. Donc fais attention à ce badge.
-
-🎥 **Texte :**
-
-Et voilà. Ton kit est prêt.
-
-Une IA pour écrire. Google Flow pour générer quelques plans par jour. CapCut pour monter.
-
-Et n'oublie pas le quatrième outil, que tu as déjà dans ta poche : ton téléphone. Sa caméra, c'est un outil de création gratuit et illimité. On en parlera beaucoup.
-
-✍️ *Afficher : Kit gratuit = IA gratuite + Google Flow + CapCut + ton téléphone*
-
-**🎯 Exercice :** crée tes trois comptes (IA, Google Flow, CapCut). Fais une capture d'écran de ton compteur de crédits Flow et note combien tu en as aujourd'hui. Si Flow n'est pas disponible dans ton pays, note-le aussi : on aura une solution.
-
----
-
-## Leçon 1.3 : Quand passer au payant (et lequel choisir selon ton budget)
-**Durée :** 8 min
-**Objectif :** savoir quand un abonnement vaut le coup, et lequel choisir selon son usage.
-
-🎥 **Texte :**
-
-Question que tout le monde me pose : « Est-ce que je dois payer un abonnement ? »
-
-Ma réponse : pas tout de suite.
-
-Commence avec le kit gratuit. Fais tes dix premières vidéos. Et c'est seulement quand tu sens que le gratuit te freine, que tu passes au payant. Pas avant.
-
-Comment savoir que le gratuit te freine ? Trois signes.
-
-Premier signe : tu manques tous les jours de crédits pour générer tes plans.
-
-Deuxième signe : tu publies régulièrement, et tu perds trop de temps.
-
-Troisième signe : tes vidéos commencent à te rapporter de l'argent. Là, l'abonnement devient un investissement, pas une dépense.
-
-🖥️ *Afficher le tableau suivant.*
-
-✍️
-| Ton besoin | Abonnement conseillé | Ce que tu gagnes |
-|---|---|---|
-| Générer plus de plans vidéo | **Google AI Pro** | Vidéo dans l'app Gemini + environ 1 000 crédits Flow/mois |
-| Écrire beaucoup et monter via connecteurs | **Claude Pro** | Plus d'usage, connecteurs, Claude Code |
-| Images + montage CapCut dans ChatGPT | **ChatGPT Plus** | Plus d'images, de messages et d'apps |
-| Montage plus poussé | **CapCut Pro** | Effets, fonctions et exports avancés |
-
-🎥 **Texte :**
-
-Parlons d'argent. La plupart de ces abonnements tournent autour de vingt dollars par mois, soit environ onze à treize mille francs CFA. Mais attention : le prix exact dépend de ton pays, du taux de change et des taxes. Et certains abonnements ne sont pas vendus dans tous les pays. Donc avant de payer, regarde le prix affiché dans ton compte, au moment où tu paies.
-
-Pour payer, il te faut en général une carte bancaire qui accepte les paiements internationaux. Beaucoup de gens en Afrique utilisent une carte virtuelle prépayée, rechargeable par Mobile Money. Renseigne-toi auprès de ta banque ou de ton opérateur. Et jamais, jamais tu ne donnes tes codes à quelqu'un qui te propose de « payer pour toi ».
-
-Alors, lequel choisir ? Je te donne trois profils.
-
-Profil numéro un : tu as un petit budget, et tu veux juste plus de vidéos générées. Prends Google AI Pro. C'est celui qui te donne le plus de génération vidéo.
-
-Profil numéro deux : tu écris beaucoup, tu fais des formations, des scripts longs, et tu veux automatiser. Prends Claude Pro.
-
-Profil numéro trois : tu utilises déjà ChatGPT tous les jours, et l'application CapCut est disponible dans ton pays. Là, ChatGPT Plus peut avoir du sens.
-
-Et mon conseil d'or : ne prends jamais deux abonnements en même temps au début. Un seul. Teste un mois. Si ça ne t'apporte rien, tu annules. La plupart de ces abonnements s'annulent en quelques clics dans les paramètres du compte. Pense à le faire avant la date de renouvellement.
-
-✍️ *Afficher : « Gratuit d'abord. Un seul abonnement. Un mois de test. »*
-
-**🎯 Exercice :** écris ton budget mensuel maximum pour les outils (même si c'est 0 FCFA). Puis, d'après le tableau, note quel abonnement tu prendras le jour où le gratuit ne suffira plus, et pourquoi.
-
----
-
-# MODULE 2 : L'IDÉE ET LE SCRIPT AVEC L'IA
-
-## Leçon 2.1 : Trouver 30 idées de vidéos en 5 minutes
-**Durée :** 10 min
-**Objectif :** ne plus jamais manquer d'idées grâce à un prompt structuré.
-
-🎥 **Texte :**
-
-« Je ne sais pas quoi publier. » C'est la phrase que j'entends le plus. Et c'est normal. Trouver des idées tous les jours, c'est épuisant.
-
-Aujourd'hui, on règle ce problème une bonne fois pour toutes. En cinq minutes, tu vas avoir trente idées de vidéos. Trente. C'est-à-dire un mois de contenu.
-
-Le secret, ce n'est pas l'IA. C'est la façon dont tu lui parles. Si tu écris « donne-moi des idées de vidéos », tu auras des idées banales, que tout le monde a déjà vues. Si tu lui donnes du contexte, ton activité, tes clients, ton pays, là tu auras des idées qui te ressemblent.
-
-Ce message qu'on donne à l'IA, on l'appelle un « prompt ». Retiens ce mot, on va l'utiliser tout le temps.
-
-🖥️ *Ouvrir l'IA de ton choix. Coller le prompt ci-dessous en remplaçant les crochets.*
-
-```
-Tu es un expert en contenus courts qui marchent sur TikTok, Facebook et Instagram en Afrique francophone.
-
-Mon activité : [EXEMPLE : je vends des jus naturels faits maison]
-Ma ville et mon pays : [EXEMPLE : Abidjan, Côte d'Ivoire]
-Mes clients : [EXEMPLE : jeunes actifs de 20 à 40 ans qui veulent manger plus sain]
-Mon objectif : [EXEMPLE : recevoir des commandes sur WhatsApp]
-
-Donne-moi 30 idées de vidéos de 30 à 60 secondes, classées en 3 groupes :
-- 10 vidéos éducatives (j'apprends quelque chose d'utile à mes clients)
-- 10 vidéos coulisses ou histoires (je montre comment je travaille, mon parcours)
-- 10 vidéos qui vendent (je présente mon produit et je pousse à commander)
-
-Pour chaque idée, donne :
-1. un titre accrocheur
-2. la première phrase à dire dans la vidéo (le hook)
-3. ce qu'on voit à l'écran pendant cette phrase
-
-Utilise des situations du quotidien de mes clients. Évite les idées trop générales.
-```
-
-🎥 **Texte :**
-
-Regarde ce qui se passe. L'IA me sort trente idées, bien rangées.
-
-Je lis quelques idées avec toi. [*Lire à voix haute deux ou trois idées obtenues.*]
-
-Tu vois ? Ce ne sont pas des idées vagues. Ce sont des vidéos que je peux tourner demain.
-
-Maintenant, je te donne trois astuces pour aller encore plus loin.
-
-Astuce numéro un : demande-lui de trier. Écris : « Classe ces 30 idées de la plus facile à la plus difficile à tourner avec seulement un téléphone. » Comme ça, tu commences par les plus simples.
-
-Astuce numéro deux : si une idée te plaît, demande des variantes.
-
-```
-J'aime beaucoup l'idée numéro [NUMÉRO]. Donne-moi 5 variantes de cette idée, avec un angle différent à chaque fois : humour, émotion, chiffre choc, question, avant/après.
-```
-
-Astuce numéro trois : rends l'IA local. Demande-lui d'utiliser des expressions de ton pays, des situations que tes clients vivent vraiment : le marché, le transport, la chaleur, les fêtes, la rentrée. Plus c'est proche de leur vie, plus ça marche.
-
-🎥 **Texte :**
-
-Une dernière chose. L'IA te propose. Toi, tu choisis. Tu connais tes clients mieux qu'elle. Si une idée ne te ressemble pas, tu la barres. Sans hésiter.
-
-**🎯 Exercice :** utilise le prompt avec TON activité. Garde les 30 idées dans un document. Entoure les 5 idées que tu préfères : ce seront tes 5 premières vidéos.
-
----
-
-## Leçon 2.2 : Écrire un script qui accroche (le hook des 3 premières secondes)
-**Durée :** 12 min
-**Objectif :** écrire un script court avec une structure qui retient l'attention et pousse à l'action.
-
-🎥 **Texte :**
-
-Tu sais combien de temps une personne te donne avant de passer à la vidéo suivante sur TikTok ou Facebook ?
-
-Environ trois secondes.
-
-Trois secondes pour l'arrêter. Si tu les rates, ta vidéo, même magnifique, personne ne la verra en entier.
-
-C'est pour ça que la première phrase de ta vidéo est la plus importante. On l'appelle le « hook », le crochet. Elle doit accrocher.
-
-✍️ *Afficher : « Les 3 premières secondes décident de tout. »*
-
-🎥 **Texte :**
-
-Je te donne quatre types de hooks qui marchent très bien.
-
-Un : la question qui touche. « Tu dépenses combien chaque mois en boissons sucrées ? »
-
-Deux : le chiffre choc. « 80 % de mes clientes faisaient cette erreur avec leurs cheveux. »
-
-Trois : l'erreur à éviter. « Arrête de faire ça si tu vends sur WhatsApp. »
-
-Quatre : le résultat d'abord. « Cette vidéo m'a rapporté douze commandes en deux jours. Je te montre comment. »
-
-Après le hook, il faut une structure. Je te donne la plus simple, et elle marche pour presque tout.
-
-✍️ *Afficher la structure :*
-**HOOK (0-3 s) → PROBLÈME (3-10 s) → SOLUTION en 3 points (10-35 s) → APPEL À L'ACTION (35-45 s)**
-
-🎥 **Texte :**
-
-Le hook, on vient d'en parler.
-
-Le problème : tu montres que tu comprends ce que vit ton client. « Tu veux manger sain, mais tu n'as pas le temps de cuisiner. »
-
-La solution, en trois points maximum. Pas dix. Trois. Le cerveau retient trois choses.
-
-Et l'appel à l'action : tu dis clairement ce que la personne doit faire. « Écris-moi "JUS" sur WhatsApp. » « Abonne-toi pour la suite. » « Clique sur le lien. » Une seule action. Pas trois.
-
-Maintenant, on fait écrire tout ça par l'IA.
-
-🖥️ *Coller le prompt suivant dans l'IA.*
-
-```
-Écris le script d'une vidéo verticale de 45 secondes pour TikTok et Facebook.
-
-Sujet : [TON IDÉE, EXEMPLE : 3 jus naturels pour avoir de l'énergie le matin]
-Mon activité : [TON ACTIVITÉ]
-Ma cible : [TA CIBLE ET TON PAYS]
-Ton : [chaleureux / énergique / drôle / rassurant]
-
-Structure obligatoire :
-- HOOK (0-3 s) : une phrase qui arrête le scroll
-- PROBLÈME (3-10 s)
-- SOLUTION en 3 points (10-35 s)
-- APPEL À L'ACTION (35-45 s) : [EXEMPLE : écrire "JUS" sur WhatsApp]
-
-Règles :
-- Phrases très courtes, comme à l'oral, en français simple
-- Pas de mots compliqués, pas de phrases de robot
-- Maximum 110 mots au total
-- Présente le résultat en tableau à 3 colonnes : Temps | Texte à dire | Ce qu'on voit à l'écran
-
-Propose ensuite 3 autres hooks possibles pour cette vidéo.
-```
-
-🎥 **Texte :**
-
-Regarde le résultat. On a un tableau : le temps, le texte à dire, et ce qu'on voit à l'écran. C'est déjà presque un plan de tournage.
-
-Et pourquoi je demande maximum cent dix mots ? Parce qu'à l'oral, on dit environ deux à trois mots par seconde. Quarante-cinq secondes, c'est donc à peu près cent dix mots. Si ton script fait deux cents mots, ta vidéo fera une minute trente. Trop long.
-
-Maintenant, l'étape que beaucoup oublient : humaniser.
-
-L'IA écrit parfois de manière un peu trop parfaite, un peu trop « robot ». Des phrases comme « Dans un monde où… » ou « Découvrez sans plus attendre… ». Personne ne parle comme ça dans la vraie vie.
-
-Alors, on lui demande de corriger.
-
-```
-Réécris ce script pour qu'il sonne 100 % naturel, comme si je parlais à une amie au téléphone.
-Enlève les formules toutes faites (« dans un monde où », « découvrez », « n'hésitez pas »).
-Utilise le tutoiement. Ajoute une petite expression du quotidien de [TON PAYS] si c'est naturel.
-Garde la même structure et la même durée.
-```
-
-🎥 **Texte :**
-
-Et le dernier test, le plus important : lis ton script à voix haute. Si tu butes sur une phrase, si tu ne la dirais jamais à quelqu'un en vrai, change-la. C'est ta voix, c'est ton style.
-
-**🎯 Exercice :** prends une de tes 5 idées de la leçon 2.1. Fais écrire le script avec le prompt, puis humanise-le. Lis-le à voix haute avec un chronomètre : il doit durer entre 40 et 50 secondes.
-
----
-
-## Leçon 2.3 : Le même script avec Claude, ChatGPT et Gemini, comparaison en direct
-**Durée :** 10 min
-**Objectif :** voir concrètement les différences entre les trois IA et choisir la sienne.
-
-🎥 **Texte :**
-
-On fait une expérience. Je prends exactement le même prompt, celui de la leçon précédente, et je le colle dans les trois IA. Claude, ChatGPT et Gemini. Toutes en version gratuite.
-
-Et on compare ensemble. Sans tricher.
-
-🖥️ *Ouvrir les trois IA côte à côte (trois onglets ou écran partagé). Coller le même prompt de script de la leçon 2.2 avec le même sujet.*
-
-🎥 **Texte :**
-
-Je colle. J'envoie. Et on attend quelques secondes.
-
-[*Lire les trois hooks obtenus, un par un.*]
-
-Maintenant, on compare sur quatre critères. Je te les mets à l'écran.
-
-✍️ *Afficher la grille :*
-| Critère | Claude | ChatGPT | Gemini |
-|---|---|---|---|
-| Le hook accroche ? | /5 | /5 | /5 |
-| Ça sonne naturel à l'oral ? | /5 | /5 | /5 |
-| La structure est respectée ? | /5 | /5 | /5 |
-| C'est adapté à ma cible ? | /5 | /5 | /5 |
-
-🎥 **Texte :**
-
-Je note avec toi. [*Commenter honnêtement les résultats obtenus le jour du tournage. Ne pas annoncer de gagnant à l'avance.*]
-
-Ce que j'observe en général, mais ça peut changer selon les jours et les versions :
-
-Claude a souvent un style d'écriture très naturel, et il respecte bien les consignes précises, comme le nombre de mots.
-
-ChatGPT est souvent très efficace, rapide, avec beaucoup d'énergie, parfois un peu « marketing ».
-
-Gemini est pratique si tu vis déjà dans l'univers Google : Gmail, Drive, Docs. Et il peut aller chercher des informations récentes.
-
-Mais la vraie conclusion, c'est celle-ci : les trois sont bons. La différence entre un bon et un mauvais script, ce n'est pas l'IA. C'est ton prompt, et ton travail de relecture.
-
-Donc choisis celle avec laquelle tu te sens bien. Celle que tu as envie d'ouvrir tous les jours.
-
-Et petite astuce de pro : tu peux les combiner. Prends le meilleur hook de l'un, la meilleure structure de l'autre. Puis demande à ton IA préférée de fusionner.
-
-```
-Voici 3 versions d'un même script. Prends le meilleur de chacune :
-le hook le plus fort, les phrases les plus naturelles, l'appel à l'action le plus clair.
-Fais-en une seule version finale de 45 secondes maximum, en tableau Temps | Texte | À l'écran.
-
-Version 1 : [COLLER]
-Version 2 : [COLLER]
-Version 3 : [COLLER]
-```
-
-**🎯 Exercice :** fais le test toi-même avec au moins deux IA. Remplis la grille de notation. Écris en une phrase quelle IA tu choisis comme « cerveau » principal, et pourquoi.
-
----
-
-# MODULE 3 : LE DÉCOUPAGE (STORYBOARD)
-
-## Leçon 3.1 : Transformer le script en liste de plans
-**Durée :** 8 min
-**Objectif :** passer d'un texte à une liste de plans concrets à filmer ou à générer.
-
-🎥 **Texte :**
-
-Tu as ton script. Bravo. Maintenant, une question : qu'est-ce qu'on voit à l'écran, seconde par seconde ?
-
-C'est ça, le découpage. Les professionnels appellent ça un « storyboard ». C'est la liste de tous les plans de ta vidéo, dans l'ordre.
-
-Pourquoi c'est important ? Parce que sans découpage, tu vas filmer ou générer au hasard. Tu vas gaspiller tes crédits, ton temps, et tu vas te retrouver au montage avec des images qui ne collent pas.
-
-Un plan, c'est un petit morceau de vidéo, en général de deux à six secondes. Une vidéo de quarante-cinq secondes, c'est environ huit à douze plans.
-
-Et pour chaque plan, on va décider d'une chose essentielle : est-ce que je le filme avec mon téléphone, ou est-ce que je le génère avec l'IA ?
-
-✍️ *Afficher : Chaque plan = Filmé 📱 ou Généré 🤖 ?*
-
-🎥 **Texte :**
-
-Ma règle simple : tout ce qui montre ton vrai produit, ton vrai visage, ta vraie boutique, tu le filmes. Le client doit voir la réalité. Si tu génères un faux produit avec l'IA et que le client reçoit autre chose, tu perds sa confiance.
-
-L'IA, tu l'utilises pour illustrer : une ambiance, une idée, un décor, une situation difficile à filmer.
-
-🖥️ *Coller dans l'IA le script final de la leçon 2.2, puis ce prompt :*
-
-```
-Voici mon script de vidéo : [COLLER LE SCRIPT]
-
-Transforme-le en storyboard, sous forme de tableau avec ces colonnes :
-N° du plan | Durée (en secondes) | Texte dit pendant ce plan | Ce qu'on voit | Type de plan (gros plan, plan moyen, plan large) | Filmé au téléphone OU généré par IA | Texte affiché à l'écran
-
-Règles :
-- Plans de 2 à 6 secondes
-- Mon vrai produit et mon visage sont toujours FILMÉS, jamais générés
-- Maximum 4 plans générés par IA (j'ai peu de crédits)
-- Format vertical 9:16
-```
-
-🎥 **Texte :**
-
-Et voilà. Ton tableau de tournage. Regarde : chaque plan a sa durée, ce qu'on voit, et s'il est filmé ou généré.
-
-Remarque la phrase « maximum quatre plans générés ». C'est volontaire. Avec les crédits gratuits de Google Flow, tu fais environ cinq clips par jour. Donc on garde une marge, au cas où un clip est raté.
-
-Tu peux copier ce tableau dans Google Sheets, ou dans le modèle de storyboard fourni en bonus. Et quand tu tournes, tu coches chaque plan, un par un.
-
-**🎯 Exercice :** crée le storyboard de ton script. Compte combien de plans sont filmés et combien sont générés. Si tu as plus de 4 plans générés, demande à l'IA d'en remplacer par des plans filmés.
-
----
-
-## Leçon 3.2 : Écrire des prompts vidéo qui marchent
-**Durée :** 10 min
-**Objectif :** maîtriser une formule simple pour décrire un plan à une IA vidéo.
-
-🎥 **Texte :**
-
-Maintenant, on va apprendre à parler aux IA qui fabriquent des images et des vidéos. Et elles, elles ne fonctionnent pas comme ChatGPT. Elles ne discutent pas. Elles prennent ta description, et elles dessinent.
-
-Si ta description est floue, le résultat sera flou. Si tu écris « une femme dans un marché », tu auras n'importe quelle femme, dans n'importe quel marché, souvent avec un style qui ne ressemble pas du tout à chez nous.
-
-Alors je te donne une formule. Sept ingrédients.
-
-✍️ *Afficher la formule :*
-**SUJET + ACTION + LIEU + CAMÉRA + LUMIÈRE + STYLE + DURÉE**
-
-🎥 **Texte :**
-
-Le sujet : qui ou quoi. Sois précis : l'âge, l'apparence, les vêtements.
-
-L'action : ce qu'il fait. Une seule action par plan. Pas trois.
-
-Le lieu : où. Et précise le pays ou la ville, sinon l'IA invente un décor qui n'est pas le tien.
-
-La caméra : gros plan, plan moyen, plan large. Caméra fixe, ou qui bouge lentement.
-
-La lumière : lumière du matin, lumière dorée de fin d'après-midi, lumière douce d'intérieur.
-
-Le style : réaliste, documentaire, publicité, dessin animé.
-
-La durée : quatre, six, huit secondes, selon ce que l'outil propose.
-
-Je te montre la différence.
-
-✍️ *Afficher côte à côte :*
-❌ « Une femme dans un marché. »
-✅ « Une femme africaine d'une trentaine d'années, en robe en pagne wax orange, sourit en tendant un sac en papier à une cliente, dans un marché animé de Cotonou, plan moyen, caméra à l'épaule qui avance doucement, lumière dorée de fin d'après-midi, style documentaire réaliste, 6 secondes, format vertical. »
-
-🎥 **Texte :**
-
-Tu vois la différence ? Le deuxième prompt, c'est presque une scène de film. L'IA sait exactement quoi faire.
-
-Bonne nouvelle : tu n'as pas besoin d'écrire ça toi-même à chaque fois. Ton cerveau, ton IA, va le faire pour toi, à partir de ton storyboard.
-
-🖥️ *Coller le prompt suivant dans l'IA.*
-
-```
-Voici mon storyboard : [COLLER LE TABLEAU]
-
-Pour chaque plan marqué « généré par IA », écris un prompt vidéo en suivant cette formule :
-SUJET + ACTION + LIEU + CAMÉRA + LUMIÈRE + STYLE + DURÉE.
-
-Règles :
-- Une seule action par plan
-- Décor et personnes réalistes de [TON PAYS / TA VILLE]
-- Format vertical 9:16
-- Pas de texte écrit dans l'image (je l'ajouterai au montage)
-- Pas de marque connue, pas de personne célèbre
-- Donne chaque prompt dans un bloc séparé, prêt à copier
-```
-
-🎥 **Texte :**
-
-Deux remarques importantes.
-
-Un : « pas de texte écrit dans l'image ». Les IA vidéo écrivent souvent mal les mots, avec des fautes ou des lettres bizarres. Le texte, tu l'ajouteras au montage, c'est beaucoup plus propre.
-
-Deux : « pas de personne célèbre, pas de marque ». D'abord parce que les outils refusent souvent. Ensuite parce que c'est une question de droits. Ne génère jamais le visage d'une vraie personne sans son accord.
-
-Et une dernière astuce : beaucoup d'outils comprennent mieux l'anglais. Si un résultat n'est pas bon en français, demande à ton IA de traduire le prompt en anglais, et réessaie.
-
-**🎯 Exercice :** écris toi-même, sans IA, un prompt avec les 7 ingrédients pour un plan de ta vidéo. Ensuite, demande à l'IA de l'améliorer. Compare les deux versions.
-
----
-
-## Leçon 3.3 : Garder le même personnage d'un plan à l'autre
+## Leçon 0.2 : La méthode en 7 étapes, et ce qui est officiel ou non
 **Durée :** 7 min
-**Objectif :** éviter que le personnage change de visage ou de vêtements entre deux plans.
+**Objectif :** comprendre le rôle de l'IA, de CapCut et de l'élève, connaître les 7 étapes et les limites réelles des outils.
 
 🎥 **Texte :**
 
-Tu vas vite rencontrer un problème. Tu génères un premier plan avec une jeune femme en robe orange. Super. Tu génères le deuxième plan… et ce n'est plus la même femme. Autre visage, autre coiffure, autre robe.
+Avant de toucher aux outils, je te donne la méthode. Si tu la comprends, tu ne seras jamais perdu, même quand les applications changent leurs boutons.
 
-C'est le problème numéro un de la vidéo IA : la cohérence. Et je vais te donner trois techniques pour le régler.
-
-✍️ *Afficher : 1. La fiche personnage · 2. L'image de référence · 3. Le plan filmé*
+✍️ *Afficher les 7 étapes en colonne, et colorer : étapes 2-3-4-5 = « l'IA », étapes 1-6-7 = « toi + CapCut »*
 
 🎥 **Texte :**
 
-Technique numéro un : la fiche personnage.
+Étape un : connecter. On relie une IA à CapCut, une seule fois. Ensuite, c'est fait.
 
-Tu décris ton personnage une fois, très précisément. Et tu copies exactement la même description dans chaque prompt. Mot pour mot.
+Étape deux : le script. L'IA t'aide à écrire ce que tu vas dire. Court, naturel, qui accroche.
+
+Étape trois : le prompt de montage. C'est ta commande au monteur. Comme si tu parlais à un vrai monteur : « mets ce plan en premier, coupe les silences, change d'image toutes les trois secondes, ajoute le prix à la fin ».
+
+Étape quatre : envoyer. Tu donnes à l'IA tes vidéos brutes, ta voix off, tes photos. Et si tu veux, une vidéo de référence : une vidéo dont tu aimes le style, pour que l'IA s'en inspire.
+
+Étape cinq : l'IA analyse et monte. Elle prépare un projet. Et ce projet apparaît dans CapCut.
+
+Étape six : tu retouches. Tu ouvres le projet dans CapCut et tu finis le travail : les sous-titres automatiques, le son, le cadrage, la couleur. Là aussi, CapCut a des outils d'IA qui vont très vite.
+
+Étape sept : tu exportes et tu publies.
+
+Retiens cette phrase : l'IA fait le brouillon, toi tu fais la finition. L'IA fait peut-être quatre-vingts pour cent du travail. Les vingt pour cent qui restent, c'est ce qui rend ta vidéo vraiment bonne. Et c'est toi qui décides. Toujours.
+
+✍️ *Afficher : L'IA fait le brouillon. Toi, tu fais la finition.*
+
+🎥 **Texte :**
+
+Maintenant, mise au point. Tu vas entendre beaucoup de choses fausses sur internet.
+
+Un : ChatGPT ne fabrique pas de vidéo. Son ancien outil vidéo, qui s'appelait Sora, a été fermé. Quand on connecte ChatGPT à CapCut, ChatGPT discute avec toi, et c'est CapCut qui monte.
+
+Deux : Claude non plus ne fabrique pas de vidéo. Mais avec un connecteur, il peut préparer un projet CapCut sur ton ordinateur.
+
+Trois : la connexion officielle, l'application CapCut dans ChatGPT, a été lancée d'abord aux États-Unis, et surtout sur l'application ChatGPT pour ordinateur. Elle n'est peut-être pas encore disponible chez toi.
+
+Quatre : le connecteur pour Claude est un outil communautaire. Ça veut dire qu'il a été créé par des développeurs, pas par CapCut. Il peut très bien marcher, mais il dépend de ta version de CapCut, et il peut arrêter de marcher après une mise à jour. C'est pour ça que je te montre aussi le chemin universel, qui marche partout.
+
+✍️ *Afficher : Officiel = ChatGPT + CapCut (selon pays) · Communautaire = Claude + connecteur (non officiel) · Universel = la recette de montage (partout)*
+
+🎥 **Texte :**
+
+Comment suivre cette formation ? Une leçon, un exercice, tout de suite. Garde ta vidéo fil rouge, elle va s'améliorer à chaque module. Et si ton écran ne ressemble pas exactement au mien, pas de panique : les noms des boutons peuvent varier. Cherche l'action, pas le mot exact. Et si tu bloques, le groupe d'entraide est là.
+
+**🎯 Exercice :** recopie les 7 étapes sur une feuille et colle-la à côté de ton écran. Ouvre l'assistant de ton choix et envoie-lui ce message, pour qu'il te connaisse :
 
 ```
-Crée une fiche personnage très précise que je vais recopier dans tous mes prompts vidéo.
-Personnage : [EXEMPLE : une vendeuse de jus de 28 ans à Abidjan]
-Décris en une seule phrase de 40 mots maximum : âge, teint, coiffure, vêtements avec couleurs exactes, accessoire, expression.
-Ensuite, réécris mes prompts suivants en y insérant cette phrase à l'identique : [COLLER LES PROMPTS]
+Bonjour ! Je vais apprendre à faire monter mes vidéos par l'IA dans CapCut.
+Mon activité : [TON ACTIVITÉ, EXEMPLE : je vends des jus naturels à Abidjan]
+Mes clients : [QUI ILS SONT]
+Ce que je veux que les gens fassent après mes vidéos : [EXEMPLE : m'écrire sur WhatsApp]
+Retiens ces informations pour la suite. Réponds-moi toujours en français simple, avec des phrases courtes.
 ```
-
-🎥 **Texte :**
-
-Technique numéro deux : l'image de référence.
-
-Plutôt que de partir de zéro à chaque fois, tu crées d'abord une image de ton personnage. Puis tu utilises cette image comme point de départ pour animer tes plans. Dans Google Flow, il y a une option pour partir d'une image, ou pour donner des images de référence. Le nom de l'option peut varier selon les versions. On le fera ensemble dans la leçon 4.3.
-
-L'avantage : le visage et les vêtements restent beaucoup plus stables.
-
-Technique numéro trois, la plus fiable : tu ne génères pas le personnage principal. Tu le filmes.
-
-Si ton personnage, c'est toi, ou un membre de ton équipe, filme-le avec ton téléphone. Et utilise l'IA seulement pour les plans d'ambiance, sans personnage, ou avec des personnes de dos, de loin, ou juste des mains.
-
-Franchement, pour une petite entreprise qui veut vendre, c'est souvent la meilleure solution. Ton client veut voir la vraie personne derrière la marque.
-
-Et un dernier conseil : même avec ces techniques, l'IA n'est pas parfaite à cent pour cent. Si un petit détail change entre deux plans, le spectateur ne le remarque souvent pas sur une vidéo rapide. Ne bloque pas pendant des heures sur un détail.
-
-**🎯 Exercice :** crée la fiche personnage de ta vidéo, ou décide que ton personnage principal sera filmé. Mets à jour ton storyboard en conséquence.
 
 ---
 
-# MODULE 4 : CRÉER LES IMAGES ET LES PLANS VIDÉO
+# MODULE 1 : PRÉPARER TON POSTE DE MONTAGE
 
-## Leçon 4.1 : Gemini + Google Flow / Veo, générer tes premiers clips (crédits gratuits)
-**Durée :** 12 min
-**Objectif :** générer, télécharger et corriger un clip vidéo IA avec les crédits gratuits du jour.
-
-🎥 **Texte :**
-
-C'est le moment que tu attends sûrement depuis le début : on va générer ta première vidéo avec l'IA.
-
-On utilise Google Flow, l'outil de Google qui fonctionne avec le modèle vidéo Veo. Avec un compte gratuit, tu as des crédits chaque jour. Et on va les utiliser intelligemment.
-
-Petit rappel des chiffres, au moment où j'enregistre : environ cinquante crédits gratuits par jour, et environ dix crédits pour un clip avec le modèle le plus léger, le modèle « Lite ». Donc à peu près cinq clips par jour. Vérifie dans ton compte, ça peut avoir changé.
-
-🖥️ *Ouvrir Google Flow, connecté au compte Google. Montrer le compteur de crédits.*
-
-🎥 **Texte :**
-
-Étape un. J'ouvre Google Flow et je regarde mes crédits. Aujourd'hui, j'en ai [CHIFFRE AFFICHÉ].
-
-Étape deux. Je crée un nouveau projet. Je lui donne le nom de ma vidéo, pour m'y retrouver.
-
-Étape trois. Je choisis les réglages, avant de générer. C'est très important, parce que chaque génération coûte des crédits.
-
-Le modèle : je choisis le modèle le moins cher, la version « Lite » ou « rapide ». Le nom exact peut varier. Regarde toujours le coût en crédits affiché à côté du modèle avant de lancer. Les modèles plus haut de gamme coûtent beaucoup plus cher, et avec un compte gratuit, tu ne pourras en faire qu'un ou deux, voire aucun.
-
-Le format : vertical, 9:16, si ta vidéo est pour TikTok, Reels ou Shorts.
-
-Le nombre de résultats : si l'outil propose de générer plusieurs versions en même temps, mets une seule version. Sinon, tu dépenses tes crédits deux fois plus vite.
-
-🖥️ *Coller le premier prompt du storyboard (leçon 3.2). Lancer la génération.*
-
-🎥 **Texte :**
-
-Étape quatre. Je colle mon prompt, celui que mon IA m'a préparé dans la leçon 3.2. Et je lance.
-
-La génération prend en général entre une et quelques minutes. Pendant ce temps, ne relance pas. Ne clique pas dix fois. Sinon tu risques de payer plusieurs fois.
-
-[*Attendre, puis montrer le résultat.*]
-
-Et voilà. Regarde. [*Commenter le résultat : ce qui est réussi, ce qui l'est moins.*]
-
-Étape cinq. Je télécharge le clip. Il y a un bouton de téléchargement sur la vidéo. Je choisis la meilleure qualité proposée gratuitement. Et je range le fichier dans un dossier au nom de mon projet, avec le numéro du plan. Par exemple : « plan-03 ». Au montage, tu me remercieras.
-
-🎥 **Texte :**
-
-Maintenant, je vais te montrer quelque chose que les autres formations ne montrent pas : une génération ratée.
-
-🖥️ *Montrer un clip raté (main déformée, visage bizarre, mouvement incohérent, mauvais décor).*
-
-🎥 **Texte :**
-
-Regarde ce clip. [*Décrire le problème.*] Ça arrive. Souvent. Ce n'est pas toi qui es nul, c'est l'IA qui se trompe.
-
-Comment corriger ? Ne relance pas le même prompt en espérant un miracle. Change le prompt. Voici les corrections qui marchent le mieux :
-
-Simplifie l'action. Une seule chose qui bouge.
-
-Éloigne la caméra. Les mains et les visages en très gros plan sont plus difficiles pour l'IA.
-
-Précise ce que tu ne veux pas, par exemple : « mains naturelles, pas de texte, pas de déformation ».
-
-Et tu peux demander de l'aide à ton IA :
-
-```
-J'ai généré une vidéo avec ce prompt : [COLLER LE PROMPT]
-Problème obtenu : [DÉCRIRE, EXEMPLE : les mains sont déformées et la femme change de visage]
-Réécris le prompt pour corriger ce problème, en simplifiant l'action et en gardant le même style.
-Donne aussi une version en anglais.
-```
-
-🎥 **Texte :**
-
-Dernier point important : la mention « contenu IA ». Sur TikTok, Facebook, Instagram et YouTube, quand une vidéo contient des images réalistes générées par l'IA, les plateformes demandent de l'indiquer. On verra où cocher cette case au moment de publier. Certaines vidéos générées par Google contiennent aussi un filigrane, visible ou invisible. Ne cherche pas à l'enlever.
-
-**🎯 Exercice :** génère 2 à 3 clips de ton storyboard avec tes crédits du jour. Télécharge-les et range-les dans un dossier « plans ». Si un clip est raté, corrige le prompt avec l'IA et note ce qui a marché.
-
----
-
-## Leçon 4.2 : Google Vids, une vidéo complète avec avatar, sans caméra
-**Durée :** 10 min
-**Objectif :** créer une vidéo complète à partir d'un texte, avec avatar et musique, dans Google Vids.
-
-🎥 **Texte :**
-
-Tu es timide devant la caméra ? Tu n'as pas le temps de filmer ? Ou tu veux faire une vidéo explicative, un tutoriel, une présentation de tes services ?
-
-Alors Google Vids peut t'aider. C'est un outil de Google qui crée une vidéo complète à partir d'un texte : avec des scènes, des images, de la musique, et même un avatar, c'est-à-dire un présentateur virtuel qui parle à ta place.
-
-Petite précision honnête : Google Vids est très bien pour les vidéos d'explication, de présentation, de formation. Pour des vidéos TikTok très dynamiques, CapCut reste plus adapté. Et sur un compte gratuit, tu as seulement quelques vidéos par mois avec les fonctions de génération. Le nombre a changé plusieurs fois, donc regarde le compteur dans ton compte avant de commencer.
-
-🖥️ *Ouvrir Google Vids depuis le compte Google (via le menu des applications Google ou en cherchant « Google Vids »).*
-
-🎥 **Texte :**
-
-J'ouvre Google Vids. Je crée une nouvelle vidéo.
-
-Google Vids me propose en général de décrire ce que je veux, avec un assistant d'aide à la création. Le nom du bouton peut varier, mais c'est souvent quelque chose comme « Aide-moi à créer ».
-
-Je colle une description claire, avec mon script.
-
-```
-Crée une vidéo de présentation d'environ 60 secondes pour mon activité.
-Activité : [EXEMPLE : salon de coiffure pour femmes à Dakar]
-Public : [EXEMPLE : femmes actives de 25 à 45 ans]
-Objectif : prendre rendez-vous sur WhatsApp au [NUMÉRO]
-Ton : chaleureux et professionnel
-Script à utiliser : [COLLER TON SCRIPT]
-```
-
-🎥 **Texte :**
-
-Google Vids me propose un premier brouillon, avec plusieurs scènes. Ce n'est jamais parfait du premier coup. Et c'est normal. On va le retoucher.
-
-🖥️ *Parcourir les scènes une par une.*
-
-🎥 **Texte :**
-
-Je passe scène par scène. Je corrige les textes. Je remplace les images qui ne me plaisent pas par mes propres photos : ma boutique, mes produits. C'est important : tes vraies photos rendent la vidéo crédible.
-
-Maintenant, l'avatar. Si l'option est disponible sur ton compte, tu peux ajouter un présentateur virtuel. Tu choisis son apparence parmi ceux proposés, tu lui donnes le texte à dire, et il le dit. Vérifie que la langue française est bien sélectionnée, et écoute la prononciation, surtout pour les noms propres et les noms de quartiers.
-
-Ensuite, la musique. Google Vids propose une bibliothèque de musiques. Choisis une musique douce, et vérifie qu'elle ne couvre pas la voix.
-
-Enfin, j'exporte. Je télécharge la vidéo en MP4. Le menu de téléchargement se trouve en général dans les options du fichier.
-
-🎥 **Texte :**
-
-Un dernier conseil. Les avatars, c'est pratique. Mais n'oublie pas : les gens achètent à des gens. Utilise l'avatar pour des vidéos d'explication. Mais pour vendre, rien ne remplace ton vrai visage, au moins de temps en temps. On en parle dans la leçon 4.4.
-
-**🎯 Exercice :** crée une vidéo de 30 à 60 secondes dans Google Vids qui présente ton activité. Remplace au moins 2 images par tes vraies photos. Note combien de vidéos gratuites il te reste ce mois-ci.
-
----
-
-## Leçon 4.3 : Images avec ChatGPT ou Gemini, puis animation image → vidéo
-**Durée :** 10 min
-**Objectif :** créer une image fixe avec l'IA, puis l'animer en clip vidéo.
-
-🎥 **Texte :**
-
-Voici une technique très économique, et souvent plus jolie : d'abord tu crées une image, puis tu l'animes.
-
-Pourquoi ? Parce que créer une image, c'est rapide, et c'est possible gratuitement dans ChatGPT et dans Gemini, avec des limites quotidiennes. Tu peux recommencer plusieurs fois jusqu'à avoir l'image parfaite. Et seulement quand l'image te plaît, tu dépenses des crédits vidéo pour l'animer.
-
-C'est aussi la technique numéro deux de la leçon 3.3 : l'image de référence, pour garder le même personnage.
-
-🖥️ *Ouvrir ChatGPT ou Gemini (version gratuite).*
-
-🎥 **Texte :**
-
-Étape un. Je demande l'image. Je réutilise la formule, sans la durée bien sûr, puisque c'est une image.
-
-```
-Crée une image photo réaliste, format vertical 9:16 :
-[SUJET] [ACTION FIGÉE] dans [LIEU, VILLE, PAYS], [CADRAGE], [LUMIÈRE], style photo publicitaire naturelle.
-Pas de texte dans l'image, pas de logo.
-
-Exemple : Une jeune femme ivoirienne de 28 ans, cheveux tressés, tablier vert, pose trois bouteilles de jus colorés sur un comptoir en bois, petite boutique lumineuse à Abidjan, plan moyen, lumière douce du matin, style photo publicitaire naturelle.
-```
-
-🎥 **Texte :**
-
-Je regarde le résultat. Si un détail ne va pas, je ne recommence pas tout. Je demande une correction : « Garde tout pareil, mais mets un tablier jaune », ou « rends l'arrière-plan plus flou ».
-
-Quand l'image me plaît, je la télécharge.
-
-🖥️ *Ouvrir Google Flow.*
-
-🎥 **Texte :**
-
-Étape deux. J'anime l'image. Dans Google Flow, je choisis l'option qui permet de partir d'une image. Elle peut s'appeler « image vers vidéo », « images en vidéo », ou passer par l'ajout d'une image de référence. Le nom peut varier.
-
-J'importe mon image. Puis j'écris un prompt court, qui décrit seulement le mouvement. L'image donne déjà le décor et le personnage. Le prompt, lui, dit ce qui bouge.
-
-```
-La femme sourit, lève une bouteille vers la caméra et la montre fièrement.
-Mouvement lent et naturel. La caméra avance très doucement. 6 secondes.
-```
-
-🎥 **Texte :**
-
-Je vérifie le coût en crédits, et je lance.
-
-[*Montrer le résultat.*]
-
-Tu vois ? Le personnage reste fidèle à l'image. C'est beaucoup plus contrôlé qu'une vidéo générée à partir de rien.
-
-Deux conseils pour finir.
-
-Un : les mouvements simples marchent mieux. Un sourire, un geste, la caméra qui avance. Pas une danse compliquée.
-
-Deux : attention aux droits. N'importe jamais la photo d'une autre personne sans son accord, et n'utilise pas les photos trouvées sur internet. Utilise tes photos, ou des images que tu as créées.
-
-Et si tu n'as plus de crédits Flow aujourd'hui ? Pas de panique. Une simple image fixe, avec un léger zoom ajouté dans CapCut, ça marche aussi très bien. On appelle ça l'effet « Ken Burns ». On le verra au montage.
-
-**🎯 Exercice :** crée une image pour un plan de ton storyboard dans ChatGPT ou Gemini, corrige-la au moins une fois, puis anime-la dans Google Flow (ou ajoute-lui un zoom dans CapCut si tu n'as plus de crédits).
-
----
-
-## Leçon 4.4 : Filmer avec ton téléphone + IA (la solution la plus crédible pour vendre)
+## Leçon 1.1 : Installer CapCut sur ordinateur (et téléphone) et faire le tour de l'écran
 **Durée :** 9 min
-**Objectif :** bien filmer au téléphone et mélanger plans réels et plans IA.
+**Objectif :** installer CapCut depuis une source officielle, se connecter, reconnaître les zones de l'écran.
 
 🎥 **Texte :**
 
-Je vais te dire quelque chose que peu de formations IA osent dire : pour vendre, ton visage vaut plus qu'un plan IA.
+Pour que l'IA puisse monter dans CapCut, il faut d'abord CapCut sur ton ordinateur. C'est là que les projets préparés par l'IA vont apparaître. On installe aussi la version téléphone, pratique pour filmer et retoucher.
 
-Les gens font confiance à une personne réelle. Ils veulent voir qui leur vend. Ils veulent voir le vrai produit, la vraie boutique, les vraies mains qui préparent.
+Règle de sécurité numéro un : installe toujours CapCut depuis le site officiel ou le magasin officiel de ton téléphone. Jamais depuis un fichier envoyé sur WhatsApp, même si on te promet une version « Pro débloquée ». Ces fichiers peuvent contenir des virus et voler tes comptes.
 
-Alors la meilleure formule, c'est le mélange. Toi, face caméra, avec tes vrais produits. Et des plans IA pour illustrer, pour créer une ambiance, pour montrer une idée.
+🖥️ **Étapes (ordinateur) :**
+1. Ouvre ton navigateur et va sur le site officiel de CapCut.
+2. Télécharge la version pour ordinateur (Windows ou Mac).
+3. Installe, puis ouvre CapCut.
+4. Connecte-toi (compte Google, e-mail ou TikTok, selon ce qui est proposé).
+5. Note la version de CapCut : en général dans le menu des paramètres ou « À propos ». Tu en auras besoin pour le connecteur. *[Note de production : montrer où se trouve le numéro de version le jour du tournage.]*
 
-✍️ *Afficher : Vrai visage + vrai produit = confiance. Plans IA = décor et illustration.*
-
-🎥 **Texte :**
-
-Maintenant, comment bien filmer avec ton téléphone ? Cinq règles.
-
-Règle un : la lumière. Mets-toi face à une fenêtre, ou dehors à l'ombre. Jamais avec la fenêtre derrière toi, sinon tu es tout noir. Et évite le soleil de midi en plein visage.
-
-Règle deux : le cadre. Téléphone en vertical pour TikTok et Reels. À hauteur de tes yeux. Pose-le sur un support, ou sur une pile de livres. Un petit trépied coûte quelques milliers de francs au marché ou en ligne, et ça change tout.
-
-Règle trois : le son. Le son est plus important que l'image. Une image moyenne avec un bon son, ça passe. Une belle image avec un mauvais son, les gens partent. Filme dans un endroit calme, loin de la route, du ventilateur, de la télé. Si tu peux, utilise un petit micro-cravate. Sinon, rapproche-toi du téléphone.
-
-Règle quatre : la propreté. Essuie l'objectif de ta caméra avec un tissu propre. Ça paraît bête, mais une trace de doigt rend toute la vidéo floue.
-
-Règle cinq : filme plusieurs prises. Dis ta phrase deux ou trois fois. Au montage, tu garderas la meilleure.
-
-🖥️ *Montrer un exemple : un plan face caméra mal éclairé, puis le même bien éclairé.*
+🖥️ **Étapes (téléphone) :**
+1. Play Store (Android) ou App Store (iPhone), cherche « CapCut », vérifie l'éditeur officiel.
+2. Installe, ouvre, connecte-toi avec le même compte que sur l'ordinateur.
 
 🎥 **Texte :**
 
-Et comment l'IA t'aide ici ? De plusieurs façons.
+Maintenant, le tour de l'écran sur ordinateur. Je crée un nouveau projet.
 
-D'abord, elle te prépare la liste des plans à filmer, comme on l'a vu avec le storyboard.
-
-Ensuite, si tu as peur d'oublier ton texte, tu peux utiliser une application de prompteur. CapCut en propose une dans certaines versions, et il existe des applications gratuites. Ton texte défile pendant que tu filmes.
-
-Et enfin, tu peux demander à l'IA une liste de plans « coulisses » faciles à filmer.
-
-```
-Je vends [TON PRODUIT/SERVICE]. Donne-moi 15 idées de plans courts (3 à 5 secondes) que je peux filmer moi-même avec mon téléphone, sans aide, pour illustrer mes vidéos :
-gestes de préparation, détails du produit, ambiance de la boutique, réactions de clients (avec leur accord).
-Pour chaque plan : cadrage conseillé et astuce pour bien le filmer.
-```
+✍️ *Afficher un schéma : 1. Médias et outils (gauche) · 2. Aperçu (centre) · 3. Réglages de l'élément sélectionné (droite) · 4. Timeline (bas)*
 
 🎥 **Texte :**
 
-Filme ces plans une fois, pendant une journée tranquille. Range-les dans un dossier « plans de coupe ». Et pendant des semaines, tu pourras les réutiliser dans toutes tes vidéos.
+À gauche, tes médias : c'est là que tu importes tes vidéos, et que tu trouves l'audio, le texte, les effets.
 
-**🎯 Exercice :** filme les plans « téléphone » de ton storyboard, en respectant les 5 règles. Filme aussi 5 plans de coupe pour ta banque d'images personnelle.
+Au centre, l'aperçu : ta vidéo.
+
+À droite, les réglages : quand tu cliques sur un élément, ses réglages s'affichent ici. Vidéo, audio, texte, vitesse.
+
+En bas, la timeline, la ligne du temps. C'est là que les plans sont posés les uns après les autres. Et la petite barre verticale, c'est le curseur : tout ce que tu fais se passe à l'endroit du curseur.
+
+Retiens : le curseur décide où, la sélection décide quoi.
+
+Et deux raccourcis qui te sauveront la vie : Contrôle Z pour annuler (Commande Z sur Mac), et Contrôle Maj Z pour refaire. Tu t'es trompé ? Pas grave. N'aie pas peur d'essayer.
+
+Sur téléphone, c'est la même logique : l'aperçu en haut, la timeline au milieu, la barre d'outils en bas. Quand tu touches un élément, la barre d'outils change pour te montrer ses outils.
+
+Dernier point important : les brouillons. Chaque projet CapCut est enregistré sur ton ordinateur, dans un dossier de brouillons. C'est dans ce dossier que le connecteur de Claude déposera les projets. Dans les paramètres de CapCut, il y a souvent une option qui indique l'emplacement des brouillons. Le nom peut varier. Note ce chemin quelque part.
+
+🖥️ *Montrer les paramètres de CapCut, l'emplacement des brouillons. [À CONFIRMER SUR LE PC DU CLIENT : nom exact de l'option et chemin.]*
+
+**🎯 Exercice :** installe CapCut sur ton ordinateur et ton téléphone. Crée un projet, importe un rush, déplace le curseur, sélectionne le clip, annule et refais une action. Note la version de CapCut et l'emplacement des brouillons.
 
 ---
 
-# MODULE 5 : LA VOIX ET LE SON
-
-## Leçon 5.1 : Voix off, ta propre voix vs voix IA (gratuit et payant)
-**Durée :** 10 min
-**Objectif :** enregistrer une bonne voix off ou générer une voix IA, en connaissant les limites gratuites.
-
-🎥 **Texte :**
-
-La voix, c'est l'âme de ta vidéo. Une bonne voix retient les gens. Une voix plate et monotone les fait partir.
-
-Tu as deux options : ta propre voix, ou une voix générée par l'IA. Je vais te montrer les deux, et te dire quand choisir l'une ou l'autre.
-
-✍️ *Afficher : Ta voix = confiance et personnalité · Voix IA = rapidité et anonymat*
-
-🎥 **Texte :**
-
-Option un : ta propre voix. C'est mon conseil pour vendre. Ta voix, c'est ta signature. Tes clients la reconnaissent. Et avec un accent local, c'est encore mieux : les gens se sentent proches.
-
-Comment l'enregistrer ? C'est simple. Dans CapCut, quand tu montes ta vidéo, il y a une fonction pour enregistrer ta voix directement sur la vidéo. Elle s'appelle souvent « Voix off » ou se trouve dans la partie « Audio ». Tu appuies, tu parles en regardant ta vidéo défiler, et c'est enregistré.
-
-Tu peux aussi enregistrer avec l'application dictaphone de ton téléphone, puis importer le fichier dans CapCut.
-
-Trois conseils pour une bonne voix :
-
-Sourire en parlant. Ça s'entend, je te promets.
-
-Parler un tout petit peu plus lentement que d'habitude, et bien articuler.
-
-Enregistrer dans un endroit calme, avec des tissus autour : une chambre avec des rideaux et un lit, c'est mieux qu'une pièce vide qui résonne. Certains enregistrent même dans une armoire pleine de vêtements. Ça marche !
-
-🖥️ *Montrer l'enregistrement d'une voix off dans CapCut.*
-
-🎥 **Texte :**
-
-Option deux : la voix IA. Tu écris ton texte, et l'IA le lit avec une voix synthétique.
-
-En gratuit, le plus simple, c'est CapCut. Il a une fonction « texte en voix », en anglais « text to speech ». Tu sélectionnes ton texte dans la vidéo, tu choisis une voix française, et CapCut la génère. Le nombre de voix disponibles en français dépend de ta version et de ton pays.
-
-🖥️ *Montrer la fonction texte en voix dans CapCut : sélectionner un texte, choisir une voix, générer.*
-
-🎥 **Texte :**
-
-En payant, ou avec des versions gratuites limitées, il y a des outils plus avancés, avec des voix beaucoup plus naturelles et plus d'émotion. Par exemple ElevenLabs, ou HeyGen. Avec Claude, tu peux même te connecter à ces outils grâce aux connecteurs : tu donnes ton script à Claude, et il prépare la voix off. On verra ça dans la leçon 6.4.
-
-Attention à deux choses avec les voix IA.
-
-Un : les conditions d'utilisation. Sur beaucoup de plans gratuits, l'usage commercial n'est pas autorisé, ou il faut mentionner l'outil. Si ta vidéo sert à vendre, vérifie les conditions de ton plan.
-
-Deux : ne copie jamais la voix d'une autre personne sans son accord. Le clonage de voix, c'est pour ta propre voix uniquement.
-
-Et une astuce pour une voix IA plus naturelle : demande à ton IA d'adapter ton script pour l'oral.
-
-```
-Adapte ce script pour qu'il soit lu par une voix de synthèse en français :
-- ajoute des virgules et des points là où il faut respirer
-- écris les chiffres en lettres
-- écris les sigles et noms difficiles comme ils se prononcent
-- garde des phrases courtes
-Script : [COLLER]
-```
-
-**🎯 Exercice :** enregistre ton script avec ta voix dans CapCut, puis génère la même chose avec une voix IA. Écoute les deux. Lequel donne le plus envie d'acheter ? Garde le meilleur.
-
----
-
-## Leçon 5.2 : Musique libre de droits et effets sonores
+## Leçon 1.2 : Gratuit ou Pro, repérer la couronne et toujours avoir un plan B
 **Durée :** 7 min
-**Objectif :** ajouter une musique et des effets sans risquer de blocage pour droits d'auteur.
+**Objectif :** reconnaître une fonction Pro avant de l'utiliser et connaître les grandes alternatives gratuites.
 
 🎥 **Texte :**
 
-La musique, c'est l'émotion. Une même vidéo, avec une musique joyeuse ou une musique douce, ne raconte pas la même chose.
+« Est-ce que CapCut est gratuit ? » La réponse honnête : CapCut a une version gratuite, déjà très complète, et une version payante, CapCut Pro.
 
-Mais attention, c'est aussi le piège numéro un. Si tu mets le dernier tube à la mode sans en avoir le droit, ta vidéo peut être rendue muette, bloquée, ou ton compte peut recevoir un avertissement. Et quand tu vas booster une vidéo avec de la publicité, les règles sont encore plus strictes.
+Le problème, c'est que la frontière change souvent. Une fonction gratuite aujourd'hui peut devenir Pro le mois prochain. Gratuite sur téléphone, Pro sur la version web. Gratuite dans un pays, payante dans un autre. Même les sites spécialisés ne sont pas d'accord entre eux.
 
-✍️ *Afficher : Musique de la plateforme ≠ musique autorisée pour la pub*
+Alors je ne vais pas te donner une liste qui sera fausse dans trois mois. Je vais t'apprendre à vérifier toi-même.
 
-🎥 **Texte :**
-
-Alors, où trouver de la musique sans souci ? Trois solutions.
-
-Solution un : la bibliothèque de CapCut. Elle contient beaucoup de musiques. Mais toutes ne sont pas autorisées pour un usage commercial. Quand tu cherches, regarde s'il y a une mention ou un filtre du type « utilisation commerciale » ou « commercial ». Le nom peut varier.
-
-Solution deux : la bibliothèque audio de YouTube. Elle est gratuite, dans YouTube Studio, et propose des musiques que tu peux utiliser dans tes vidéos. Certaines demandent de citer l'auteur dans la description : c'est indiqué à côté de chaque morceau.
-
-Solution trois : des sites de musique libre de droits comme Pixabay. Lis toujours la licence avant de télécharger.
-
-Et quand tu publies directement sur TikTok ou Instagram, tu peux utiliser les musiques proposées par l'application dans l'éditeur. Mais pour un compte professionnel, et surtout pour une vidéo sponsorisée, seules les musiques de la bibliothèque commerciale de la plateforme sont autorisées. Garde ça en tête.
-
-🖥️ *Montrer l'ajout d'une musique dans CapCut, puis la baisse du volume.*
+🖥️ *Montrer les effets, les styles de texte, les modèles. Zoomer sur les couronnes et badges « Pro ».*
 
 🎥 **Texte :**
 
-Maintenant, le réglage le plus important : le volume.
+Regarde. Ici, une petite couronne. Là, un badge « Pro ». C'est le signal : réservé à l'abonnement.
 
-La musique doit accompagner, pas écraser la voix. Ma règle : la voix à cent pour cent, la musique entre dix et vingt pour cent. Écoute toujours avec des écouteurs, puis avec le haut-parleur du téléphone, parce que c'est comme ça que la majorité des gens vont l'écouter.
+Si tu l'utilises sans abonnement, CapCut te laisse en général l'essayer. Mais au moment d'exporter, il te bloque : il te demande de t'abonner, ou de retirer l'élément.
 
-Et les effets sonores ? Un petit « whoosh » quand un texte apparaît, un « ding » quand tu montres le prix, un bruit de caisse enregistreuse. Ça rend la vidéo vivante. CapCut a une bibliothèque d'effets sonores. Mais n'en mets pas partout : deux ou trois par vidéo, c'est suffisant.
+Et attention : quand l'IA monte ton projet, elle peut parfois utiliser un effet ou un style Pro sans le savoir. Donc, quand tu ouvres un projet préparé par l'IA, ton premier réflexe : chercher les couronnes.
 
-Tu peux demander à ton IA de t'aider à choisir :
+✍️ *Afficher : Couronne = Pro. Vérifie AVANT d'exporter, surtout sur un projet monté par l'IA.*
 
-```
-Voici mon script : [COLLER]
-Propose-moi : le style de musique idéal (rythme, ambiance, instruments) en 3 mots-clés à taper dans une bibliothèque musicale,
-et 3 moments précis où ajouter un effet sonore, avec le type d'effet.
-```
+✍️ *Afficher le tableau :*
 
-**🎯 Exercice :** ajoute une musique libre de droits à ta vidéo, règle-la entre 10 et 20 % du volume, et ajoute 2 effets sonores maximum. Vérifie l'écoute au haut-parleur du téléphone.
+| Si c'est Pro chez toi… | Ton plan B gratuit |
+|---|---|
+| Sous-titres automatiques | Sous-titres tapés à la main (texte préparé par l'IA) |
+| Suppression auto des silences | Couper à la main avec « Diviser » |
+| Détourage / arrière-plan | Filmer devant un mur uni, ou recadrer serré |
+| Recadrage auto 9:16 | Recadrer à la main dans l'aperçu |
+| Réduction de bruit / voix | Réenregistrer au calme, ou outil externe gratuit dans ses limites |
+| Effet, modèle, style Pro | Un élément sans couronne, ou un zoom fait avec les images clés |
+
+🎥 **Texte :**
+
+Il y a toujours une solution. Le Pro fait gagner du temps, il n'est pas obligatoire.
+
+Et si un jour tu veux t'abonner ? CapCut Pro coûte environ vingt dollars par mois aux États-Unis. Chez toi, le prix peut être différent selon ton pays, ton appareil et les promotions. Le seul prix qui compte, c'est celui que tu vois dans ton application. Mon conseil : fais d'abord tes dix premières vidéos en gratuit.
+
+**🎯 Exercice :** dans ton CapCut, trouve une couronne ou un badge Pro et fais une capture d'écran. Fais ensuite un export test de 5 secondes avec un élément sans couronne pour vérifier que tout passe.
 
 ---
 
-## Leçon 5.3 : Nettoyer le son de ta voix avec l'IA
-**Durée :** 6 min
-**Objectif :** réduire le bruit de fond et améliorer la clarté de la voix.
+## Leçon 1.3 : Ranger tes rushes, nommer tes fichiers, bons réglages d'export
+**Durée :** 8 min
+**Objectif :** organiser ses fichiers pour que l'IA les comprenne, et connaître les formats et réglages d'export.
 
 🎥 **Texte :**
 
-Tu as enregistré ta voix, mais on entend la moto qui passe, le ventilateur, les enfants qui jouent dans la cour, ou un écho ? Ne recommence pas tout de suite. L'IA peut nettoyer le son.
+Cette leçon a l'air simple. Mais c'est elle qui fait que l'IA va bien monter, ou mal monter.
 
-🖥️ *Ouvrir le projet dans CapCut. Sélectionner le clip audio ou vidéo contenant la voix.*
+Pourquoi ? Parce que l'IA ne devine pas. Si tes fichiers s'appellent « VID_2026_1214_093512.mp4 », elle ne sait pas ce qu'il y a dedans. Si ton fichier s'appelle « 02-gros-plan-bouteille.mp4 », elle comprend tout de suite.
 
-🎥 **Texte :**
-
-Première solution, directement dans CapCut. Tu sélectionnes ton clip, puis tu cherches dans les options audio une fonction de réduction du bruit. Elle s'appelle souvent « Réduire le bruit ». Certaines versions proposent aussi une option pour améliorer la voix, avec un nom du type « Améliorer la voix ». Le nom et la disponibilité peuvent varier, et certaines de ces options sont réservées à la version Pro.
-
-Active, puis écoute avant et après.
-
-[*Faire écouter l'avant / après.*]
-
-Tu entends la différence ? Le bruit de fond a beaucoup baissé.
-
-Deuxième solution : des outils en ligne spécialisés qui améliorent la voix avec l'IA, comme Adobe Podcast Enhance. Tu importes ton fichier audio, l'outil le traite, et tu télécharges une version plus propre, comme si tu avais enregistré en studio. La version gratuite a des limites de durée ou de nombre de fichiers. Vérifie-les sur le site.
-
-Attention à un piège : si tu pousses le nettoyage trop fort, ta voix peut devenir métallique, comme un robot. Si c'est le cas, baisse l'intensité si l'outil le permet, ou garde la version un peu moins nettoyée.
-
-Et souviens-toi : l'IA répare, mais elle ne fait pas de miracles. Un bon enregistrement au départ, dans un endroit calme, ce sera toujours mieux qu'une réparation.
-
-✍️ *Afficher : Endroit calme d'abord. IA ensuite.*
+✍️ *Afficher : Mauvais nom : VID_2026_1214_093512.mp4 · Bon nom : 02-gros-plan-bouteille.mp4*
 
 🎥 **Texte :**
 
-Dernière astuce : les silences et les « euh ». CapCut peut repérer les silences et les retirer automatiquement dans certaines versions, et l'IA de transcription peut t'aider à repérer les hésitations. On verra comment couper proprement dans la leçon suivante.
+Ma règle : un dossier par vidéo. Dedans, tous les fichiers, numérotés dans l'ordre où tu les imagines, avec deux ou trois mots qui disent ce qu'on voit. Zéro un, face caméra. Zéro deux, gros plan bouteille. Zéro trois, cliente qui goûte. Et la voix off : « voix-off.mp3 ». La musique : « musique.mp3 ».
 
-**🎯 Exercice :** applique la réduction de bruit sur ta voix off. Écoute avant / après au casque. Si la voix devient métallique, trouve le bon réglage.
+🖥️ **Étapes :**
+1. Crée un dossier au nom de ta vidéo, par exemple « jus-gingembre-pub ».
+2. Copie dedans tes rushes depuis ton téléphone (câble USB, Google Drive, ou envoi à toi-même).
+3. Renomme chaque fichier : numéro + description courte, sans accents ni espaces si possible (tirets à la place). C'est plus sûr pour les connecteurs.
+4. Ajoute ta voix off et ta musique si tu les as.
+
+🎥 **Texte :**
+
+Maintenant, les formats. Pour presque tout, ce sera du 9:16, vertical : TikTok, Reels, Shorts, statut WhatsApp. Le 4:5 et le 1:1 pour le fil Facebook et Instagram. Le 16:9 pour YouTube classique. Tu préciseras toujours le format dans ton prompt de montage.
+
+Et les réglages d'export, quand tu fabriques le fichier final :
+
+✍️ *Afficher : Export conseillé = 1080p · 30 images/s · qualité recommandée*
+
+🖥️ **Étapes :**
+1. Clique sur « Exporter » en haut à droite.
+2. Résolution : 1080p. Images par seconde : 30. Qualité ou débit : recommandé.
+3. Choisis le dossier de destination, puis « Exporter ».
+
+🎥 **Texte :**
+
+Pourquoi pas 4K ? Le fichier devient énorme, et TikTok ou Facebook compressent de toute façon. 1080p, c'est le bon équilibre.
+
+Et un conseil de sécurité : garde toujours une copie de tes rushes originaux ailleurs. Sur un disque, une clé, ou dans le cloud. Si un connecteur fait une erreur, tes fichiers originaux sont protégés.
+
+**🎯 Exercice :** range les rushes de ta vidéo fil rouge dans un dossier, renomme chaque fichier avec un numéro et une description, et fais une copie de sauvegarde du dossier.
 
 ---
 
-# MODULE 6 : LE MONTAGE AVEC L'IA
+# MODULE 2 : CONNECTER L'IA À CAPCUT
 
-## Leçon 6.1 : CapCut gratuit, importer, couper, assembler
+## Leçon 2.1 : Les 3 chemins, officiel, communautaire, universel. Lequel pour toi ?
+**Durée :** 8 min
+**Objectif :** comprendre les trois façons de faire monter une vidéo par l'IA et choisir la sienne selon son pays, son ordinateur et son budget.
+
+🎥 **Texte :**
+
+On arrive au cœur de la formation : connecter l'IA à CapCut. Il y a trois chemins. Je te les présente, puis on les installe un par un dans les leçons suivantes.
+
+✍️ *Afficher le tableau :*
+
+| | Chemin A : officiel | Chemin B : communautaire | Chemin C : universel |
+|---|---|---|---|
+| **Outils** | App CapCut dans ChatGPT | Claude (app ordinateur) ou Claude Code + connecteur MCP CapCut | N'importe quelle IA + CapCut |
+| **Qui monte ?** | CapCut, piloté depuis ChatGPT | Le connecteur crée un brouillon de projet CapCut sur ton PC | Toi, en suivant la recette de l'IA |
+| **Disponibilité** | D'abord aux États-Unis, app ordinateur, selon pays | Partout, sur ordinateur, si ta version de CapCut est compatible | Partout, même sur téléphone |
+| **Officiel ?** | Oui | Non (créé par la communauté) | Rien à installer |
+| **Difficulté** | Facile | Moyenne (installation une fois) | Facile |
+
+🎥 **Texte :**
+
+Chemin A, l'officiel. CapCut a lancé une application à l'intérieur de ChatGPT. Tu écris ce que tu veux, CapCut monte. C'est le plus simple. Mais c'est arrivé d'abord aux États-Unis, sur l'application ChatGPT pour ordinateur. Selon ton pays, tu ne la trouveras peut-être pas encore.
+
+Chemin B, le communautaire. Claude peut utiliser ce qu'on appelle des connecteurs MCP. Un connecteur MCP, c'est un petit programme qui donne à Claude de nouveaux pouvoirs. Des développeurs ont créé des connecteurs pour CapCut : Claude peut alors créer un projet CapCut, un brouillon, directement sur ton ordinateur, avec tes plans, tes textes, ta musique. Tu ouvres CapCut, et le projet est là.
+
+C'est très puissant. Mais je te dois trois vérités. Un : ce n'est pas un outil officiel de CapCut. Deux : il dépend de ta version de CapCut. Après une mise à jour, il peut arrêter de marcher, le temps que les développeurs le corrigent. Trois : il faut toujours vérifier que le brouillon s'ouvre bien dans CapCut.
+
+Chemin C, l'universel. Pas de connexion directe. Tu donnes ton script, tes fichiers et ton prompt à n'importe quelle IA, Claude, ChatGPT ou Gemini. Elle analyse et te rend une recette de montage précise : quel fichier, où couper, quel texte, quelle musique. Et tu l'exécutes dans CapCut. Ça prend dix minutes de plus, mais ça marche partout, même sur téléphone, même en gratuit.
+
+✍️ *Afficher : Commence par le chemin qui marche chez toi. Garde toujours le chemin C en secours.*
+
+🎥 **Texte :**
+
+Alors, lequel choisir ? Fais ce petit test. Si tu as l'application ChatGPT sur ton ordinateur et que tu trouves CapCut dans ses applications, prends le chemin A. Sinon, si tu as un ordinateur et que tu es prêt à faire une petite installation une fois, prends le chemin B. Et dans tous les cas, apprends le chemin C. C'est ta roue de secours.
+
+Et pour les abonnements : selon l'outil et le pays, certaines fonctions de connexion peuvent demander un compte payant. Vérifie dans ton compte avant de payer quoi que ce soit.
+
+**🎯 Exercice :** réponds à ces 3 questions dans ton cahier : As-tu un ordinateur Windows ou Mac ? As-tu l'application ChatGPT pour ordinateur ? As-tu l'application Claude pour ordinateur ? Puis entoure le chemin que tu vas essayer en premier.
+
+---
+
+## Leçon 2.2 : Chemin A, l'app CapCut dans ChatGPT, pas à pas
+**Durée :** 11 min
+**Objectif :** trouver, connecter et tester l'application CapCut dans ChatGPT sur ordinateur, et savoir quoi faire si elle n'est pas disponible.
+
+🎥 **Texte :**
+
+On commence par le chemin officiel : CapCut dans ChatGPT. Il te faut l'application ChatGPT pour ordinateur, et ton compte CapCut.
+
+🖥️ **Étapes :**
+1. Télécharge l'application ChatGPT pour ordinateur depuis le site officiel d'OpenAI. Installe-la et connecte-toi.
+2. Dans ChatGPT, va dans la partie des applications. Le nom peut varier : « Apps », « Applications », ou un bouton d'outils dans la zone de message.
+3. Cherche « CapCut ».
+4. Si elle apparaît : clique dessus, puis sur le bouton pour l'ajouter ou la connecter.
+5. ChatGPT t'envoie vers CapCut pour te connecter. Connecte-toi avec ton compte CapCut.
+6. Lis ce que tu autorises (accès à tes fichiers envoyés, création de projets). Valide seulement si tu es d'accord.
+7. Reviens dans ChatGPT. CapCut apparaît maintenant comme application connectée.
+
+🎥 **Texte :**
+
+Et maintenant, le test. On fait un tout petit montage pour vérifier que la connexion marche.
+
+```
+Utilise CapCut pour monter une vidéo test verticale 9:16 de 10 secondes
+avec ces 3 fichiers, dans cet ordre : [fichier 1, fichier 2, fichier 3].
+Ajoute un texte au début : « Test réussi ».
+Donne-moi ensuite le lien ou le moyen d'ouvrir le projet dans CapCut.
+```
+
+🖥️ *Envoyer les 3 fichiers avec le prompt. Montrer la réponse, puis l'ouverture du projet dans CapCut.*
+
+🎥 **Texte :**
+
+Regarde : la vidéo test est prête. [*Commenter le résultat.*] Je l'ouvre dans CapCut pour vérifier que je peux la modifier.
+
+Selon ton compte, le résultat peut s'ouvrir dans CapCut en ligne, ou dans ton CapCut ordinateur via ton espace de projets. *[Note de production : montrer exactement où le projet apparaît le jour du tournage.]*
+
+Trois limites à connaître :
+
+Un : la durée des vidéos, le nombre de fichiers et les fonctions disponibles dépendent de ton compte ChatGPT et de ton compte CapCut. Certaines fonctions peuvent demander un abonnement.
+
+Deux : tes fichiers sont envoyés en ligne. Il faut une bonne connexion, de préférence en wifi. Et n'envoie pas de vidéos privées ou confidentielles.
+
+Trois : si CapCut n'apparaît pas dans les applications, c'est sûrement qu'elle n'est pas encore disponible dans ton pays ou sur ton compte. Ce n'est pas toi qui as fait une erreur. Dans ce cas, passe au chemin B ou au chemin C.
+
+✍️ *Afficher : CapCut introuvable dans ChatGPT ? → Chemin B (Claude) ou Chemin C (recette).*
+
+🎥 **Texte :**
+
+Petit rappel : ce n'est pas ChatGPT qui fabrique la vidéo. ChatGPT comprend ta demande, et c'est CapCut qui monte. Et ce que l'IA monte, c'est TES fichiers.
+
+**🎯 Exercice :** cherche l'application CapCut dans ton ChatGPT pour ordinateur. Si elle est disponible, connecte-la et fais le test de 10 secondes. Si elle ne l'est pas, note-le dans ton cahier et passe à la leçon suivante.
+
+---
+
+## Leçon 2.3 : Chemin B, Claude + un connecteur MCP CapCut, installation pas à pas
 **Durée :** 12 min
-**Objectif :** monter une vidéo simple de A à Z dans CapCut gratuit.
+**Objectif :** installer un connecteur MCP CapCut dans Claude (application ordinateur) ou Claude Code, le relier au dossier des brouillons CapCut et vérifier qu'un brouillon s'ouvre.
+
+*[Note de production : les noms exacts du connecteur, la commande d'installation, la version de CapCut compatible et le chemin des brouillons seront remplacés par les détails testés sur le PC du client. Ne pas tourner cette leçon avant cette validation.]*
 
 🎥 **Texte :**
 
-On y est. Tu as ton script, tes plans filmés, tes plans IA, ta voix. Maintenant, on assemble tout. C'est le montage.
+Le chemin B, c'est celui qui donne l'effet « waouh » : tu parles à Claude, et un projet CapCut apparaît sur ton ordinateur.
 
-Et je te rassure tout de suite : le montage, ce n'est pas sorcier. Pour une vidéo courte, tu n'as besoin que de cinq gestes : importer, mettre dans l'ordre, couper, ajuster, exporter.
+Je te rappelle les règles avant de commencer. Ce connecteur n'est pas officiel : il a été créé par des développeurs de la communauté. Il dépend de ta version de CapCut. Et à la fin, il faut toujours vérifier que le brouillon s'ouvre. Si à un moment ça bloque, pas de panique : le chemin C marche toujours, et le groupe d'entraide est là pour t'aider.
 
-Je te montre sur ordinateur, mais c'est presque pareil sur téléphone.
+Règle de sécurité : un connecteur, c'est un programme qui tourne sur ton ordinateur. Installe uniquement celui que je te montre, depuis sa page officielle, et jamais un fichier reçu par message.
 
-🖥️ *Ouvrir CapCut. Créer un nouveau projet.*
+✍️ *Afficher : Ce qu'il te faut : un ordinateur · CapCut ordinateur · Claude (application ordinateur) ou Claude Code · le connecteur CapCut · 20 minutes*
 
-🎥 **Texte :**
+🖥️ **Étapes (1 : installer Claude pour ordinateur) :**
+1. Va sur le site officiel de Claude et télécharge l'application pour ordinateur (Windows ou Mac).
+2. Installe-la et connecte-toi à ton compte Claude.
+3. Selon ton abonnement, certaines fonctions de connecteurs peuvent être limitées : vérifie dans ton compte.
 
-Geste un : importer. Je crée un nouveau projet. Puis j'importe tous mes fichiers : les plans filmés, les plans IA, la voix off. C'est là que tu vas remercier ton dossier bien rangé, avec les plans numérotés.
+🖥️ **Étapes (2 : installer le connecteur CapCut) :**
+1. Ouvre la page officielle du connecteur CapCut que je te donne dans le guide d'installation (bonus). **[À CONFIRMER SUR LE PC DU CLIENT : nom et lien du connecteur.]**
+2. Installe les outils dont il a besoin, si la page le demande (par exemple Python ou Node.js, depuis leurs sites officiels). **[À CONFIRMER : prérequis exacts.]**
+3. Installe le connecteur en suivant la commande ou le fichier indiqué sur la page. **[À CONFIRMER : commande exacte.]**
+4. Si le connecteur est proposé comme extension à installer en un clic dans Claude, préfère cette option : c'est la plus simple.
 
-Avant d'aller plus loin, je vérifie le format du projet. Pour TikTok et Reels, c'est 9:16, vertical. Ça se règle dans les options de format, ou « ratio ». On reviendra sur les formats dans la leçon 6.5.
-
-🖥️ *Glisser les clips dans la timeline, dans l'ordre du storyboard.*
-
-🎥 **Texte :**
-
-Geste deux : mettre dans l'ordre. En bas, il y a une longue bande : c'est la « timeline », la ligne du temps. Je glisse mes plans dedans, dans l'ordre de mon storyboard. Plan un, plan deux, plan trois.
-
-Si ma vidéo est construite sur une voix off, je commence par mettre la voix off. Puis je place les images au-dessus, en les calant sur ce qui est dit.
-
-Geste trois : couper. Je place le curseur, la petite barre verticale, à l'endroit où je veux couper. Et j'utilise l'outil « Diviser », souvent représenté par une icône de ciseaux ou une barre verticale. Puis je supprime le morceau inutile.
-
-Ce que je coupe en priorité : les silences au début et à la fin de chaque plan, les « euh », les hésitations, et les ratés. Une vidéo courte, ça doit être rythmé. Pas de temps mort.
-
-✍️ *Afficher : Règle d'or : un nouveau plan toutes les 2 à 4 secondes.*
+🖥️ **Étapes (3 : déclarer le connecteur dans Claude) :**
+1. Dans l'application Claude, ouvre les paramètres. Cherche la partie « Développeur » ou « Extensions » (le nom peut varier).
+2. Clique sur l'option pour modifier la configuration, ou pour ajouter un connecteur ou une extension.
+3. Colle la configuration fournie dans le guide (nom du connecteur, commande, et chemin du dossier des brouillons CapCut). **[À CONFIRMER : bloc de configuration exact.]**
+4. Enregistre, puis **ferme complètement Claude et rouvre-le**.
+5. Dans une nouvelle conversation, vérifie que le connecteur CapCut apparaît dans la liste des outils (souvent une icône d'outils ou de prise dans la zone de message).
 
 🎥 **Texte :**
 
-Geste quatre : ajuster. Si un plan IA est trop long, je le raccourcis. S'il est trop court, je peux le ralentir légèrement dans les options de vitesse. Si j'ai une image fixe, j'ajoute un petit zoom avec les animations ou les images clés : c'est l'effet Ken Burns dont je te parlais. Et entre deux plans, pas besoin de transitions compliquées. Une coupe franche, c'est souvent le plus professionnel.
+Le chemin du dossier des brouillons, c'est celui qu'on a noté dans la leçon 1.1. C'est là que Claude va déposer les projets. Si le chemin est faux, Claude va créer le projet… mais CapCut ne le verra jamais. C'est l'erreur la plus fréquente.
 
-Geste cinq : exporter. On le fera en détail à la leçon 6.5, mais en résumé : bouton « Exporter », résolution 1080p, et c'est parti.
+🖥️ *Montrer où trouver le chemin dans les paramètres de CapCut, et le copier. [À CONFIRMER : chemin exact sur le PC du client.]*
 
 🎥 **Texte :**
 
-Et l'IA dans tout ça ? CapCut contient lui-même plusieurs outils d'IA. Selon ta version et ton pays, tu peux trouver par exemple : la suppression automatique de l'arrière-plan, le recadrage automatique pour changer de format, ou des modèles tout prêts. Certains sont gratuits, d'autres marqués Pro. Teste-les, mais garde toujours la main sur le résultat.
+Pour les plus à l'aise avec l'ordinateur, la même chose est possible avec Claude Code, la version de Claude qui travaille directement dans les dossiers de ton ordinateur. Tu ouvres Claude Code dans le dossier de ta vidéo, tu ajoutes le connecteur avec la commande donnée dans le guide, et tu lui parles de la même façon. *[À CONFIRMER : commande d'ajout du connecteur dans Claude Code.]*
 
-Et ton IA cerveau peut te faire un plan de montage :
+Maintenant, le test. Le moment de vérité.
+
+🖥️ **Étapes (4 : tester) :**
+1. Ferme CapCut (certains connecteurs demandent que CapCut soit fermé pendant la création du brouillon).
+2. Dans Claude, envoie le prompt de test ci-dessous.
+3. Accepte l'utilisation de l'outil CapCut quand Claude te le demande, après avoir lu ce qu'il va faire.
+4. Ouvre CapCut. Le nouveau projet doit apparaître dans la liste des projets.
+5. Ouvre-le. Vérifie que les plans, le texte et la durée sont bons, et que la lecture marche.
 
 ```
-Voici mon storyboard : [COLLER]
-Et voici la liste de mes fichiers : [EXEMPLE : plan-01-face-camera.mp4, plan-02-ia-marche.mp4, voix-off.mp3...]
-Donne-moi un plan de montage étape par étape pour CapCut, débutant :
-ordre des fichiers, où couper, durée de chaque plan, où placer le texte à l'écran.
+Avec le connecteur CapCut, crée un brouillon de projet CapCut nommé « TEST-connexion ».
+Format vertical 9:16, 1080x1920.
+Utilise ces fichiers dans cet ordre : [CHEMIN DU DOSSIER]/01-xxx.mp4, [CHEMIN]/02-xxx.mp4, [CHEMIN]/03-xxx.mp4.
+Chaque plan dure 3 secondes. Ajoute un texte « Test réussi » au début.
+Avant de lancer, explique-moi en 3 lignes ce que tu vas faire.
+Après, dis-moi où le brouillon a été enregistré.
 ```
 
-**🎯 Exercice :** monte la première version de ta vidéo dans CapCut : tous les plans dans l'ordre, les silences coupés, un nouveau plan toutes les 2 à 4 secondes. Ne t'occupe pas encore des sous-titres.
+🎥 **Texte :**
+
+Regarde : j'ouvre CapCut… et le projet « TEST-connexion » est là. [*Ouvrir, lire.*] Les trois plans, le texte. Ça marche.
+
+Et si ça ne marche pas ? Les trois causes les plus fréquentes :
+
+Un : le projet n'apparaît pas. Vérifie le chemin du dossier des brouillons, et redémarre CapCut.
+
+Deux : le projet apparaît mais ne s'ouvre pas, ou les médias sont manquants. Souvent, c'est un problème de compatibilité avec ta version de CapCut, ou des noms de fichiers avec des accents ou des espaces. Renomme tes fichiers, réessaie. Si ça persiste, regarde dans le guide quelles versions de CapCut sont compatibles.
+
+Trois : Claude ne voit pas le connecteur. Ferme complètement Claude et rouvre-le, puis vérifie la configuration.
+
+✍️ *Afficher : Projet absent → chemin des brouillons · Projet cassé → version de CapCut / noms de fichiers · Connecteur absent → redémarrer Claude*
+
+🎥 **Texte :**
+
+Et si après tout ça, ça ne marche toujours pas chez toi ? Ce n'est pas grave du tout. Le chemin C t'attend dans la leçon suivante, et tu pourras suivre toute la formation avec. Poste aussi ton message d'erreur dans le groupe d'entraide.
+
+**🎯 Exercice :** installe Claude pour ordinateur et le connecteur CapCut en suivant le guide. Fais le test « TEST-connexion ». Fais une capture d'écran du projet ouvert dans CapCut et partage-la dans le groupe d'entraide.
 
 ---
 
-## Leçon 6.2 : Sous-titres automatiques et style « TikTok »
+## Leçon 2.4 : Chemin C, sans connecteur l'IA te dicte la recette. Et le test de connexion
+**Durée :** 8 min
+**Objectif :** utiliser n'importe quelle IA comme assistant monteur, obtenir une recette de montage exécutable dans CapCut, et récapituler les tests des trois chemins.
+
+🎥 **Texte :**
+
+Le chemin C, c'est ta roue de secours. Et honnêtement, c'est aussi un super chemin tout court. Pas d'installation, pas de souci de version. Ça marche avec Claude, ChatGPT ou Gemini, en version gratuite, sur ordinateur ou sur téléphone.
+
+Le principe : tu donnes à l'IA ton script, la liste de tes fichiers, et ce que tu veux. Elle te rend une recette numérotée, comme une recette de cuisine. Et tu l'exécutes dans CapCut.
+
+```
+Tu es mon monteur vidéo. Je monte dans CapCut sur [ordinateur / téléphone], je suis débutant.
+Vidéo : [SUJET], format 9:16, durée visée : [DURÉE] secondes.
+Mon script : [COLLER]
+Mes fichiers (dans le dossier) : [EXEMPLE : 01-face-camera.mp4 (35 s), 02-gros-plan-bouteille.mp4 (6 s), 03-cliente.mp4 (5 s), voix-off.mp3, musique.mp3]
+
+Donne-moi une recette de montage numérotée, du projet vide jusqu'à l'export :
+- quel fichier placer, dans quel ordre
+- où couper (en secondes) et combien de temps garder chaque plan
+- quels textes afficher, à quel moment
+- le volume de la musique
+Si un nom de bouton peut varier selon la version de CapCut, dis-le.
+Signale les fonctions qui peuvent être réservées à CapCut Pro, avec une alternative gratuite.
+```
+
+🎥 **Texte :**
+
+Regarde la recette. [*Lire les premières lignes.*] Étape par étape. Tu n'as plus à réfléchir, tu exécutes.
+
+Et pour aller plus vite, deux astuces.
+
+Un : si ton IA peut voir des images, envoie-lui une capture d'écran de ta timeline CapCut quand tu bloques. Elle te dira où cliquer.
+
+Deux : Gemini peut analyser une vidéo que tu lui envoies, selon ta version. Tu peux lui envoyer ton rush principal et lui demander les minutages exacts des meilleures phrases. On verra ça au module 4.
+
+✍️ *Afficher : Chemin C = l'IA réfléchit, tes mains exécutent. 10 minutes de plus, zéro installation.*
+
+🎥 **Texte :**
+
+Récapitulons. À la fin de ce module, tu dois avoir au moins un chemin qui marche :
+
+✍️ *Afficher la checklist :*
+- ☐ Chemin A : CapCut trouvé dans ChatGPT + vidéo test ouverte
+- ☐ Chemin B : connecteur visible dans Claude + brouillon « TEST-connexion » ouvert dans CapCut
+- ☐ Chemin C : recette de montage obtenue et exécutée
+
+🎥 **Texte :**
+
+Une seule case cochée suffit pour continuer. Dans les modules suivants, je te donne toujours les prompts pour les trois chemins.
+
+**🎯 Exercice :** demande une recette de montage pour ta vidéo fil rouge avec le prompt du chemin C, exécute les 5 premières étapes dans CapCut, et coche dans ta checklist le ou les chemins qui marchent chez toi.
+
+---
+
+# MODULE 3 : ÉCRIRE LE SCRIPT AVEC L'IA
+
+## Leçon 3.1 : Le script parlé qui accroche, avec Claude, ChatGPT ou Gemini
 **Durée :** 9 min
-**Objectif :** générer des sous-titres automatiques, les corriger et les styliser.
+**Objectif :** écrire un texte parlé court et naturel, structuré pour le montage.
 
 🎥 **Texte :**
 
-Sais-tu qu'une grande partie des gens regardent les vidéos sans le son ? Dans le transport, au bureau, la nuit à côté de quelqu'un qui dort.
+Un bon montage commence par un bon script. Si tu filmes sans préparer, tu hésites, tu te répètes, tu dis « euh ». Et même la meilleure IA aura du mal à faire une belle vidéo avec ça. Si tu prépares un texte court, tu filmes en une ou deux prises, et l'IA monte beaucoup mieux.
 
-Sans sous-titres, ces gens-là ne comprennent rien. Et ils passent.
+La règle numéro un : les trois premières secondes. C'est le temps qu'une personne te donne avant de passer à la vidéo suivante. Ta première phrase doit l'arrêter. On l'appelle l'accroche.
 
-Les sous-titres, c'est donc obligatoire. Et la bonne nouvelle, c'est que l'IA les fait pour toi, en quelques secondes.
+✍️ *Afficher : ACCROCHE (0-3 s) → PROBLÈME (3-10 s) → SOLUTION en 3 points (10-35 s) → APPEL À L'ACTION (35-45 s)*
 
-🖥️ *Dans CapCut, ouvrir le projet de la leçon 6.1. Aller dans la partie « Texte » ou « Sous-titres ».*
+🖥️ *Ouvrir l'IA de ton choix. Coller le prompt.*
+
+```
+Écris le texte parlé d'une vidéo verticale de 30 à 45 secondes pour TikTok, Reels et statut WhatsApp.
+
+Sujet : [EXEMPLE : présenter mon jus de gingembre maison]
+Mon activité : [TON ACTIVITÉ ET TA VILLE]
+Mes clients : [QUI ILS SONT]
+Action finale : [EXEMPLE : écrire « JUS » sur WhatsApp au NUMÉRO]
+
+Structure :
+- Accroche (0-3 s) : une phrase qui arrête le défilement
+- Problème (3-10 s)
+- Solution en 3 points maximum (10-35 s)
+- Appel à l'action (35-45 s) : une seule action
+
+Règles :
+- Français simple et oral, tutoiement, phrases très courtes
+- Pas de formules de robot (« découvrez », « dans un monde où », « n'hésitez pas »)
+- 110 mots maximum
+- Une phrase par ligne
+Propose ensuite 3 autres accroches possibles.
+```
 
 🎥 **Texte :**
 
-Dans CapCut, je vais dans la partie texte, et je cherche la fonction de sous-titres automatiques. Elle s'appelle en général « Sous-titres automatiques » ou « Légendes automatiques ». Je choisis la langue : français. Et je lance.
+Une phrase par ligne, c'est très important pour la suite : chaque ligne deviendra un plan, un sous-titre, un repère pour l'IA qui monte.
 
-CapCut écoute la voix et écrit les sous-titres tout seul.
+Cent dix mots maximum, parce qu'à l'oral on dit environ deux à trois mots par seconde. Ça fait à peu près quarante-cinq secondes.
 
-[*Montrer le résultat.*]
+Ensuite, humanise. L'IA écrit parfois trop parfait. Lis le texte à voix haute. Si tu ne dirais jamais une phrase dans la vraie vie, change-la, ou demande :
 
-Maintenant, étape très importante : je relis tout. L'IA se trompe, surtout avec les accents, les noms propres, les noms de quartiers, les mots en langue locale. Une faute dans un sous-titre, ça fait amateur, et ça peut changer le sens. Je clique sur chaque sous-titre et je corrige.
+```
+Réécris ce texte pour qu'il sonne 100 % naturel, comme si je parlais à une amie au téléphone.
+Ajoute une expression du quotidien de [TON PAYS] seulement si c'est naturel.
+Garde la même durée. Texte : [COLLER]
+```
 
 🎥 **Texte :**
 
-Ensuite, le style. Le style « TikTok », c'est quoi ?
+Et pour filmer sans oublier ton texte : filme phrase par phrase. Une phrase, une prise. L'IA recollera tout au montage. C'est même plus facile pour elle.
 
-✍️ *Afficher les règles :*
-- Gros texte, bien lisible
-- Blanc avec contour noir, ou jaune
-- 3 à 5 mots maximum à la fois
+**🎯 Exercice :** écris le script de ta vidéo fil rouge, humanise-le, chronomètre-le (30 à 45 secondes). Filme-le phrase par phrase, ou enregistre-le en voix off. Range les fichiers dans ton dossier, bien nommés.
+
+---
+
+## Leçon 3.2 : Du script au plan de montage plan par plan
+**Durée :** 9 min
+**Objectif :** transformer le script en plan de montage précis et en liste de plans d'illustration à filmer.
+
+🎥 **Texte :**
+
+Tu as ton script. Maintenant, on prépare le montage : qu'est-ce qu'on voit à l'écran, seconde par seconde ? Ce plan de montage, c'est ce qui va rendre ton prompt de montage précis. Et un prompt précis, c'est un montage réussi.
+
+Un mot à connaître : le plan d'illustration, qu'on appelle aussi « B-roll ». Pendant que ta voix continue, on montre autre chose : tes mains qui préparent, le produit en gros plan, la cliente qui sourit. Ça rend la vidéo vivante.
+
+```
+Voici le texte parlé de ma vidéo verticale de 45 secondes : [COLLER]
+Voici mes fichiers : [LISTE DES FICHIERS AVEC LEUR DURÉE]
+
+Fais-moi un plan de montage en tableau :
+N° | Début-fin (s) | Texte dit | Fichier à utiliser | Ce qu'on voit | Texte affiché en gros (5 mots max) | Effet (zoom, coupe) | Son
+
+Règles :
+- Un changement d'image toutes les 2 à 4 secondes
+- Mon visage et mes vrais produits sont toujours filmés, jamais inventés
+- Coupes franches, transitions très rares, 2 effets sonores maximum
+S'il manque une image pour une ligne, dis-moi quoi filmer (cadrage + astuce).
+```
+
+🎥 **Texte :**
+
+Regarde : chaque ligne dit quel fichier utiliser et à quel moment. Et en dessous, la liste de ce qu'il manque. Tu le filmes, tu le nommes, tu le ranges.
+
+Astuce : filme tes plans d'illustration une fois, et réutilise-les dans dix vidéos. Une bouteille filmée une fois, c'est une bouteille pour dix vidéos.
+
+Ce tableau, garde-le précieusement : dans le module suivant, on va le coller dans le prompt de montage.
+
+Et si tu n'as vraiment pas l'image qu'il faut ? Une photo avec un zoom lent fait très bien l'affaire, on le verra au module 7. Tu peux aussi générer un plan d'ambiance avec un outil vidéo IA comme Google Flow, avec ses crédits gratuits limités, à vérifier dans ton compte. Mais garde ça pour l'ambiance : jamais pour faire croire à un faux produit.
+
+**🎯 Exercice :** fais le plan de montage de ta vidéo fil rouge. Filme au moins 3 plans d'illustration qui manquent. Mets à jour ton dossier.
+
+---
+
+# MODULE 4 : LE PROMPT DE MONTAGE ET L'ENVOI DES RUSHES
+
+## Leçon 4.1 : Écrire un prompt de montage que l'IA comprend
+**Durée :** 10 min
+**Objectif :** connaître les 8 ingrédients d'un prompt de montage et l'adapter aux trois chemins.
+
+🎥 **Texte :**
+
+Le prompt de montage, c'est ta commande au monteur. Si tu dis « monte-moi une belle vidéo », tu auras n'importe quoi. Si tu parles comme un client précis à un monteur professionnel, tu auras ce que tu veux.
+
+Voici les huit ingrédients.
+
+✍️ *Afficher :*
+1. **Format et durée** (9:16, 40 s)
+2. **Fichiers et ordre** (noms exacts)
+3. **Coupes** (silences, mauvaises prises, rythme)
+4. **Textes à l'écran** (accroche, mots-clés, prix)
+5. **Mouvements** (zoom lent sur photos, punch-in)
+6. **Son** (voix, musique et volume, effets sonores)
+7. **Fin** (appel à l'action, durée)
+8. **Ce qu'il ne faut PAS faire** (pas d'effets clinquants, pas de transitions partout)
+
+🎥 **Texte :**
+
+Voici le modèle complet. Tu le copies, tu remplis les crochets, et tu colles ton plan de montage de la leçon 3.2.
+
+```
+Tu es un monteur vidéo professionnel spécialisé dans les vidéos courtes qui vendent.
+Monte une vidéo à partir de mes fichiers.
+
+1. FORMAT : vertical 9:16, 1080x1920, durée totale [DURÉE] secondes environ.
+2. FICHIERS ET ORDRE : suis ce plan de montage : [COLLER LE TABLEAU DE LA LEÇON 3.2]
+3. COUPES : enlève les silences et les hésitations, garde la meilleure prise de chaque phrase, un changement d'image toutes les 2 à 4 secondes.
+4. TEXTES : accroche « [TEXTE] » en gros sur les 3 premières secondes ; prix « [PRIX] » quand je l'annonce ; pas de sous-titres (je les ajouterai moi-même dans CapCut).
+5. MOUVEMENTS : zoom lent de 10 % sur les photos ; léger zoom avant sur mon visage aux phrases importantes.
+6. SON : ma voix au premier plan ; musique [FICHIER OU STYLE] à environ 15 % du volume ; 1 effet sonore au moment du prix.
+7. FIN : texte « [APPEL À L'ACTION] » sur les 3 dernières secondes.
+8. À ÉVITER : transitions entre chaque plan, effets clignotants, éléments payants si possible.
+
+Avant de monter, résume ton plan en 5 lignes et pose-moi tes questions si quelque chose n'est pas clair.
+```
+
+🎥 **Texte :**
+
+Pourquoi « pas de sous-titres » ? Parce que les sous-titres, on les fera dans CapCut avec l'IA de CapCut, au module 5 : c'est plus précis et on les corrige facilement. Mais si ton connecteur sait bien faire les sous-titres, tu peux les demander.
+
+Et pourquoi la dernière phrase, « résume ton plan et pose-moi tes questions » ? Parce que ça évite les mauvaises surprises. L'IA te montre ce qu'elle a compris avant de travailler. Si elle a mal compris, tu corriges tout de suite.
+
+Adaptation selon ton chemin :
+
+Chemin A, ChatGPT avec CapCut : tu envoies tes fichiers dans la conversation avec ce prompt, et tu commences par « Utilise CapCut pour… ».
+
+Chemin B, Claude avec le connecteur : tu donnes les chemins complets de tes fichiers sur ton ordinateur, et tu commences par « Avec le connecteur CapCut, crée un brouillon nommé… ».
+
+Chemin C : tu termines par « Donne-moi la recette de montage numérotée pour faire tout ça moi-même dans CapCut ».
+
+✍️ *Afficher : Même prompt, 3 débuts différents : « Utilise CapCut… » · « Avec le connecteur CapCut… » · « Donne-moi la recette… »*
+
+**🎯 Exercice :** remplis le modèle de prompt de montage pour ta vidéo fil rouge, avec ton plan de montage. Garde-le dans un document : c'est ton prompt de référence, tu le réutiliseras pour toutes tes vidéos.
+
+---
+
+## Leçon 4.2 : Envoyer tes rushes et tes vidéos de référence, l'IA analyse
+**Durée :** 10 min
+**Objectif :** donner à l'IA ses fichiers de la bonne façon, et utiliser une vidéo de référence pour obtenir un style précis.
+
+🎥 **Texte :**
+
+Maintenant, on donne à l'IA la matière : tes rushes. Et un secret de pro : une vidéo de référence.
+
+D'abord les rushes. Selon ton chemin, on ne les envoie pas de la même façon.
+
+✍️ *Afficher :*
+- **Chemin A (ChatGPT + CapCut) :** tu joins les fichiers dans la conversation (ils sont envoyés en ligne)
+- **Chemin B (Claude + connecteur) :** tu donnes le chemin du dossier sur ton ordinateur (les fichiers restent chez toi)
+- **Chemin C (recette) :** tu donnes la liste des noms de fichiers et leur durée
+
+🎥 **Texte :**
+
+Trois conseils pour l'envoi.
+
+Un : envoie seulement les fichiers utiles. Pas tes quarante vidéos de la semaine. Seulement celles du dossier de ta vidéo.
+
+Deux : des fichiers pas trop lourds. Si tes rushes sont en 4K, ils sont énormes à envoyer. Filme en 1080p, c'est suffisant.
+
+Trois : la confidentialité. N'envoie pas en ligne de vidéos privées ou de personnes qui n'ont pas donné leur accord.
+
+Maintenant, la vidéo de référence. Tu as vu une vidéo dont tu adores le style ? Le rythme, la façon dont les textes apparaissent, les zooms ? Tu peux demander à l'IA de l'analyser, et de monter la tienne dans le même esprit. Attention : on s'inspire du style, on ne copie pas le contenu d'un autre.
+
+Quelle IA peut analyser une vidéo ? Selon ta version : Gemini sait regarder une vidéo que tu lui envoies. ChatGPT accepte des fichiers vidéo selon ton compte. Claude analyse très bien des images : envoie-lui quatre ou cinq captures d'écran de la vidéo de référence, à différents moments. Et avec Claude Code, il peut extraire lui-même des images de la vidéo.
+
+🖥️ *Montrer : envoyer une vidéo de référence (ou 5 captures) avec le prompt ci-dessous.*
+
+```
+Voici une vidéo de référence dont j'aime le style [OU : voici 5 captures d'écran d'une vidéo dont j'aime le style].
+Analyse-la comme un monteur professionnel :
+1. Rythme : durée moyenne des plans, nombre de coupes
+2. Textes à l'écran : taille, position, couleur, animation
+3. Mouvements de caméra et zooms
+4. Musique et effets sonores
+5. Structure : comment elle accroche, comment elle finit
+Ensuite, transforme cette analyse en 8 consignes de montage que je pourrai ajouter à mon prompt de montage.
+Ne copie pas son contenu, seulement son style.
+```
+
+🎥 **Texte :**
+
+Regarde les huit consignes. [*Les lire.*] Je les ajoute à la fin de mon prompt de montage de la leçon précédente. Et maintenant, l'IA sait exactement quel style je veux.
+
+Dernière étape avant de monter : demande à l'IA d'analyser TES rushes.
+
+```
+Voici mes rushes pour la vidéo [SUJET] : [FICHIERS OU CHEMIN DU DOSSIER]
+Pour chaque fichier, dis-moi : ce qu'on y voit ou entend, la meilleure partie (avec les secondes), et les problèmes (son, flou, hésitations).
+Puis dis-moi s'il manque un plan pour suivre mon plan de montage.
+```
+
+🎥 **Texte :**
+
+Si l'IA ne peut pas lire tes vidéos directement, ce n'est pas grave : écris toi-même deux mots sur chaque fichier. Le résultat sera presque aussi bon.
+
+**🎯 Exercice :** trouve une vidéo de référence dont tu aimes le style. Fais-la analyser (vidéo ou captures) et ajoute les consignes à ton prompt de montage. Puis fais analyser tes rushes.
+
+---
+
+## Leçon 4.3 : L'IA monte, ouvrir le projet dans CapCut et demander des corrections
+**Durée :** 12 min
+**Objectif :** lancer le montage, ouvrir le résultat dans CapCut, le vérifier et demander des corrections précises à l'IA.
+
+🎥 **Texte :**
+
+Le grand moment. On envoie tout, et l'IA monte.
+
+🖥️ **Étapes (chemin A) :**
+1. Dans ChatGPT, joins tes fichiers et colle ton prompt de montage complet (avec les consignes de style).
+2. Lis le résumé que l'IA te propose. Corrige si besoin. Puis dis « C'est bon, monte ».
+3. Attends la fin. Ouvre le projet dans CapCut avec le lien ou le bouton proposé (le nom peut varier).
+
+🖥️ **Étapes (chemin B) :**
+1. Ferme CapCut si ton connecteur le demande.
+2. Dans Claude, colle ton prompt de montage avec le chemin de ton dossier et un nom de projet, par exemple « JUS-v1 ».
+3. Lis le résumé, valide, et accepte l'utilisation de l'outil CapCut après avoir lu ce qu'il va faire.
+4. Ouvre CapCut, puis le projet « JUS-v1 » dans la liste.
+
+🖥️ **Étapes (chemin C) :**
+1. Colle ton prompt de montage, terminé par « Donne-moi la recette numérotée ».
+2. Exécute la recette dans CapCut, étape par étape.
+
+🎥 **Texte :**
+
+J'ouvre CapCut… et voilà mon projet. [*Ouvrir, lire en entier.*]
+
+Maintenant, on ne publie pas tout de suite. On vérifie. Je lis la vidéo une fois en entier, sans rien toucher, avec un papier à côté. Et je note ce qui ne va pas, avec les secondes.
+
+✍️ *Afficher la grille de vérification :*
+- ☐ Le projet s'ouvre et se lit sans média manquant
+- ☐ L'ordre des plans est bon
+- ☐ Pas de coupe au milieu d'un mot
+- ☐ Les textes sont justes (prix, numéro, nom)
+- ☐ La musique ne couvre pas la voix
+- ☐ Aucune couronne Pro si tu n'as pas l'abonnement
+- ☐ La durée est bonne
+
+🎥 **Texte :**
+
+Pour les corrections, deux options.
+
+Option un : je corrige moi-même dans CapCut. Pour les petites choses, c'est le plus rapide. C'est ce qu'on apprend dans les modules 5, 6 et 7.
+
+Option deux : je demande à l'IA une nouvelle version. Pour les grosses choses : changer l'ordre, raccourcir toute la vidéo, changer le style. Et là, je suis précis.
+
+```
+Merci. Fais une version 2 avec ces corrections précises :
+1. À [SECONDES], la coupe tombe au milieu du mot « [MOT] » : recule-la d'une demi-seconde.
+2. Le plan [FICHIER] est trop long : garde seulement de [X] à [Y] secondes.
+3. Le texte du prix doit être « [PRIX EXACT] », plus gros.
+4. Baisse la musique à 10 %.
+Garde tout le reste identique. Nomme le projet « [NOM]-v2 ».
+```
+
+🎥 **Texte :**
+
+Remarque : « garde tout le reste identique ». Sinon, l'IA risque de tout refaire, et de casser ce qui marchait.
+
+Et nomme chaque version : v1, v2, v3. Ne remplace jamais une version qui marche. Si la v3 est moins bonne, tu reviens à la v2.
+
+✍️ *Afficher : Corrections précises + « garde le reste identique » + une version = un nom*
+
+🎥 **Texte :**
+
+Ma règle personnelle : deux allers-retours avec l'IA maximum. Ensuite, je finis moi-même dans CapCut. Parce qu'à un moment, cliquer soi-même va plus vite que d'expliquer.
+
+**🎯 Exercice :** fais monter ta vidéo fil rouge par l'IA (chemin A, B ou C). Vérifie-la avec la grille. Demande une version 2 avec au moins 3 corrections précises. Garde les deux versions.
+
+---
+
+# MODULE 5 : RETOUCHER DANS CAPCUT, COUPES ET SOUS-TITRES IA
+
+## Leçon 5.1 : Vérifier le brouillon, couper, supprimer les silences avec l'IA
+**Durée :** 10 min
+**Objectif :** maîtriser les gestes de coupe pour finir un montage préparé par l'IA, et utiliser la suppression automatique des silences.
+
+🎥 **Texte :**
+
+L'IA a fait le brouillon. Maintenant, tu prends la main. Et pour retoucher, il te faut quatre gestes.
+
+🖥️ **Étapes (couper) :**
+1. Place le curseur juste avant le passage à enlever.
+2. Sélectionne le clip, puis « Diviser » (icône de ciseaux ou de lame ; sur ordinateur, souvent la touche Contrôle B ou Commande B).
+3. Place le curseur à la fin du passage, divise encore.
+4. Sélectionne le morceau du milieu, puis « Supprimer ».
+
+🎥 **Texte :**
+
+Diviser, diviser, supprimer. Ensuite : raccourcir, en tirant le bord d'un clip. Et déplacer, en le faisant glisser.
+
+✍️ *Afficher : Diviser · Supprimer · Raccourcir (bords) · Déplacer (glisser)*
+
+🎥 **Texte :**
+
+Si l'IA a laissé des silences, CapCut a une fonction qui les repère et les enlève automatiquement. Selon ta version : « Supprimer les silences », « Retirer les pauses », ou dans les outils du clip. Le nom peut varier légèrement, et elle peut porter la couronne.
+
+🖥️ **Étapes :**
+1. Sélectionne le clip où tu parles.
+2. Cherche la fonction de suppression des silences.
+3. Lance, puis regarde tout le résultat.
+
+🎥 **Texte :**
+
+Vérifie toujours : parfois l'IA coupe trop serré, et une fin de mot est mangée. Allonge le morceau d'un tout petit peu. Et garde les silences volontaires, comme une petite pause avant le prix.
+
+Sur ordinateur, selon ta version, tu peux aussi monter par la transcription : CapCut écrit tout ce que tu dis, et tu supprimes une phrase dans le texte pour la supprimer dans la vidéo. Tu peux aussi enlever les « euh » de cette façon. Cherche une fonction de transcription ou de montage par texte dans les outils du clip.
+
+**Plan B gratuit :** zoome dans la timeline. Les parties plates de l'onde sonore, ce sont les silences. Divise au début et à la fin de chaque partie plate, supprime.
+
+✍️ *Afficher : Onde plate = silence = à couper*
+
+**🎯 Exercice :** sur la version de ta vidéo montée par l'IA, corrige au moins 3 coupes à la main et enlève les silences restants. Note la durée avant et après.
+
+---
+
+## Leçon 5.2 : Sous-titres automatiques et correction rapide
+**Durée :** 10 min
+**Objectif :** générer des sous-titres automatiques en français, les corriger rapidement avec l'aide de l'IA, ou les faire à la main.
+
+🎥 **Texte :**
+
+Beaucoup de gens regardent les vidéos sans le son. Dans le gbaka, au bureau, la nuit. Sans sous-titres, ils passent. Les sous-titres sont obligatoires. Et l'IA de CapCut les écrit en quelques secondes.
+
+🖥️ **Étapes :**
+1. Ouvre le projet. Va dans « Texte », puis « Sous-titres automatiques » (parfois « Légendes automatiques » ; le nom peut varier légèrement).
+2. Choisis la langue : français. Choisis la piste de voix si on te le demande.
+3. Si une option permet d'enlever les mots de remplissage, active-la.
+4. Lance. Les sous-titres apparaissent sur une ligne de la timeline.
+
+🎥 **Texte :**
+
+Maintenant, relis tout. L'IA se trompe sur les noms propres, les quartiers, les prix, les mots en langue locale. Une faute sur un prix ou un numéro, c'est une vente perdue.
+
+Astuce : sur ordinateur, les sous-titres s'affichent souvent en liste dans le panneau de droite. Tu corriges directement dans la liste. Et tu peux faire relire par ton IA :
+
+```
+Voici les sous-titres automatiques de ma vidéo : [COLLER]
+Corrige uniquement l'orthographe, les accents et la ponctuation, sans changer les mots que j'ai dits.
+Écris exactement ainsi ces noms : [EXEMPLE : Treichville, bissap, 07 00 00 00 00]
+Liste ensuite toutes les corrections, pour que je les reporte dans CapCut.
+```
+
+**Plan B gratuit :** si les sous-titres automatiques portent la couronne chez toi, fais-les à la main.
+1. Demande à ton IA de découper ton script en blocs de 3 à 5 mots.
+2. « Texte », « Ajouter du texte », tape le premier bloc, applique ton style.
+3. Cale sa durée sur ce qui est dit.
+4. Duplique le texte pour le bloc suivant (le style est conservé) et change les mots.
+
+```
+Découpe ce texte en blocs de sous-titres de 3 à 5 mots maximum, un bloc par ligne,
+en coupant aux endroits naturels. Ne change aucun mot. Texte : [COLLER]
+```
+
+**🎯 Exercice :** ajoute et corrige les sous-titres de ta vidéo fil rouge. Regarde-la SANS le son : est-ce qu'on comprend tout ?
+
+---
+
+## Leçon 5.3 : Le style qui retient, mots-clés en couleur, karaoké, zone sûre, traduction
+**Durée :** 9 min
+**Objectif :** styliser les sous-titres pour qu'ils retiennent l'attention, respecter la zone sûre, et traduire si besoin.
+
+🎥 **Texte :**
+
+Les règles du sous-titre qui marche sur téléphone :
+
+✍️ *Afficher :*
+- Gros, police épaisse
+- Blanc avec contour noir ou ombre
+- 3 à 5 mots, 2 lignes maximum
 - Le mot important en couleur
-- Placé au centre ou un peu plus bas, jamais tout en bas
+- Au centre ou dans le tiers bas, jamais tout en bas
 
 🎥 **Texte :**
 
-Pourquoi pas tout en bas ? Parce que sur TikTok et Instagram, le bas de l'écran est caché par la description et les boutons. Ton texte serait coupé.
+Pourquoi jamais tout en bas ? Parce que sur TikTok et Reels, le bas est caché par la description et les boutons, et le côté droit par les boutons j'aime et partage. La partie jamais cachée, c'est la zone sûre.
 
-CapCut propose des modèles de sous-titres déjà stylisés, avec des animations. Choisis-en un lisible, et applique-le à tous les sous-titres en même temps. Il y a souvent une option pour appliquer à tous.
-
-Et une astuce : mets en couleur les mots-clés. Le prix, le nom du produit, le mot « gratuit », le mot « WhatsApp ». L'œil va directement dessus.
-
-Ton IA peut t'aider à choisir ces mots :
+🖥️ **Étapes :**
+1. Sélectionne un sous-titre. Choisis une police épaisse, blanc, contour noir.
+2. Agrandis-le et place-le au centre ou dans le tiers bas.
+3. Applique le style à tous les sous-titres (option du type « Appliquer à tout » ; le nom peut varier).
+4. Pour l'effet karaoké (le mot prononcé change de couleur), cherche dans les modèles ou animations de texte une animation mot par mot. Beaucoup portent la couronne : choisis-en une sans.
+5. Mots-clés en couleur : ouvre le sous-titre, sélectionne uniquement le mot (le prix, le produit, « WhatsApp »), change sa couleur.
 
 ```
 Voici le texte de ma vidéo : [COLLER]
-Indique-moi les 5 à 8 mots les plus importants à mettre en couleur dans les sous-titres,
-et propose 2 textes courts (5 mots max) à afficher en gros au début de la vidéo pour accrocher.
+Indique les 5 à 8 mots à mettre en couleur dans les sous-titres (prix, produit, bénéfice, action).
 ```
 
-**🎯 Exercice :** ajoute les sous-titres automatiques à ta vidéo, corrige toutes les fautes, applique un style lisible et mets 5 mots-clés en couleur. Regarde ta vidéo sans le son : est-ce qu'on comprend tout ?
+🎥 **Texte :**
+
+Tu vends aussi aux anglophones, ou à la diaspora ? Selon ta version, CapCut peut traduire les sous-titres ou faire des sous-titres bilingues ; ça peut porter la couronne. Plan B gratuit : ton IA traduit, tu dupliques le projet et tu remplaces les textes.
+
+```
+Voici mes sous-titres en français, un bloc par ligne : [COLLER]
+Traduis chaque bloc en [ANGLAIS], même nombre de lignes, blocs courts, ton naturel. Garde les prix en FCFA et les noms propres.
+```
+
+🎥 **Texte :**
+
+Et si tu parles en langue locale dans ta vidéo, nouchi, wolof, lingala, les sous-titres automatiques risquent de mal comprendre. Fais-les à la main, en français. Tu touches ton public local par la voix, et tout le monde par l'écrit.
+
+**Plan B gratuit :** pas de modèle animé sans couronne qui te plaît ? Style simple, blanc, contour noir, et mots-clés en couleur à la main. Sobre et efficace.
+
+**🎯 Exercice :** applique un style à tous tes sous-titres, vérifie la zone sûre, mets 5 mots-clés en couleur.
 
 ---
 
-## Leçon 6.3 : CapCut dans ChatGPT, monter en écrivant ce que tu veux
+# MODULE 6 : RETOUCHER L'IMAGE ET LE SON AVEC L'IA
+
+## Leçon 6.1 : Cadrage IA, recadrage 9:16, détourage, stabilisation, qualité
 **Durée :** 10 min
-**Objectif :** découvrir le montage par instructions écrites avec l'app CapCut dans ChatGPT, et savoir quoi faire si elle n'est pas disponible.
+**Objectif :** corriger les problèmes d'image fréquents avec les outils IA de CapCut, et connaître les plans B.
 
 🎥 **Texte :**
 
-Maintenant, quelque chose de nouveau. Fin novembre 2026, CapCut a lancé une application à l'intérieur de ChatGPT. L'idée : tu écris à ChatGPT ce que tu veux comme montage, et CapCut prépare la vidéo.
+Même quand l'IA a bien monté, certains plans ont des problèmes : filmé à l'horizontale, fond pas joli, image qui tremble, image sombre. CapCut a des outils d'IA pour chacun. Les noms peuvent varier légèrement, et beaucoup peuvent porter la couronne : vérifie chez toi.
 
-Je te dis tout de suite les limites, pour que tu ne sois pas déçu.
+Un : le recadrage automatique. Ta vidéo est horizontale ? La fonction « Recadrage automatique » suit la personne et recadre en 9:16.
 
-Un : c'est arrivé d'abord aux États-Unis. Ce n'est peut-être pas encore disponible dans ton pays.
-
-Deux : ça fonctionne surtout sur l'application ChatGPT pour ordinateur.
-
-Trois : les fonctions et les limites dépendent de ton compte ChatGPT et de ton compte CapCut.
-
-Donc regarde cette leçon comme un aperçu de ce qui arrive. Et si ça marche chez toi, tant mieux, tu vas gagner du temps.
-
-🖥️ *Ouvrir l'application ChatGPT sur ordinateur. Aller dans la partie des applications (le nom peut varier : « Apps », « Applications », ou via le menu des outils dans la zone de message).*
+🖥️ **Étapes :** sélectionne le clip → cherche « Recadrage automatique » → choisis 9:16 → lance → vérifie que le cadre suit la bonne personne.
+**Plan B :** agrandis le clip pour remplir l'écran, centre le visage ; si la personne bouge, divise et recadre chaque morceau.
 
 🎥 **Texte :**
 
-Étape un. Dans ChatGPT, je cherche les applications disponibles. Je cherche « CapCut ». Si elle apparaît, je l'ajoute et je connecte mon compte CapCut. ChatGPT me demande l'autorisation : je lis ce que j'autorise, puis je valide.
+Deux : le détourage. Tu veux enlever le fond derrière toi, ou te placer devant une photo de ton produit ? La fonction « Supprimer l'arrière-plan » (ou « Découpe auto ») fait ça.
 
-Si CapCut n'apparaît pas, c'est probablement qu'elle n'est pas disponible dans mon pays, ou pas encore sur mon compte. Dans ce cas, regarde la fin de cette leçon : j'ai une solution.
-
-Étape deux. J'envoie mes clips et je décris ce que je veux. Je suis précis, comme avec un vrai monteur.
-
-```
-Monte ces clips en une vidéo verticale 9:16 de 30 secondes pour TikTok.
-Ordre : [plan 1, plan 2, plan 3...]
-Ajoute des sous-titres automatiques en français, gros texte blanc avec contour, 4 mots maximum à la fois.
-Ajoute une musique dynamique à faible volume sous la voix.
-Coupe les silences. Rythme rapide : un nouveau plan toutes les 2 à 3 secondes.
-Termine par le texte : « Écris JUS sur WhatsApp ».
-```
+🖥️ **Étapes :** mets l'image de fond sur la piste principale → ajoute ta vidéo par-dessus en superposition → sélectionne-la → « Supprimer l'arrière-plan » → ajuste taille et position.
+**Plan B :** filme devant un mur uni ou un pagne tendu, ou recadre serré sur ton visage. Avec un tissu vert bien uni, l'outil « Incrustation chroma » peut aussi enlever la couleur.
 
 🎥 **Texte :**
 
-Étape trois. CapCut prépare une proposition. Je la regarde.
+Trois : la stabilisation. L'image tremble ? Sélectionne le clip, « Stabiliser », et commence par le niveau le plus faible. Plus c'est fort, plus CapCut zoome et parfois déforme l'image.
 
-Étape quatre, très importante : j'ouvre le projet dans CapCut pour les finitions. Le montage automatique, c'est un excellent premier jet. Mais tu vas toujours vouloir corriger : un sous-titre, un plan trop long, une musique trop forte. C'est normal. L'IA fait quatre-vingts pour cent du travail, toi tu fais les vingt pour cent qui rendent la vidéo vraiment bonne.
+Quatre : la qualité. Selon ta version, il y a des fonctions pour améliorer la netteté, la lumière, ou réduire le grain des vidéos du soir. Attention à la peau trop lisse : tes clients doivent te reconnaître.
 
-✍️ *Afficher : L'IA fait le brouillon. Toi, tu fais les finitions.*
+**Plan B :** dans « Ajuster », monte un peu la luminosité, un peu la netteté. Et surtout : essuie l'objectif, filme face à la lumière, pose ton téléphone sur un petit trépied de quelques milliers de francs. Bien filmer vaut mieux que réparer.
 
-🎥 **Texte :**
-
-Et si l'app n'est pas disponible chez toi ? Tu peux quand même utiliser ChatGPT, ou n'importe quelle IA, comme assistant de montage. Tu lui donnes ton storyboard, et elle te donne une liste d'actions à faire dans CapCut, une par une, comme une recette.
-
-```
-Je monte une vidéo dans CapCut gratuit, je suis débutant.
-Voici mon storyboard : [COLLER]
-Donne-moi une liste numérotée de toutes les actions à faire dans CapCut, dans l'ordre, du projet vide jusqu'à l'export.
-Si un nom de bouton peut varier selon la version, dis-le.
-```
+✍️ *Afficher : Bien filmer > réparer avec l'IA*
 
 🎥 **Texte :**
 
-Ça marche dans tous les pays, avec toutes les versions gratuites.
+Une idée pour vendre : toi détouré en petit, en bas de l'écran, devant la vidéo de ton produit en grand. Comme un présentateur télé. Tu peux même le demander directement dans ton prompt de montage.
 
-**🎯 Exercice :** vérifie si l'app CapCut est disponible dans ton ChatGPT ordinateur. Si oui, fais un premier montage automatique et compare-le à ton montage manuel. Si non, utilise le prompt « recette de montage » et suis-le dans CapCut.
+**🎯 Exercice :** sur ta vidéo fil rouge, corrige au moins un problème d'image (recadrage, fond, tremblement ou lumière), avec l'IA ou le plan B.
 
 ---
 
-## Leçon 6.4 : Claude, connecteurs (Canva, HeyGen…) et Claude Code pour monter par instructions
-**Durée :** 12 min
-**Objectif :** comprendre comment Claude peut piloter des outils de création, du plus simple au plus avancé.
+## Leçon 6.2 : Son IA, réduction de bruit, voix plus claire, texte en voix
+**Durée :** 9 min
+**Objectif :** nettoyer la voix, générer une voix off si besoin, et utiliser les voix IA honnêtement.
 
 🎥 **Texte :**
 
-Claude ne génère pas de vidéo. On l'a dit. Mais Claude a un super-pouvoir : il peut se brancher à d'autres outils et les piloter à ta place. Ces branchements, on les appelle des « connecteurs ».
+Les gens pardonnent une image moyenne. Ils ne pardonnent pas un mauvais son.
 
-Imagine un chef de projet. Il ne fabrique rien lui-même. Mais il donne les bonnes instructions aux bonnes personnes. Claude, avec les connecteurs, c'est ça.
-
-Je vais te montrer trois niveaux. Du plus simple au plus avancé.
-
-✍️ *Afficher : Niveau 1 : Canva · Niveau 2 : HeyGen et ElevenLabs · Niveau 3 : Claude Code*
-
-🖥️ *Ouvrir Claude. Aller dans les paramètres, partie connecteurs (le nom peut varier : « Connecteurs », « Intégrations »).*
+🖥️ **Étapes :**
+1. Sélectionne le clip qui contient ta voix.
+2. Dans les réglages audio, active « Réduire le bruit » (le nom peut varier légèrement).
+3. Selon ta version, essaie aussi « Améliorer la voix ».
+4. Écoute avant / après avec des écouteurs, puis au haut-parleur du téléphone.
 
 🎥 **Texte :**
 
-D'abord, comment ajouter un connecteur. Dans Claude, je vais dans les paramètres, dans la partie des connecteurs. Je cherche l'outil que je veux, par exemple Canva, et je clique pour le connecter. On me demande de me connecter à mon compte Canva et d'autoriser l'accès. Je lis, je valide.
+Si ta voix devient métallique, c'est trop fort : baisse ou retire l'amélioration. Ajoute aussi des petits fondus au début et à la fin des morceaux de voix pour éviter les « clac ».
 
-Important : selon ton abonnement Claude, tous les connecteurs ne sont pas forcément disponibles. Et l'outil connecté a ses propres règles : un compte HeyGen ou ElevenLabs gratuit a des limites, et certaines fonctions demandent un abonnement chez eux. Vérifie dans chaque compte.
+**Plan B gratuit :** réenregistre dans un endroit calme avec des tissus autour, téléphone à une main de ta bouche. Ou utilise un outil en ligne comme Adobe Podcast Enhance, version gratuite limitée : vérifie les limites sur le site.
 
 🎥 **Texte :**
 
-Niveau un : Canva. Canva, tu connais sûrement : c'est l'outil de design le plus utilisé. Il fait aussi de la vidéo. Avec le connecteur, tu peux demander à Claude de créer un design dans ton compte Canva : une miniature, une affiche, une story, ou une base de vidéo courte. Ensuite, tu ouvres le résultat dans Canva pour les finitions.
+Le texte en voix, maintenant. Tu sélectionnes un texte, « Texte en voix », tu choisis une voix française. Le choix des voix et celles qui portent la couronne dépendent de ta version et de ton pays.
+
+Pour vendre, ta propre voix reste souvent la meilleure : elle crée la confiance. Pour enregistrer ta voix off directement dans CapCut : place le curseur au début, « Audio », puis « Voix off » (icône de micro), et parle en regardant la vidéo défiler.
+
+Pour une voix de synthèse qui prononce bien :
 
 ```
-Avec Canva, crée un design vertical pour une story Instagram qui annonce ma promotion :
-[EXEMPLE : -20 % sur tous les jus ce week-end, livraison à Cocody]
-Couleurs : [TES COULEURS]. Texte court, très lisible. Ajoute la mention « Commande sur WhatsApp ».
-Donne-moi ensuite le lien pour l'ouvrir dans Canva.
-```
-
-🎥 **Texte :**
-
-Niveau deux : HeyGen et ElevenLabs. HeyGen crée des vidéos avec un avatar qui parle. ElevenLabs crée des voix off très naturelles. Avec les connecteurs, tu peux tout faire depuis une seule conversation : Claude écrit le script, puis l'envoie à HeyGen pour la vidéo avatar, ou à ElevenLabs pour la voix.
-
-```
-Écris un script de 30 secondes pour présenter [MON ACTIVITÉ] avec un ton chaleureux, en français.
-Montre-moi le script pour validation.
-Une fois que je valide, génère la voix off avec ElevenLabs, avec une voix française naturelle,
-et dis-moi combien de crédits cela va consommer avant de lancer.
+Adapte ce texte pour une voix de synthèse française :
+écris les prix et nombres en lettres, écris les noms difficiles comme ils se prononcent,
+ajoute des virgules pour respirer, garde des phrases courtes. Texte : [COLLER]
 ```
 
 🎥 **Texte :**
 
-Tu remarques la dernière phrase : « dis-moi combien de crédits avant de lancer ». C'est un bon réflexe. Ces outils consomment des crédits. Demande toujours une validation avant.
+Trois règles d'honnêteté : ne fais jamais parler la voix d'une vraie personne sans son accord, le clonage c'est uniquement ta propre voix. Vérifie les conditions d'usage commercial. Et ne fais pas croire qu'une voix de synthèse est un vrai client qui témoigne.
 
-Niveau trois, pour les plus curieux : Claude Code. C'est une version de Claude qui peut travailler directement avec des fichiers sur un ordinateur. Elle peut utiliser des outils de montage en ligne de commande, comme FFmpeg, pour assembler des clips, ajouter une musique, incruster des sous-titres, ou créer automatiquement plusieurs formats de la même vidéo.
-
-C'est un niveau avancé. Je te montre juste ce que ça donne, pour que tu saches que ça existe.
-
-🖥️ *Montrer Claude Code avec un dossier contenant les clips, puis taper la demande suivante.*
-
-```
-Dans le dossier « plans », il y a mes clips numérotés et le fichier « voix-off.mp3 ».
-Assemble les clips dans l'ordre des numéros en une vidéo verticale 1080x1920,
-ajoute la voix off, ajoute « musique.mp3 » à 15 % du volume,
-puis exporte « video-finale.mp4 ».
-Explique-moi chaque étape avant de l'exécuter.
-```
-
-🎥 **Texte :**
-
-Regarde : Claude Code explique ce qu'il va faire, puis il le fait. Et quelques instants plus tard, la vidéo assemblée est dans le dossier.
-
-Mais je le répète : pour la plupart d'entre vous, CapCut suffit largement. Claude Code devient intéressant le jour où tu fais beaucoup de vidéos, et où tu veux automatiser les tâches répétitives : par exemple, créer chaque semaine dix versions de la même vidéo avec un prix différent.
-
-Et pour tout le monde, même en version gratuite, Claude reste ton meilleur assistant d'écriture : script, découpage, prompts, sous-titres, textes de publication.
-
-**🎯 Exercice :** si tu as Claude, connecte au moins le connecteur Canva et crée une miniature ou une story pour ta vidéo. Si tu n'as pas accès aux connecteurs, demande à Claude le texte et la mise en page de ta miniature, puis réalise-la toi-même dans Canva gratuit.
+**🎯 Exercice :** nettoie la voix de ta vidéo fil rouge. Puis compare ta voix et une voix de synthèse sur une phrase : laquelle donne le plus envie d'acheter ?
 
 ---
 
-## Leçon 6.5 : Formats 9:16 (Reels/TikTok), 16:9 (YouTube), 1:1
-**Durée :** 7 min
-**Objectif :** exporter la bonne vidéo au bon format, avec les bons réglages, et la décliner.
+## Leçon 6.3 : Musique libre, coupes sur le rythme, musique qui baisse sous la voix
+**Durée :** 10 min
+**Objectif :** choisir une musique sans risque de droits, régler la musique sous la voix et caler les coupes sur le rythme.
 
 🎥 **Texte :**
 
-Ta vidéo est montée. Dernière étape avant de publier : le bon format.
+Si tu mets le tube du moment sans en avoir le droit, ta vidéo peut être rendue muette, bloquée, ou refusée en publicité.
 
-Chaque plateforme a sa forme d'écran préférée. Si tu publies une vidéo horizontale sur TikTok, elle sera toute petite avec de grandes bandes noires. Les gens passent.
+✍️ *Afficher : Musique tendance ≠ musique autorisée pour vendre et booster*
+
+🎥 **Texte :**
+
+Trois sources : la bibliothèque de CapCut, en cherchant une mention ou un filtre « commercial » ; la bibliothèque audio de YouTube, gratuite ; des sites de musique libre comme Pixabay, en lisant la licence. Si tu vas booster, choisis toujours une musique autorisée pour la publicité.
+
+Le réglage le plus important : la voix domine, la musique accompagne, autour de dix à vingt pour cent. Et encore mieux : la musique qui baisse toute seule quand tu parles. On appelle ça le « ducking ». Selon ta version, surtout sur ordinateur, il y a une option dans les réglages audio de la musique. Elle peut porter la couronne.
+
+**Plan B gratuit :** baisse la musique à 15 % ; avec les images clés de volume, fais-la remonter là où tu ne parles pas ; fondu de sortie à la fin.
+
+🎥 **Texte :**
+
+Et le secret de pro : couper sur le rythme. Quand les changements d'image tombent sur les temps forts de la musique, la vidéo paraît beaucoup plus pro. Surtout pour les vidéos sans parole.
+
+🖥️ **Étapes :**
+1. Sélectionne la musique, cherche « Battement » ou « Beat » (le nom peut varier légèrement).
+2. Active la détection automatique : des repères apparaissent.
+3. Fais tomber la fin de chaque plan sur un repère.
+
+**Plan B :** ajoute les repères à la main en écoutant, ou repère les pics de l'onde.
+
+🎥 **Texte :**
+
+Tu peux aussi le demander dans ton prompt de montage : « cale les changements de plan sur les temps forts de la musique ». Certains connecteurs savent le faire, d'autres non. Dans tous les cas, tu vérifies dans CapCut.
+
+✍️ *Afficher : Voix 100 % · Musique 10-20 % · Coupes sur les temps forts*
+
+**🎯 Exercice :** ajoute une musique libre de droits sous ta voix (ducking ou images clés), et monte un diaporama de 5 photos de tes produits calé sur le rythme.
+
+---
+
+# MODULE 7 : LE STYLE PRO
+
+## Leçon 7.1 : Zoom lent sur photos, punch-in, transitions et effets, le bon dosage
+**Durée :** 10 min
+**Objectif :** animer des photos, relancer l'attention avec des zooms et doser transitions et effets.
+
+🎥 **Texte :**
+
+Les monteurs pros utilisent très peu d'effets. Leur secret, c'est le mouvement discret et le dosage.
+
+Premier outil : le zoom lent sur une photo. Une photo fixe, avec un petit mouvement, devient un plan vivant. C'est exactement ce qu'on fera avec les images d'Awa au module 8.
+
+🖥️ **Étapes (images clés) :**
+1. Donne à la photo une durée de 3 à 5 secondes.
+2. Curseur au début de la photo, sélectionne-la, ajoute une image clé (le petit losange).
+3. Curseur à la fin de la photo, agrandis-la d'environ 10 à 15 % dans l'aperçu : une deuxième image clé se crée.
+4. Lis : la photo zoome doucement. Alterne : zoom avant, zoom arrière, glissement.
+
+**Plan B / variante :** dans « Animations », une animation de zoom lent sans couronne fait la même chose.
+
+🎥 **Texte :**
+
+Deuxième outil : le punch-in. Quand tu parles longtemps face caméra, divise ton clip au début d'une phrase importante, et agrandis le deuxième morceau d'environ 15 %, centré sur ton visage. L'image « saute » un peu plus près. Ça relance l'attention.
+
+Troisième outil : les transitions. Le petit carré entre deux clips. Choisis une transition simple, fondu ou glissement, courte, 0,3 à 0,5 seconde. Et seulement pour marquer un changement : de lieu, de moment, avant / après. Ailleurs, la coupe franche est plus pro. Évite « Appliquer à tout ».
+
+Quatrième outil : les effets, dont les effets IA. Un ou deux par vidéo, courts, pour souligner un moment : un petit flash au moment du prix. Beaucoup portent la couronne.
+
+✍️ *Afficher : 90 % coupes franches · 10 % transitions · effets rares et utiles*
+
+🎥 **Texte :**
+
+Si l'IA a mis des transitions partout dans ton brouillon, enlève-les. Et ajoute dans ton prompt de montage : « pas de transitions sauf entre avant et après ».
+
+**🎯 Exercice :** ajoute 2 punch-in sur tes phrases importantes, 1 transition maximum, 1 effet court maximum. Monte 3 photos avec 3 zooms différents.
+
+---
+
+## Leçon 7.2 : Couleur, modèles et ton style de marque
+**Durée :** 9 min
+**Objectif :** harmoniser les couleurs sans trahir le produit, utiliser les modèles intelligemment et créer son propre style réutilisable.
+
+🎥 **Texte :**
+
+Un plan filmé le matin, un autre sous un néon : un plan jaune, un plan bleu. La couleur, c'est ce qui donne l'impression de « pro » sans qu'on sache pourquoi.
+
+🖥️ **Étapes :**
+1. Sélectionne un clip, va dans « Ajuster ».
+2. Essaie l'ajustement automatique s'il existe chez toi (le nom peut varier ; il peut porter la couronne).
+3. Sinon, à la main, par petits pas : luminosité, contraste, saturation, température.
+4. Ajoute un filtre léger sans couronne à 30 à 60 % d'intensité sur toute la vidéo.
+
+🎥 **Texte :**
+
+Règle d'or pour vendre : ne transforme jamais la vraie couleur de ton produit. Si ton pagne est bleu roi, il doit être bleu roi dans la vidéo. Sinon, tu perds la confiance du client.
+
+✍️ *Afficher : La vraie couleur du produit = la confiance du client*
+
+🎥 **Texte :**
+
+Les modèles, maintenant. Dans l'onglet « Modèles », tu remplaces les images d'un montage tout prêt par les tiennes. Pratique, mais deux pièges : beaucoup portent la couronne ou ont une musique non autorisée pour la pub, et les modèles populaires donnent une vidéo qui ressemble à celle de tout le monde.
+
+Le meilleur modèle, c'est le tien. Quand une vidéo te plaît, garde le projet, et note son style dans un « prompt de marque » que tu ajoutes à chaque prompt de montage :
+
+```
+Résume le style de ma vidéo en consignes de montage réutilisables, à partir de ces informations :
+police des sous-titres : [ ], couleur des mots-clés : [ ], position : [ ], filtre : [ ] à [ ] %,
+rythme : un plan toutes les [ ] secondes, musique : [ ], fin : [ ].
+Écris-le sous forme de bloc « MON STYLE » à coller à la fin de mes prompts de montage.
+```
+
+🎥 **Texte :**
+
+Avec ce bloc « MON STYLE », chaque vidéo montée par l'IA aura ta signature. C'est ça, une marque.
+
+**🎯 Exercice :** harmonise les couleurs de ta vidéo fil rouge, puis crée ton bloc « MON STYLE » et ajoute-le à ton prompt de montage de référence.
+
+---
+
+# MODULE 8 : ATELIER, L'IA MONTE NOTRE PUB DE A À Z
+
+*Matériel fourni : les 6 images d'Awa (`01_probleme.jpg`, `02_declic.jpg`, `03_tournage.jpg`, `04_montage.jpg`, `05_succes.jpg`, `06_appel_action.jpg`) + la voix off de la publicité + une musique libre de droits. Les élèves suivent avec ces fichiers, puis refont avec leur produit.*
+
+## Leçon 8.1 : Script, plan et prompt de montage de la pub
+**Durée :** 10 min
+**Objectif :** préparer avec l'IA tout ce qu'il faut pour faire monter une publicité de 35 à 40 secondes.
+
+🎥 **Texte :**
+
+On met tout en pratique sur un vrai projet : la publicité de cette formation. Six images d'Awa, une commerçante d'Abidjan. Une voix off. Une musique. Et nos 7 étapes.
+
+✍️ *Afficher les 6 images : 1. Le problème · 2. Le déclic · 3. Le tournage · 4. Le montage · 5. Le succès · 6. L'appel à l'action*
+
+🎥 **Texte :**
+
+Étape un, la connexion : elle est faite depuis le module 2. Étape deux, le script de la voix off. Voici le prompt que j'ai utilisé :
+
+```
+Écris le texte de la voix off d'une publicité verticale de 35 à 40 secondes.
+Produit : la formation « Monte tes vidéos avec l'IA dans CapCut »
+Prix : 15 000 FCFA au lieu de 25 000, prix de lancement
+Cible : commerçants et créateurs d'Afrique francophone qui filment au téléphone mais bloquent au montage
+Action finale : cliquer sur le bouton
+J'ai 6 images dans cet ordre : 1. femme découragée devant son téléphone, 2. déclic devant l'ordinateur, 3. elle se filme dans sa boutique, 4. elle monte sur son téléphone, 5. elle est heureuse du résultat, 6. elle invite à la rejoindre.
+Le texte suit ces images dans l'ordre. 100 mots maximum, phrases courtes, tutoiement, aucune promesse de gain chiffré.
+```
+
+🎥 **Texte :**
+
+Aucune promesse de gain chiffré : on ne dit pas « tu vas gagner un million ». C'est faux, et les plateformes refusent ce genre de pub.
+
+Je range mon dossier : les six images numérotées, « voix-off.mp3 », « musique.mp3 ». Et maintenant, le prompt de montage, avec nos 8 ingrédients et mon bloc « MON STYLE ».
+
+```
+Tu es un monteur vidéo professionnel spécialisé dans les publicités courtes.
+Monte une publicité à partir des fichiers du dossier [CHEMIN OU FICHIERS JOINTS].
+
+1. FORMAT : 9:16, 1080x1920, durée = durée de voix-off.mp3 + 1 seconde.
+2. ORDRE : 01_probleme.jpg, 02_declic.jpg, 03_tournage.jpg, 04_montage.jpg, 05_succes.jpg, 06_appel_action.jpg. Chaque image commence quand la phrase correspondante de la voix off commence. Texte de la voix off : [COLLER].
+3. COUPES : changement d'image au début des phrases, jamais au milieu d'un mot.
+4. TEXTES : accroche « Tu filmes… mais tu bloques au montage ? » en gros sur les 3 premières secondes ; « 25 000 FCFA » barré puis « 15 000 FCFA » en très gros quand la voix annonce le prix ; pas de sous-titres (je les ferai dans CapCut).
+5. MOUVEMENTS : zoom lent sur chaque image, 10 à 15 %, en alternant : avant, avant, glissement à droite, avant vers le téléphone, arrière, avant vers le visage.
+6. SON : voix-off.mp3 au premier plan ; musique.mp3 à 15 %, fondu de sortie.
+7. FIN : « Clique sur le bouton » sur les 3 dernières secondes.
+8. À ÉVITER : transitions, effets clignotants, éléments payants.
+[COLLER MON BLOC « MON STYLE »]
+Nom du projet : « PUB-formation-v1 ». Avant de monter, résume ton plan en 5 lignes.
+```
+
+**🎯 Exercice :** prépare ton dossier (les images d'Awa ou 6 images de ton produit + voix off + musique), ton texte de voix off et ton prompt de montage complet. Enregistre la voix off si tu fais ta propre pub.
+
+---
+
+## Leçon 8.2 : L'IA monte la pub, on ouvre le projet dans CapCut
+**Durée :** 11 min
+**Objectif :** lancer le montage de la pub par l'IA, ouvrir le projet, le vérifier et le corriger.
+
+🎥 **Texte :**
+
+Étapes quatre et cinq : on envoie, l'IA monte. Je te montre avec le chemin B, Claude avec le connecteur. Si tu es sur le chemin A ou C, tu fais exactement la même chose avec ton chemin.
+
+🖥️ **Étapes :**
+1. Ferme CapCut si ton connecteur le demande.
+2. Colle le prompt de montage dans Claude. Lis le résumé en 5 lignes.
+3. Corrige si besoin, puis « C'est bon, monte ». Accepte l'utilisation de l'outil après avoir lu ce qu'il va faire.
+4. Ouvre CapCut. Ouvre « PUB-formation-v1 ».
+5. Lis la pub en entier, une fois, sans rien toucher, en notant les problèmes avec les secondes.
+
+🎥 **Texte :**
+
+Regarde. [*Lire la pub.*] Les six images, dans l'ordre, calées sur la voix, avec les zooms. En quelques minutes.
+
+Maintenant, la grille de vérification. [*Passer la grille de la leçon 4.3 à voix haute.*]
+
+Ici, je vois deux choses à corriger. [*Montrer, par exemple : une image qui change trop tôt, un prix mal placé.*] Pour la première, c'est une petite chose : je la corrige moi-même en tirant le bord de l'image. Pour la deuxième, je demande une version 2 :
+
+```
+Merci. Fais « PUB-formation-v2 » avec ces corrections :
+1. [CORRECTION PRÉCISE AVEC LES SECONDES]
+2. [CORRECTION PRÉCISE]
+Garde tout le reste identique.
+```
+
+🎥 **Texte :**
+
+Et si tu es sur le chemin C, la recette te fait faire tout ça toi-même : placer les images, les caler sur la voix, faire les zooms avec les images clés. Ça prend un peu plus de temps, mais le résultat est le même.
+
+Le brouillon est prêt. Dans la leçon suivante, on fait la finition : sous-titres, prix, appel à l'action, et export.
+
+✍️ *Afficher : L'IA a fait le brouillon. Maintenant, la finition.*
+
+**🎯 Exercice :** fais monter ta pub par l'IA avec ton chemin, ouvre-la dans CapCut, passe la grille de vérification, et fais au moins une correction toi-même et une demandée à l'IA.
+
+---
+
+## Leçon 8.3 : Retouches, prix, appel à l'action, checklist et export
+**Durée :** 11 min
+**Objectif :** finir la publicité avec les outils IA de CapCut, vérifier avec la checklist et exporter.
+
+🎥 **Texte :**
+
+Étape six : la finition. C'est là que tout ce que tu as appris dans CapCut fait la différence.
+
+🖥️ **Étapes :**
+1. **Sous-titres :** « Texte », « Sous-titres automatiques », français, sur la voix off. Corrige, surtout le nom de la formation et le prix.
+2. **Style :** police épaisse, blanc, contour sombre, 3 à 5 mots, zone sûre. Mots-clés en orange : « CapCut », « IA », « 15 000 », « aujourd'hui ».
+3. **Prix :** vérifie le « 25 000 » barré et le « 15 000 FCFA » en très gros. Si l'IA ne l'a pas fait, ajoute-les toi-même avec deux textes et une animation d'entrée courte sans couronne.
+4. **Son :** réduction de bruit sur la voix si besoin, musique à environ 15 %, un « ding » au moment du prix.
+5. **Appel à l'action :** « 👇 Clique sur le bouton » sur les 3 dernières secondes, dans la zone sûre, avec une petite flèche animée sans couronne.
+
+🎥 **Texte :**
+
+Règle d'honnêteté : le prix barré doit être le vrai prix normal. Ici, vingt-cinq mille francs, et le prix de lancement quinze mille. Jamais de faux prix barré.
+
+Maintenant, la checklist. C'est l'étape que tout le monde saute, et c'est elle qui évite les catastrophes.
+
+✍️ *Afficher la checklist :*
+- ☐ Les 3 premières secondes accrochent
+- ☐ Aucun sous-titre avec une faute
+- ☐ Le prix est juste et lisible
+- ☐ Aucun texte caché par les boutons
+- ☐ La voix est claire, la musique ne la couvre pas
+- ☐ La musique est autorisée pour la publicité
+- ☐ Aucune couronne si tu n'as pas Pro
+- ☐ L'appel à l'action est visible au moins 3 secondes
+- ☐ Aucune promesse de gain chiffré
+
+```
+Voici le texte de ma publicité et les textes affichés à l'écran : [COLLER]
+Vérifie : fautes, clarté du prix, clarté de l'action, promesses exagérées ou trompeuses.
+Propose des corrections courtes si nécessaire.
+```
+
+🎥 **Texte :**
+
+Étape sept : l'export. 1080p, 30 images par seconde, « Exporter ». Si CapCut signale un élément Pro, retire-le ou remplace-le. Puis regarde la pub en entier sur ton téléphone.
+
+Bravo. Tu viens de faire monter une vraie publicité par l'IA, et tu l'as finie comme un pro.
+
+Idée de pro : fais trois versions avec trois accroches différentes. Demande simplement à l'IA : « Fais v3 et v4, identiques à v2, avec ces deux autres accroches ». Au moment de booster, tu testeras les trois.
+
+✍️ *Afficher : 1 pub → 3 accroches → on garde la gagnante*
+
+**🎯 Exercice :** termine ta pub, passe la checklist, exporte, et crée au moins une 2e version avec une autre accroche. Poste-la dans le groupe d'entraide.
+
+---
+
+# MODULE 9 : PUBLIER, VENDRE ET ALLER PLUS LOIN
+
+## Leçon 9.1 : Exporter pour chaque plateforme et écrire tes textes de publication avec l'IA
+**Durée :** 9 min
+**Objectif :** décliner la vidéo par plateforme et préparer tous les textes de publication avec l'IA.
+
+🎥 **Texte :**
+
+Chaque plateforme a ses habitudes.
 
 ✍️ *Afficher :*
-| Format | Forme | Où l'utiliser |
+
+| Plateforme | Format | À vérifier |
 |---|---|---|
-| **9:16** | Vertical | TikTok, Reels Instagram et Facebook, YouTube Shorts, Statut WhatsApp |
-| **16:9** | Horizontal | YouTube classique, écran d'ordinateur, présentations |
-| **1:1** | Carré | Fil Facebook et Instagram, certaines publicités |
-| **4:5** | Presque carré | Publications Instagram et Facebook, bien visible dans le fil |
+| TikTok, Reels, Shorts | 9:16 | Texte dans la zone sûre, couverture |
+| Statut WhatsApp | 9:16 | Durée max limitée (elle a déjà changé) : vérifie |
+| Fil Facebook / Instagram | 4:5 ou 1:1 | Textes recentrés |
+| YouTube classique | 16:9 | Recadrage complet |
 
 🎥 **Texte :**
 
-Pour quatre-vingt-dix pour cent de ce que tu vas faire, ce sera du 9:16. Vertical. C'est le format roi aujourd'hui.
+Pour une version 4:5 : duplique ton projet, change le format, recentre chaque plan (ou utilise le recadrage automatique), vérifie sous-titres et prix. Ou demande à l'IA : « Fais une version 4:5 de PUB-formation-v2, en recentrant les sujets et les textes ». Puis vérifie dans CapCut.
 
-🖥️ *Dans CapCut, montrer le réglage du format (option « Format » ou « Ratio ») et le recadrage.*
-
-🎥 **Texte :**
-
-Et si tu veux la même vidéo en plusieurs formats ? Pas besoin de tout refaire. Dans CapCut, tu dupliques ton projet, tu changes le format, et tu repositionnes chaque plan pour que l'important reste dans le cadre. Certaines versions de CapCut ont un recadrage automatique qui suit le sujet. Vérifie toujours le résultat, surtout les sous-titres, qui peuvent sortir de l'écran.
-
-Maintenant, les réglages d'export. Je clique sur « Exporter ».
-
-✍️ *Afficher les réglages conseillés :*
-- Résolution : **1080p**
-- Images par seconde : **30**
-- Qualité / débit : recommandé ou élevé
-
-🎥 **Texte :**
-
-1080p, c'est la bonne qualité pour les réseaux sociaux. Plus haut, le fichier devient très lourd, et les plateformes le compressent de toute façon. Trente images par seconde, c'est parfait pour la plupart des vidéos.
-
-Une remarque : en version gratuite, CapCut peut ajouter une petite fin de vidéo avec son logo. En général, tu peux la supprimer à la fin de la timeline, ou dans les paramètres. Et si tu as utilisé un effet Pro, CapCut te demandera de payer ou de le retirer avant l'export.
-
-Et avant de publier, regarde toujours ta vidéo finale en entier, sur ton téléphone, du début à la fin. C'est là que tu repères les petites erreurs.
-
-**🎯 Exercice :** exporte ta vidéo en 9:16, 1080p, 30 images par seconde. Puis crée une version 1:1 ou 4:5 de la même vidéo. Regarde les deux sur ton téléphone.
-
----
-
-# MODULE 7 : PUBLIER ET VENDRE
-
-## Leçon 7.1 : Titre, description, hashtags et miniature avec l'IA
-**Durée :** 10 min
-**Objectif :** préparer tous les textes et la miniature de publication avec l'IA.
-
-🎥 **Texte :**
-
-Ta vidéo est prête. Mais une vidéo sans bon titre, sans bonne description, c'est comme une belle boutique sans enseigne. Les gens passent devant sans entrer.
-
-Bonne nouvelle : c'est exactement le genre de travail où l'IA excelle. Un seul prompt, et tu as tout.
-
-🖥️ *Coller le prompt suivant dans l'IA.*
+Les textes de publication, maintenant :
 
 ```
-Voici le script de ma vidéo : [COLLER]
-Mon activité : [ACTIVITÉ], ma ville : [VILLE], mon objectif : [EXEMPLE : commandes sur WhatsApp au NUMÉRO]
-
-Prépare pour moi :
-1. 5 titres courts et accrocheurs (moins de 60 caractères), sans exagération mensongère
-2. Une description pour TikTok (courte, 2 lignes + appel à l'action)
-3. Une description pour Facebook et Instagram (4 à 6 lignes, avec emojis modérés, appel à l'action clair)
-4. Une description pour YouTube Shorts avec mots-clés naturels
-5. 8 hashtags : 3 larges, 3 de niche, 2 locaux ([PAYS/VILLE])
-6. 3 idées de texte à mettre sur la miniature (4 mots maximum)
-7. Le premier commentaire à épingler sous la vidéo
+Voici le texte de ma vidéo : [COLLER]
+Mon activité : [ACTIVITÉ], ma ville : [VILLE], mon objectif : [EXEMPLE : messages WhatsApp]
+Prépare :
+1. 5 titres courts (moins de 60 caractères), sans promesse exagérée
+2. Une légende TikTok (2 lignes + appel à l'action)
+3. Une description Facebook / Instagram (4 à 6 lignes, emojis modérés)
+4. Un titre et une description YouTube Shorts
+5. 8 hashtags : 3 larges, 3 de niche, 2 locaux
+6. 3 textes de couverture (4 mots max)
+7. Le premier commentaire à épingler
 ```
 
 🎥 **Texte :**
 
-Regarde tout ce qu'on obtient. Je choisis le titre que je préfère. Et je relis tout, encore une fois avec mes propres mots.
+Relis tout, change ce qui ne sonne pas comme toi. Et la couverture : un visage expressif, quatre mots maximum, des couleurs qui contrastent.
 
-Petit mot sur les hashtags. Il ne faut pas en mettre trente. Quelques hashtags bien choisis suffisent. Mélange des hashtags larges, des hashtags de ta niche, et des hashtags locaux, avec le nom de ta ville ou de ton pays. Ceux-là t'aident à toucher des clients près de chez toi.
-
-🎥 **Texte :**
-
-Maintenant, la miniature. C'est l'image qu'on voit avant de cliquer, surtout sur YouTube et Facebook.
-
-Une bonne miniature, c'est : un visage expressif, de préférence le tien, un texte de quatre mots maximum, très gros, et des couleurs qui contrastent.
-
-🖥️ *Montrer la création d'une miniature dans Canva gratuit : importer une capture de la vidéo, ajouter le texte, exporter.*
-
-🎥 **Texte :**
-
-Tu peux la faire dans Canva gratuit en quelques minutes. Ou, comme on l'a vu, demander à Claude de la créer avec le connecteur Canva. Sur TikTok et Instagram, tu peux aussi choisir l'image de couverture parmi les images de ta vidéo, et ajouter un texte dessus.
-
-Et enfin, la mention contenu IA. Si ta vidéo contient des images ou des personnes réalistes générées par l'IA, active l'option prévue au moment de publier. Sur TikTok, Facebook, Instagram et YouTube, il existe une étiquette ou une case pour indiquer le contenu généré ou modifié par IA. Le nom et l'emplacement peuvent varier. C'est demandé par les plateformes, et c'est aussi une question d'honnêteté envers tes clients.
-
-**🎯 Exercice :** utilise le prompt pour ta vidéo. Choisis ton titre, ta description et tes hashtags pour chaque plateforme. Crée ta miniature dans Canva.
+**🎯 Exercice :** exporte ta vidéo en 9:16 et en 4:5, prépare tous tes textes avec l'IA, crée ta couverture.
 
 ---
 
-## Leçon 7.2 : Publier au bon moment sur TikTok, Facebook, Instagram, YouTube
-**Durée :** 10 min
-**Objectif :** publier proprement sur chaque plateforme et trouver ses meilleurs horaires.
+## Leçon 9.2 : Publier et booster avec un petit budget
+**Durée :** 11 min
+**Objectif :** publier proprement, lancer un premier boost maîtrisé et lire les résultats.
 
 🎥 **Texte :**
 
-On publie ! Et je vais te montrer les petites choses qui font la différence.
+Publier d'abord. Trois réflexes.
 
-Première question : quand publier ? Tu vas lire partout « publie à 18 heures », « publie le mardi ». La vérité : il n'y a pas d'heure magique universelle. La meilleure heure, c'est quand TES clients sont sur leur téléphone.
+Un : la mention contenu IA. Si ta vidéo contient des images ou des voix réalistes générées par l'IA, active l'étiquette prévue au moment de publier, sur TikTok, Facebook, Instagram ou YouTube. Le nom et l'emplacement peuvent varier. Un montage fait par l'IA avec tes vraies images, ou des sous-titres automatiques, ne demandent en général pas cette mention. Mais les images d'Awa sont générées par l'IA : on la coche.
 
-Réfléchis à leur journée. Le matin, dans le transport. À la pause de midi. Le soir, après le travail, souvent entre 19 heures et 22 heures. Le week-end, les horaires changent.
+Deux : la bonne heure, c'est quand TES clients sont sur leur téléphone. Teste plusieurs horaires et regarde tes statistiques.
 
-✍️ *Afficher : Teste 3 horaires différents pendant 2 semaines. Garde celui qui marche le mieux.*
-
-🎥 **Texte :**
-
-Et pour savoir ce qui marche vraiment, regarde tes statistiques. Avec un compte professionnel, ou un compte créateur, toutes les plateformes te montrent quand tes abonnés sont actifs. Passer en compte professionnel, c'est gratuit, dans les paramètres de ton compte.
-
-🖥️ *Montrer rapidement la publication sur TikTok : importer la vidéo, ajouter la description, la couverture, l'option contenu IA, publier.*
-
-🎥 **Texte :**
-
-Sur TikTok : j'importe la vidéo, je colle ma description avec les hashtags, je choisis ma couverture, et si besoin, j'active la mention de contenu IA dans les paramètres de la publication. Je publie.
-
-🖥️ *Montrer Facebook et Instagram via Meta Business Suite (ou l'application Meta pour les pages professionnelles, le nom peut varier).*
-
-🎥 **Texte :**
-
-Sur Facebook et Instagram : si tu as une page professionnelle, utilise Meta Business Suite. Ça te permet de publier sur les deux en même temps, et même de programmer la publication à l'avance. Très pratique : tu prépares tes vidéos le dimanche, et elles sortent toute la semaine.
-
-Sur YouTube Shorts : depuis l'application YouTube ou YouTube Studio. Une vidéo verticale de moins de trois minutes peut être publiée en Short. Ajoute ton titre et ta description.
-
-Et n'oublie pas le statut WhatsApp. Pour beaucoup de commerçants chez nous, c'est là que viennent les commandes. Ta vidéo verticale y est parfaite.
-
-🎥 **Texte :**
-
-Dernier conseil, et c'est peut-être le plus important : la première heure après la publication, reste disponible. Réponds aux commentaires. Réponds aux messages. Les plateformes voient que ta vidéo crée de l'échange, et elles la montrent à plus de monde. Et surtout, chaque message, c'est peut-être un client.
-
-L'IA peut aussi t'aider à répondre vite, avec des réponses chaleureuses :
+Trois : la première heure, reste disponible. Réponds aux commentaires et aux messages.
 
 ```
 Voici un commentaire reçu sous ma vidéo : [COLLER]
-Propose 3 réponses courtes, chaleureuses et naturelles, qui invitent à passer commande sur WhatsApp sans forcer.
+Propose 3 réponses courtes, chaleureuses et naturelles, qui invitent à passer sur WhatsApp sans forcer.
 ```
 
-**🎯 Exercice :** publie ta vidéo sur au moins deux plateformes, plus ton statut WhatsApp. Note l'heure de publication. 48 heures après, note les vues, les commentaires et les messages reçus.
+🎥 **Texte :**
 
----
+Booster, maintenant. Ma règle : on booste une vidéo qui marche déjà un peu toute seule. L'argent amplifie ce qui marche, il ne répare pas ce qui ne marche pas.
 
-## Leçon 7.3 : Booster une vidéo (Meta / TikTok) avec un petit budget
-**Durée :** 11 min
-**Objectif :** lancer une première promotion payante simple, maîtrisée et mesurée.
+🖥️ **Étapes (Facebook / Instagram) :**
+1. Sur ta publication, « Booster la publication » (le nom peut varier).
+2. Objectif : recevoir des messages (WhatsApp ou Messenger).
+3. Audience : ta ville ou ton pays, l'âge de tes clients.
+4. Budget test : par exemple autour de deux mille francs par jour pendant cinq jours. Le minimum dépend de ton pays.
+5. Vérifie l'aperçu, valide.
 
 🎥 **Texte :**
 
-Ta vidéo est publiée. Maintenant, si tu veux qu'elle atteigne plus de monde, tu peux la booster. Booster, c'est payer la plateforme pour montrer ta vidéo à des gens qui ne te suivent pas encore.
+Sur TikTok, même principe avec « Promouvoir », et une musique autorisée pour un usage commercial. Pour payer : carte bancaire ou carte virtuelle prépayée rechargeable par Mobile Money. Ne donne jamais tes codes à quelqu'un qui propose de « payer pour toi ».
 
-Mais attention. Booster une mauvaise vidéo, c'est jeter de l'argent. Ma règle : on ne booste que les vidéos qui marchent déjà un peu toutes seules. Celles qui ont plus de vues, de commentaires ou de messages que tes autres vidéos. L'argent amplifie ce qui marche. Il ne répare pas ce qui ne marche pas.
-
-✍️ *Afficher : On booste une vidéo qui marche déjà, pas une vidéo qui ne marche pas.*
-
-🎥 **Texte :**
-
-Pour payer, tu auras besoin d'un moyen de paiement accepté par la plateforme, souvent une carte bancaire ou une carte virtuelle prépayée. Selon ton pays, d'autres moyens peuvent être proposés. Regarde ce qui s'affiche au moment du paiement.
-
-🖥️ *Ouvrir Meta Business Suite (ou la page Facebook). Sélectionner la publication. Cliquer sur « Booster la publication » (le nom peut varier).*
-
-🎥 **Texte :**
-
-Sur Facebook et Instagram, je vais sur ma publication, et je clique sur le bouton pour la booster.
-
-Étape un : l'objectif. Qu'est-ce que je veux ? Si je veux des commandes par message, je choisis l'objectif qui envoie les gens vers des messages, par exemple vers WhatsApp ou Messenger, si mon compte WhatsApp Business est relié à ma page. Si je veux qu'ils visitent un site, je choisis le trafic. Les noms des objectifs peuvent varier.
-
-Étape deux : l'audience. Je choisis ma zone : ma ville, ou un rayon autour de ma boutique si je livre localement. L'âge : par exemple, 18 à 45 ans, selon ma cible. Je ne vise pas le monde entier : je vise mes vrais clients possibles.
-
-Étape trois : le budget et la durée. Pour un premier test, je mets un petit budget par jour, par exemple autour de deux mille francs CFA par jour, pendant cinq jours. Soit environ dix mille francs au total. Le budget minimum autorisé dépend de ton pays et de ta devise : regarde ce que la plateforme affiche.
-
-Étape quatre : je vérifie l'aperçu, et je valide. La publicité passe d'abord par une vérification de la plateforme, ça peut prendre quelques heures.
-
-🖥️ *Montrer la fonction de promotion sur TikTok (souvent appelée « Promouvoir », dans les options de la vidéo).*
-
-🎥 **Texte :**
-
-Sur TikTok, c'est le même principe, avec la fonction pour promouvoir une vidéo. Tu choisis l'objectif, l'audience, le budget et la durée. Attention : pour promouvoir, ta vidéo doit en général utiliser une musique autorisée pour un usage commercial. Encore une raison de choisir une musique libre de droits, comme on l'a vu à la leçon 5.2.
-
-🎥 **Texte :**
-
-Après cinq jours, on lit les résultats. Ne regarde pas seulement les vues. Les vues ne paient pas tes factures. Regarde :
-
-✍️ *Afficher :*
-- Combien de **messages** ou de **clics** ?
-- Combien de **commandes** réelles ?
-- **Coût par message** = budget dépensé ÷ nombre de messages
-
-🎥 **Texte :**
-
-Exemple : tu as dépensé dix mille francs, tu as reçu vingt messages. Ça fait cinq cents francs par message. Si sur ces vingt messages, cinq deviennent des commandes avec un bénéfice de trois mille francs chacune, tu as gagné quinze mille francs de bénéfice pour dix mille dépensés. C'est rentable. Tu peux augmenter doucement.
-
-Si ce n'est pas rentable, tu ne paniques pas. Tu changes une seule chose à la fois : la vidéo, ou l'audience, ou le hook. Et tu refais un petit test.
-
-Et ton IA peut t'aider à analyser :
+Après cinq jours, regarde les messages, les commandes, et le coût par message : budget divisé par nombre de messages.
 
 ```
 J'ai boosté une vidéo pendant [X] jours avec [BUDGET] FCFA.
-Résultats : [VUES] vues, [CLICS/MESSAGES] messages, [COMMANDES] commandes, bénéfice moyen par commande : [MONTANT] FCFA.
-Analyse ces résultats simplement : est-ce rentable ? Quelle seule chose dois-je changer pour mon prochain test, et pourquoi ?
+Résultats : [VUES] vues, [MESSAGES] messages, [COMMANDES] commandes, bénéfice moyen par commande : [MONTANT] FCFA.
+Est-ce rentable ? Quelle SEULE chose changer au prochain test (la vidéo, l'accroche ou l'audience) ?
 ```
 
-**🎯 Exercice :** choisis ta vidéo qui a le mieux marché naturellement. Si ton budget le permet, booste-la avec un petit budget pendant 3 à 5 jours. Calcule ton coût par message et ta rentabilité. Sinon, prépare tout (objectif, audience, budget) sans valider, pour être prêt.
+**🎯 Exercice :** publie ta vidéo sur 2 plateformes et ton statut WhatsApp. Si ton budget le permet, booste ta meilleure vidéo 3 à 5 jours et calcule ton coût par message ; sinon, prépare tout sans valider.
 
 ---
 
-# MODULE 8 : PROJET FINAL
-
-## Leçon 8.1 : Atelier, de l'idée à la vidéo publiée en 1 heure, en direct
-**Durée :** 15 min (atelier d'environ 1 heure, montré en accéléré)
-**Objectif :** refaire toute la méthode d'un bout à l'autre, en une seule fois, pour ancrer les réflexes.
+## Leçon 9.3 : Une vidéo longue en plusieurs shorts avec l'IA + ton projet final
+**Durée :** 10 min
+**Objectif :** transformer une vidéo longue en plusieurs vidéos courtes avec l'IA, et lancer le projet final.
 
 🎥 **Texte :**
 
-On y est. Dernière leçon. Et c'est la plus importante, parce qu'on va tout faire ensemble, de A à Z. De l'idée à la vidéo publiée. En une heure.
+Dernière leçon. Un bonus qui va multiplier ton contenu, puis ton projet final.
 
-Je vais accélérer certains passages, mais je ne vais rien te cacher. Tu vas voir les vrais temps, les vraies hésitations, et peut-être un clip raté.
+Tu as fait un live d'une heure ? Une formation filmée ? Dedans, il y a cinq ou dix moments forts. Chacun peut devenir un short.
 
-Mets un chronomètre. C'est parti.
+Option un : CapCut a une fonction souvent appelée « Vidéo longue en shorts » (le nom peut varier), surtout sur ordinateur ou sur la version web. Elle repère des passages, recadre en vertical, ajoute des sous-titres. Elle peut être limitée ou porter la couronne. Et c'est toi qui choisis les extraits : l'IA ne connaît pas ton business.
 
-✍️ *Afficher un chronomètre dans un coin de l'écran pendant toute la leçon.*
+Option deux : ton IA connectée.
 
-🖥️ *Étape 1 (0 à 5 min) : l'idée.*
-
-🎥 **Texte :**
-
-Minute zéro. J'ouvre mon IA. Je reprends mon prompt des trente idées, et je choisis la plus simple à tourner aujourd'hui. [*Lire l'idée choisie.*]
-
-🖥️ *Étape 2 (5 à 15 min) : le script.*
-
-🎥 **Texte :**
-
-Minute cinq. Je fais écrire le script avec la structure hook, problème, solution, appel à l'action. Je l'humanise. Je le lis à voix haute avec le chronomètre. [*Lire le script.*] Quarante-cinq secondes. Parfait.
-
-🖥️ *Étape 3 (15 à 20 min) : le storyboard et les prompts.*
+```
+Voici la transcription de ma vidéo longue, avec les minutes : [COLLER]
+[OU, chemin B : le fichier est ici : CHEMIN]
+Trouve les 5 meilleurs moments pour des vidéos courtes de 30 à 60 secondes.
+Pour chacun : minutage de début et de fin, accroche, titre à afficher (5 mots max), pourquoi ça intéresse mes clients.
+Ensuite, monte chaque moment en projet 9:16 séparé nommé « SHORT-1 » à « SHORT-5 », avec mon bloc « MON STYLE ».
+[Chemin C : donne-moi la recette pour les découper moi-même.]
+```
 
 🎥 **Texte :**
 
-Minute quinze. Je demande le storyboard. Huit plans. Cinq filmés, trois générés. Et je demande les prompts vidéo pour les trois plans générés.
+Un live d'une heure, c'est cinq à dix vidéos courtes, deux semaines de contenu.
 
-🖥️ *Étape 4 (20 à 35 min) : les plans.*
-
-🎥 **Texte :**
-
-Minute vingt. Je lance mes trois générations dans Google Flow, avec le modèle léger, en vertical. Et pendant que ça génère, je ne reste pas les bras croisés : je filme mes cinq plans au téléphone. Face à la fenêtre, téléphone à hauteur des yeux, deux prises à chaque fois.
-
-[*Montrer les clips générés. Si un clip est raté, montrer la correction du prompt.*]
-
-🖥️ *Étape 5 (35 à 40 min) : la voix.*
-
-🎥 **Texte :**
-
-Minute trente-cinq. J'enregistre ma voix off dans CapCut, dans un coin calme. J'applique la réduction de bruit.
-
-🖥️ *Étape 6 (40 à 52 min) : le montage.*
+✍️ *Afficher le projet final :*
+1. Choisis un produit ou un service à toi
+2. Écris le script avec l'IA
+3. Écris le prompt de montage (avec ton bloc « MON STYLE »)
+4. Envoie tes rushes à l'IA
+5. Laisse l'IA monter, ouvre le projet dans CapCut
+6. Retouche : sous-titres, son, cadrage, prix, appel à l'action, checklist
+7. Exporte, publie, note tes résultats à 48 heures
 
 🎥 **Texte :**
 
-Minute quarante. Montage. J'importe tout, je mets dans l'ordre, je coupe les silences, un plan toutes les deux à trois secondes. Sous-titres automatiques, je corrige les fautes, je mets les mots-clés en couleur. Musique libre de droits à quinze pour cent. Deux effets sonores. Export en 1080p, 9:16.
+Poste ta vidéo dans le groupe d'entraide. Et si tu as l'offre Premium, envoie-la-moi pour ta correction personnalisée, plan par plan.
 
-🖥️ *Étape 7 (52 à 60 min) : la publication.*
+N'oublie pas ton bonus : les cent prompts pour monter avec l'IA dans CapCut, et le guide d'installation des connecteurs, que je mets à jour quand les outils changent.
 
-🎥 **Texte :**
+Regarde le chemin parcouru. Tu sais connecter l'IA à CapCut. Tu sais lui écrire un script et un prompt de montage. Tu sais lui envoyer tes vidéos, ouvrir son travail dans CapCut, et le finir comme un pro.
 
-Minute cinquante-deux. Je demande à l'IA le titre, la description, les hashtags. J'active la mention contenu IA, parce que j'ai des plans générés. Je publie sur TikTok, sur Facebook et Instagram, et sur mon statut WhatsApp.
+La première vidéo t'a pris du temps. La dixième ira deux fois plus vite. Merci de m'avoir fait confiance. J'ai hâte de voir tes vidéos. À très vite !
 
-[*Arrêter le chronomètre.*]
-
-Et voilà. [*Annoncer le temps final.*] Une vidéo complète, de l'idée à la publication.
-
-🖥️ *Diffuser la vidéo finale en plein écran.*
-
-🎥 **Texte :**
-
-Regarde ce qu'on vient de faire. Il y a quelques semaines, peut-être que tu pensais que c'était impossible pour toi. Que c'était réservé aux professionnels avec du matériel cher.
-
-Maintenant, tu as la méthode. Cerveau plus Mains. L'IA réfléchit et écrit. Les outils fabriquent. Et toi, tu restes le chef d'orchestre.
-
-La première vidéo prend une heure. La dixième prendra trente minutes. La trentième, tu la feras presque les yeux fermés.
-
-Et maintenant, c'est ton tour. Fais ta vidéo, en suivant exactement ces étapes. Et poste-la dans le groupe d'entraide : tu auras des retours. Et si tu as pris l'offre Premium, envoie-la-moi pour ta correction personnalisée. Tu n'es pas seul.
-
-N'oublie pas ton bonus : les cent prompts prêts à copier. Ils vont te faire gagner un temps énorme.
-
-Merci de m'avoir fait confiance pendant toute cette formation. J'ai hâte de voir tes vidéos. À très vite !
-
-✍️ *Afficher la checklist finale :*
-☐ Idée choisie · ☐ Script humanisé (40-50 s) · ☐ Storyboard · ☐ Plans filmés · ☐ Plans IA · ☐ Voix off nettoyée · ☐ Montage + sous-titres corrigés · ☐ Musique libre de droits · ☐ Export 9:16 1080p · ☐ Textes de publication · ☐ Mention contenu IA · ☐ Publié · ☐ Résultats notés à 48 h
-
-**🎯 Exercice final :** réalise ta propre vidéo complète en suivant la checklist, chronomètre en main. Publie-la, puis partage le lien et ton temps total dans le groupe d'entraide.
+**🎯 Exercice final :** réalise ton projet final avec les 7 étapes. Publie-le, puis partage dans le groupe d'entraide le lien, le chemin utilisé (A, B ou C), ton temps total et tes résultats à 48 heures.
 
 ---
 
-*Fin des scripts. Prochaine étape : bonus « 100 prompts humanisés » et vérification des chiffres (crédits Flow, compteur Vids, disponibilité de CapCut dans ChatGPT, prix des abonnements) juste avant le tournage.*
+*Fin des scripts. À compléter avant le tournage avec les détails testés sur le PC du client (leçons 1.1, 2.3, 4.3, 8.2) : nom et lien du connecteur MCP CapCut, prérequis, commande d'installation, bloc de configuration Claude, chemin des brouillons, versions de CapCut compatibles. À revérifier le jour J : disponibilité de CapCut dans ChatGPT dans le pays, noms exacts des menus, fonctions qui portent la couronne, prix de CapCut Pro affiché dans l'application.*

@@ -2,7 +2,12 @@
 
 *Recherche faite le 16 décembre 2026. Les offres d'IA changent vite : revérifier les chiffres dans chaque application juste avant d'enregistrer la formation.*
 
-> **Nouvelle orientation (décision du client) :** la formation s'appelle **« Monte tes vidéos avec l'IA dans CapCut »**. Le cœur, c'est le MONTAGE dans CapCut avec ses fonctions d'IA. Claude, ChatGPT et Gemini servent d'assistants (script, plan de montage, sous-titres, textes). La génération de vidéos par IA (Google Flow, Veo…) devient secondaire : une seule leçon (« ajouter des plans d'illustration »). La suite de ce document (tableau Claude / ChatGPT / Gemini) reste valable comme contexte.
+> **Orientation finale (décision du client) :** la formation s'appelle **« Monte tes vidéos avec l'IA dans CapCut »**, sous-titre **« Connecte l'IA à CapCut : elle monte pour toi »**. Le cœur : connecter une IA à CapCut (officiel : app CapCut dans ChatGPT, selon pays ; communautaire : Claude + connecteur MCP CapCut qui écrit un brouillon de projet ; universel : recette de montage), lui envoyer script, prompt et rushes, puis retoucher le projet dans CapCut. Les fonctions IA de CapCut servent à la finition. La suite de ce document reste valable comme contexte.
+
+## Connecter l'IA à CapCut : ce qui existe vraiment (décembre 2026)
+- **Officiel :** l'app CapCut dans ChatGPT (app pour ordinateur), lancée fin 2026, d'abord aux États-Unis ; disponibilité selon le pays. Source : [capcut.com/mcp/chatgpt](https://www.capcut.com/mcp/chatgpt).
+- **Communautaire :** pas d'API ni de MCP officiel CapCut. Des serveurs MCP open source (s'appuyant souvent sur VectCutAPI ou pyJianYingDraft) **écrivent des brouillons de projet CapCut** dans le dossier des projets ; on les ouvre ensuite dans CapCut, modifiables à la main. Risques : non officiel, compatibilité selon la version de CapCut (format des brouillons qui change), à tester avant chaque tournage. Sources : [goransmoljanovic015-cell/capcut-mcp-server](https://github.com/goransmoljanovic015-cell/capcut-mcp-server), [JmsLdrn/capcut-mcp](https://glama.ai/mcp/servers/JmsLdrn/capcut-mcp), [yeroshalmiariel-ai/capcut-mcp](https://github.com/yeroshalmiariel-ai/capcut-mcp), [usecarly](https://www.usecarly.com/blog/claude-capcut-integration/), [rushilo](https://rushilo.com/blog/claude-capcut), [creatoros](https://www.creatoros.ca/blog/mcp-video-editor-capcut-free-claude-2026/).
+- **Universel :** sans connecteur, l'IA (Claude, ChatGPT, Gemini) écrit une recette de montage plan par plan, exécutée à la main dans CapCut.
 
 ## CapCut et l'IA : gratuit ou Pro ?
 
