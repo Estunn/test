@@ -1,6 +1,41 @@
-# Recherche : peut-on créer et monter des vidéos avec Claude, ChatGPT et Gemini ?
+# Recherche : monter ses vidéos avec l'IA dans CapCut (et créer avec Claude, ChatGPT, Gemini)
 
 *Recherche faite le 16 décembre 2026. Les offres d'IA changent vite : revérifier les chiffres dans chaque application juste avant d'enregistrer la formation.*
+
+> **Nouvelle orientation (décision du client) :** la formation s'appelle **« Monte tes vidéos avec l'IA dans CapCut »**. Le cœur, c'est le MONTAGE dans CapCut avec ses fonctions d'IA. Claude, ChatGPT et Gemini servent d'assistants (script, plan de montage, sous-titres, textes). La génération de vidéos par IA (Google Flow, Veo…) devient secondaire : une seule leçon (« ajouter des plans d'illustration »). La suite de ce document (tableau Claude / ChatGPT / Gemini) reste valable comme contexte.
+
+## CapCut et l'IA : gratuit ou Pro ?
+
+### Ce que CapCut sait faire avec l'IA (décembre 2026)
+CapCut (téléphone, ordinateur, web) contient de nombreuses fonctions d'IA, dont :
+- **Sous-titres automatiques** (légendes auto), styles animés, traduction des sous-titres.
+- **Suppression de l'arrière-plan / découpe automatique** du sujet.
+- **Recadrage automatique** (par exemple d'une vidéo 16:9 vers du 9:16) qui suit le sujet.
+- **Suppression des silences** et des mots de remplissage (« euh »), **montage à partir de la transcription** (surtout sur ordinateur).
+- **Réduction du bruit**, **amélioration de la voix**, **texte en voix** (voix de synthèse), **changeur de voix**.
+- **Effets et filtres IA**, **modèles** (templates), **stabilisation**, **amélioration de la qualité**, **suivi de mouvement**.
+- **Script vers vidéo** (CapCut fabrique un brouillon à partir d'un texte) et **vidéo longue vers shorts** (CapCut découpe une longue vidéo en extraits courts).
+
+### Gratuit ou Pro : ce qu'on sait vraiment
+- **Les sources se contredisent** sur la liste exacte des fonctions gratuites et des fonctions Pro, et cette liste **change souvent** (par pays, par version, par appareil). Certaines fonctions ont été gratuites puis sont passées Pro.
+- **La version web** limite certains exports gratuits quand on utilise des fonctions IA.
+- **Prix de CapCut Pro :** environ **19,99 $/mois aux États-Unis** (soit à peu près 11 000 à 12 000 FCFA au taux du jour). Le prix local varie selon le pays, l'appareil (abonnement via Google Play ou App Store) et les promotions : **à vérifier dans l'application**.
+- **Comment savoir dans l'appli :** une fonction Pro porte un **badge « Pro » ou une petite couronne**. Si on l'utilise sans abonnement, CapCut bloque en général l'export ou demande de retirer l'élément.
+
+### Règle de rédaction de la formation
+1. **Ne jamais affirmer qu'une fonction précise est gratuite.** On apprend à l'élève à repérer la couronne / le badge Pro.
+2. **Toujours donner une alternative gratuite** (exemples : sous-titres tapés à la main avec un style ; découpe et coupes manuelles ; zoom lent avec des images clés au lieu d'un effet IA ; réduction de bruit avec un outil externe gratuit dans ses limites).
+3. **Les noms des menus varient** selon la version et la langue : décrire l'action + « le nom peut varier légèrement ».
+4. **CapCut dans ChatGPT** existe (app ChatGPT ordinateur, d'abord aux États-Unis, selon pays) : traité en leçon bonus, jamais comme passage obligé.
+5. **Sora est fermé et ChatGPT ne génère plus de vidéo** : ne jamais le promettre.
+
+### Sources CapCut
+- [Rendercut : CapCut Pro vs gratuit](https://rendercut.io/capcut-pro-vs-free/)
+- [Bityclips : prix des fonctions IA de CapCut en 2026](https://bityclips.com/blog/capcut-ai-pricing-2026)
+- [Fluxnote : prix de CapCut Pro en 2026](https://fluxnote.io/guides/capcut-pro-pricing-2026)
+- [CapCut : CapCut dans ChatGPT](https://www.capcut.com/mcp/chatgpt)
+
+---
 
 ## La réponse courte
 
