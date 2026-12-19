@@ -26,7 +26,7 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - Installé à part dans `Desktop\CLOUDE DOCS\test-mcp-capcut\`, avec un Python isolé (`venv`). Il n'est pas ajouté à la configuration de Claude, ne demande ni clé ni compte, et l'envoi vers le nuage est désactivé (par défaut). Coût : 0 F.
   - Le serveur MCP démarre et propose 11 outils : create_draft, add_video, add_audio, add_image, add_text, add_subtitle, add_effect, add_sticker, add_video_keyframe, get_video_duration, save_draft.
   - Test réalisé : 3 clips d'essai créés avec FFmpeg (pas de vidéo de Fabrice), puis un brouillon 1080×1920, 30 i/s, 12 s (3 clips + titre « TEST MCP VectCut ») créé via MCP. Ce brouillon a été déposé dans CapCut sous deux **nouveaux** noms : « TEST MCP VectCut » (sortie brute) et « TEST MCP VectCut (CapCut 10) » (copie avec `draft_content.json` et métadonnées corrigées). CapCut était fermé pendant le dépôt.
-  - **S'ouvre dans CapCut : [À CONFIRMER PAR FABRICE]**
+  - **S'ouvre dans CapCut : OUI**, confirmé par Fabrice le 19/12/2026 sur CapCut 10.0.0.4298. À préciser : est-ce que les deux variantes s'ouvrent (brute et CapCut 10), ou seulement l'une des deux ?
 - **Points à vérifier / pièges :**
   - Le connecteur écrit l'ancien format CapCut (`draft_info.json`, version d'app 6.5.0). CapCut 10 utilise `draft_content.json`, d'où la variante « CapCut 10 ».
   - La sortie brute garde les métadonnées du modèle de l'auteur (nom « 0707 », chemin macOS).
