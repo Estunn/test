@@ -38,6 +38,23 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - Les liens « draft_url » renvoyés pointent vers un site tiers (install-ai-guider.top) : ils sont inutiles en local, ne pas les ouvrir.
 - **Destinataire :** monteur vidéo (chemin B de la formation), puis directeur général.
 
+### [20/12/2026] Agent : rédacteur pédagogique (intégration du test VectCutAPI dans les scripts)
+- **Livré :**
+  - `formation/02_SCRIPTS_LECONS.md` : tous les « [À CONFIRMER SUR LE PC DU CLIENT] » remplacés par les faits du test du 19/12/2026.
+    - 1.1 : chemin des brouillons Windows (`C:\Users\<nom>\AppData\Local\CapCut\User Data\Projects\com.lveditor.draft\`), dossier caché AppData (astuce : coller le chemin dans la barre d'adresse), chemin modifiable dans les réglages, consigne « regarder sans toucher ».
+    - 2.3 réécrite : VectCutAPI (lien, non officiel, gratuit, sans compte ni clé, dossier à part + venv, version testée), les 11 outils, l'étape d'adaptation pour CapCut 10 (sortie brute = 0 s, ne s'ouvre pas ; version adaptée = s'ouvre avec tout son contenu), règles de sécurité (CapCut fermé, `save_draft` avec `auto_deploy: false` puis dépôt par le script qui refuse d'écraser, nouveau nom, dossier des médias, liens « draft_url », anciens projets chiffrés, retester après chaque mise à jour), prompt de test et dépannage mis à jour.
+    - 4.3 et 8.2 : étapes du chemin B avec `auto_deploy: false` + dépôt par le script d'adaptation, contrôle « durée différente de 0 s », nouveau nom à chaque version.
+    - Cohérence : mode d'emploi (l. 15), 2.1 (tableau + « trois vérités »), 2.4 (checklist), 4.1 (début de prompt chemin B), note de fin réécrite.
+  - `formation/01_PROGRAMME.md` : chemin communautaire (VectCutAPI + étape d'adaptation pour CapCut 10) et bonus « guide + script d'adaptation ».
+  - Le script d'adaptation est cité comme « le script d'adaptation (fourni dans les ressources de la formation) » ; ni son contenu ni ses commandes n'ont été inventés.
+- **Points à vérifier :**
+  - **[À FINALISER]** (5 endroits dans 2.3, 4.3, 8.2) : commandes de téléchargement de la version e19f9824d1, de création du venv et d'installation, bloc de configuration pour l'application Claude, commande d'ajout dans Claude Code, commande pour lancer `deposer_test.py`. **Ne pas tourner 2.3, 4.3 (chemin B) ni 8.2 avant de les avoir.**
+  - **[À CONFIRMER SUR LE PC]** : nom de l'option « emplacement des brouillons » dans CapCut 10 ; FFmpeg obligatoire ou non ; déclaration permanente du connecteur dans l'application Claude et dans Claude Code (le 19/12, le serveur MCP a été lancé à part) ; **images, audio et zooms (add_image, add_audio, add_video_keyframe) non testés** : à valider avec la pub du module 8 (6 images d'Awa + voix off + musique) ; Mac non testé.
+  - La leçon 2.3 est plus dense qu'avant : elle risque de dépasser 12 min au tournage. Si c'est le cas, garder les règles de sécurité à l'écran et renvoyer les explications détaillées vers le guide, ou passer la durée à 14 min (et mettre à jour le total du module 2 dans `01_PROGRAMME.md`).
+  - Tournage : flouter le nom de session Windows dans le chemin des brouillons ; ne jamais montrer ni ouvrir un lien « draft_url ».
+  - Aucune voix off des leçons 1.1, 2.3, 4.3, 8.2 n'existait encore : rien à mettre à jour de ce côté.
+- **Destinataire :** monteur vidéo.
+
 ### [20/12/2026] Agent : communication
 - **Livré :** `formation/05_COMMUNICATION.md` : page de vente Chariow (titre, sous-titre, description courte, accroche, pour qui / pas pour qui, ce que tu sauras faire, 7 étapes, programme 10 modules / 28 leçons / environ 4 h 25, bonus dont « 100 prompts pour monter avec l'IA dans CapCut », ce qu'il faut avoir dont un ordinateur Windows ou Mac, offres, garanties réelles, foire aux questions de 14 questions dont « Est-ce officiel ? » et « Est-ce que ça marche dans mon pays ? », appel à l'action), calendrier organique sur 14 jours (Facebook, Instagram, TikTok, statut WhatsApp) avec ses conditions de départ, 5 messages WhatsApp et 1 e-mail de lancement.
 - **Relu pour la cohérence :** `03_VIDEO_PROMO.md` et `03b_VOIX_OFF_promo.txt` (titre, 28 leçons, prix, bonus et mentions d'honnêteté conformes). Une seule correction : dans l'annonce longue de 03, « Paiement Mobile Money accepté » devient « Paiement Mobile Money ou carte, sur ma boutique Chariow ». La voix off n'a pas été modifiée.
