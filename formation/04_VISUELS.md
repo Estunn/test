@@ -147,7 +147,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Surtitre (Vert) : FORMATION EN LIGNE · L'IA CONNECTÉE À CAPCUT
 - Titre : **Monte tes vidéos avec l'IA dans CapCut**
 - Sous-titre : Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies.
-- Puces : ✅ 28 leçons en 10 modules (≈ 4 h 25) ✅ ChatGPT ou Claude connecté à CapCut, ou la méthode sans connecteur ✅ 100 prompts pour monter avec l'IA dans CapCut ✅ Atelier : l'IA monte une vraie pub
+- Puces : ✅ 28 leçons en 10 modules (≈ 4 h 27) ✅ ChatGPT ou Claude connecté à CapCut, ou la méthode sans connecteur ✅ 100 prompts pour monter avec l'IA dans CapCut ✅ Atelier : l'IA monte une vraie pub
 - Prix : ~~25 000 FCFA~~ **15 000 FCFA** (prix de lancement) · Premium ~~50 000~~ **30 000 FCFA**
 - Bouton orange : **Je commence aujourd'hui**
 - Petite ligne sous le bouton : « Ordinateur (Windows ou Mac) nécessaire pour la connexion. App CapCut dans ChatGPT selon ton pays ; connecteur Claude communautaire, non officiel, selon ta version de CapCut. »

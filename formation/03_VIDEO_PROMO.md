@@ -2,7 +2,7 @@
 ### Formation « Monte tes vidéos avec l'IA dans CapCut » · 15 000 FCFA au lieu de 25 000
 
 **Format :** vertical 9:16 (1080 × 1920) · ≈ 39,5 secondes (fourchette 35-40 s) · 6 images fixes d'Awa animées (zooms lents) + voix off de Fabrice (voix clonée « Voix Fabrice » dans ElevenLabs) + sous-titres + écran prix. Pour TikTok, Reels Facebook/Instagram, Shorts YouTube.
-**Statut :** validé par le directeur le 16/12/2026. Aucune génération lancée : la voix off ElevenLabs ne sera générée qu'après annonce du coût et accord de Fabrice.
+**Statut :** validé par le directeur le 16/12/2026 ; relu par le marketing le 20/12/2026 (script et voix off validés sans changement, annonces et plan de boost mis à jour pour le lien direct Chariow). Fichiers voix présents dans `formation/audio/` (`promo_voix_off_Fabrice.mp3`, et un essai `promo_voix_off_Tony.mp3`) : **le monteur vérifie que `promo_voix_off_Fabrice.mp3` lit exactement le texte de la section 2** avant de monter ; toute nouvelle génération ElevenLabs reste soumise à l'annonce du coût et à l'accord de Fabrice.
 
 > **Positionnement (à respecter partout) :** ce n'est PAS une formation « créer des vidéos avec l'IA » (marché saturé). C'est une formation où **l'IA, connectée à CapCut, monte TES propres vidéos** : tu lui donnes ton script, tes vidéos brutes et un prompt de montage, elle prépare le projet, tu l'ouvres dans CapCut, tu retouches (avec les fonctions IA de CapCut : sous-titres auto, silences, son, cadrage) et tu publies.
 >
@@ -75,8 +75,9 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 ### Facebook / Instagram — version courte
 > 🎬 Tu filmes, mais le montage te bloque ?
 > Connecte l'IA à CapCut : elle monte tes propres vidéos, tu retouches, tu publies.
-> 15 000 FCFA au lieu de 25 000 (prix de lancement).
-> 👉 Clique sur « Envoyer un message ».
+> 28 leçons en français + une méthode sans connecteur si la connexion ne marche pas chez toi.
+> 15 000 FCFA au lieu de 25 000 (prix de lancement). Mobile Money ou carte.
+> 👉 Clique sur « En savoir plus » pour voir le programme complet.
 
 ### Facebook / Instagram — version longue
 > 🎬 **Créer des vidéos avec l'IA, tout le monde en parle. Ici, je t'apprends autre chose : faire monter TES vidéos par l'IA, directement dans CapCut.**
@@ -91,20 +92,21 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 > ✅ comment exporter et publier au bon format pour TikTok, Reels et Shorts
 >
 > 📦 Ce que tu reçois :
-> • 28 leçons vidéo courtes (10 modules, environ 4 h 25)
+> • 28 leçons vidéo courtes (10 modules, environ 4 h 27)
 > • 100 prompts pour monter avec l'IA dans CapCut
 > • le guide d'installation des connecteurs
 > • un groupe d'entraide
 >
 > 💰 **Prix de lancement : 15 000 FCFA au lieu de 25 000.**
 > ⭐ Option Premium : 30 000 FCFA au lieu de 50 000, avec la correction personnalisée de ta vidéo finale.
-> 💳 Paiement Mobile Money ou carte, sur ma boutique Chariow.
-> 👉 Clique sur « Envoyer un message » et reçois ton lien d'accès.
+> 💳 Paiement Mobile Money ou carte, sur ma boutique Chariow. Dès que le paiement est confirmé, la formation est dans ton espace client Chariow.
+> 👉 Clique sur « En savoir plus » : tout le programme, la foire aux questions et le paiement sont sur la page.
+> 💬 Une question avant d'acheter ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
 >
 > ℹ️ À savoir : il faut un ordinateur (Windows ou Mac) pour connecter l'IA à CapCut. L'app CapCut dans ChatGPT n'est pas encore disponible dans tous les pays, et le connecteur pour Claude est un outil communautaire non officiel qui dépend de ta version de CapCut. Si aucune connexion ne marche chez toi, la formation te donne une méthode sans connecteur : l'IA te dicte le montage, tu l'exécutes dans CapCut. Certaines fonctions de CapCut dépendent de ton appareil, de ton pays et de ton offre : la formation te montre aussi comment t'en sortir sans elles.
 
 ### TikTok — version courte (légende)
-> Tu filmes mais le montage te bloque ? Connecte l'IA à CapCut : elle monte, tu retouches 🎬 15 000 FCFA au lieu de 25 000 👉 lien en bio
+> Tu filmes mais le montage te bloque ? Connecte l'IA à CapCut : elle monte TES vidéos, tu retouches 🎬 15 000 FCFA au lieu de 25 000 👉 lien en bio (en pub : bouton « En savoir plus »)
 
 ### TikTok — version longue (légende)
 > Créer des vidéos avec l'IA, tout le monde le montre. Moi je t'apprends à faire MONTER tes vidéos par l'IA dans CapCut : tu connectes ChatGPT ou Claude, tu envoies script + vidéos + consigne, l'IA monte, tu retouches et tu publies ✂️ 28 leçons, 100 prompts, groupe d'entraide. Ordinateur nécessaire pour la connexion. Prix de lancement : 15 000 FCFA au lieu de 25 000. Lien en bio 👆
@@ -116,36 +118,10 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 
 ---
 
-## 5. Plan de boost 7 jours
+## 5. Plan de boost
 
-**Budget total : 21 000 FCFA** (≈ 32 €), 3 000 FCFA/jour en moyenne.
-**Objectif de campagne :** Messages (WhatsApp / Messenger) sur Meta ; Trafic ou Messages sur TikTok. Passer en objectif « Ventes » seulement si une page de paiement avec pixel est en place.
-**Ciblage :** Côte d'Ivoire + pays francophones voisins, 18-45 ans, tous genres. Intérêts : CapCut, montage vidéo, création de contenu, ChatGPT, TikTok, Instagram Reels, entrepreneuriat, petites entreprises, e-commerce. Placements : Reels + Stories (Meta), For You (TikTok). Exclure les personnes ayant déjà acheté.
-
-| Jour | Action | Budget/jour |
-|---|---|---|
-| J1 | Lancer 3 publicités dans le même ensemble : accroches **A**, **B**, **C** (D gardée en réserve). Budget réparti par la plateforme. Ne rien toucher pendant 48 h. | 3 000 FCFA |
-| J2 | Observer seulement. | 3 000 FCFA |
-| J3 | **Décision :** couper les accroches dont le coût par conversation dépasse 2× celui de la meilleure, ou dont le taux de visionnage 3 s est sous 25 %. | 3 000 FCFA |
-| J4 | Garder 1 ou 2 gagnantes. Ajouter l'accroche **D** face à la meilleure. | 3 000 FCFA |
-| J5 | Si les indicateurs sont bons : augmenter de 20 à 30 % maximum (pour ne pas relancer l'apprentissage). | 3 500 FCFA |
-| J6 | Idem. Republier en organique la meilleure version avec les 15 hashtags. | 3 500 FCFA |
-| J7 | Bilan. Si rentable, passer à 5 000 FCFA/jour la semaine suivante ; sinon nouvelle accroche ou nouvel angle (par exemple une démo réelle filmée en écran : l'IA reçoit les fichiers, le projet s'ouvre dans CapCut). | 2 000 FCFA |
-
-**Indicateurs à suivre (seuils de travail, à ajuster après la première semaine) :**
-| Indicateur | Bon | À couper |
-|---|---|---|
-| Taux de visionnage 3 s | ≥ 30 % | < 20 % |
-| Visionnage complet (ThruPlay / 100 %) | ≥ 10 % | < 5 % |
-| Coût par conversation | < 300 FCFA | > 600 FCFA après 48 h |
-| Conversations → ventes | ≥ 1 vente / 10 conversations | 0 vente après 30 conversations |
-| Coût par vente | < 5 000 FCFA (1/3 du prix) | > 10 000 FCFA |
-
-**Règles simples :**
-- **Couper** une pub : 48 h et au moins 2 000 FCFA dépensés sans atteindre les seuils, ou fréquence > 3.
-- **Augmenter** : coût par vente < 5 000 FCFA deux jours de suite → +20 à 30 % tous les 2 jours.
-- **Répondre aux messages en moins de 15 minutes** (réponses rapides prêtes avec le lien de paiement, un résumé du programme et la phrase « il faut un ordinateur pour la connexion IA ↔ CapCut »).
-- Ne jamais ajouter d'urgence inventée dans les réponses (« plus que 3 places », etc.).
+**Remplacé le 20/12/2026 par le plan du marketing : `06_MARKETING.md`, sections 5 et 6** (un seul plan, pour éviter deux versions contradictoires).
+En résumé : bouton **« En savoir plus » vers la page produit Chariow** (lien direct, plus « Envoyer un message ») ; Meta en objectif **Trafic** (optimisation « vues de la page de destination ») avec le pixel Meta branché sur Chariow pour compter les achats ; TikTok via **Promote** (« Plus de visites du site web »), car le budget minimum de TikTok Ads Manager (plus de 20 $ par jour et par groupe d'annonces) dépasse notre budget. Semaine 1 : **21 000 FCFA** comme validé (accroches A, B, C, puis D) ; semaine 2 seulement si les seuils de `06_MARKETING.md` sont atteints. Pas d'urgence inventée dans les pubs ni dans les réponses.
 
 ---
 

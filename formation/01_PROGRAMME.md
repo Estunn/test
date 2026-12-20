@@ -23,7 +23,7 @@
 - Dans CapCut, certaines fonctions IA sont gratuites, d'autres Pro (couronne), et la liste change : on t'apprend à la repérer et on te donne **toujours un plan B gratuit**.
 - ChatGPT ne génère pas de vidéo (Sora est fermé) : l'IA **monte** tes images, elle ne les invente pas.
 
-**Format :** 10 modules (0 à 9), 28 leçons vidéo de 6 à 12 minutes, environ 4 h 25 au total + bonus PDF.
+**Format :** 10 modules (0 à 9), 28 leçons vidéo de 6 à 14 minutes, environ 4 h 27 au total + bonus PDF.
 
 ---
 
@@ -36,10 +36,10 @@
 - 1.2 Gratuit ou Pro : repérer la couronne et toujours avoir un plan B (7 min)
 - 1.3 Ranger tes rushes, nommer tes fichiers, bons réglages d'export (8 min)
 
-## Module 2 : Connecter l'IA à CapCut (39 min) ⭐ cœur de la formation
+## Module 2 : Connecter l'IA à CapCut (41 min) ⭐ cœur de la formation
 - 2.1 Les 3 chemins : officiel, communautaire, universel. Lequel pour toi ? (8 min)
 - 2.2 Chemin A : l'app CapCut dans ChatGPT, pas à pas (11 min)
-- 2.3 Chemin B : Claude + un connecteur MCP CapCut, installation pas à pas (12 min)
+- 2.3 Chemin B : Claude + un connecteur MCP CapCut, installation pas à pas (14 min)
 - 2.4 Chemin C : sans connecteur, l'IA te dicte la recette. Et le test de connexion (8 min)
 
 ## Module 3 : Écrire le script avec l'IA (18 min)
@@ -76,7 +76,7 @@
 - 9.2 Publier et booster avec un petit budget (11 min)
 - 9.3 Une vidéo longue en plusieurs shorts avec l'IA + ton projet final (10 min)
 
-**Total : 28 leçons, environ 4 h 25.**
+**Total : 28 leçons, environ 4 h 27.**
 
 ---
 

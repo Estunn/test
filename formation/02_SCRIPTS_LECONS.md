@@ -16,7 +16,7 @@
 - **Règle « couronne » :** on ne dit jamais « cette fonction est gratuite ». On dit « regarde s'il y a la couronne ou le badge Pro chez toi », et on donne toujours le **plan B gratuit**.
 - **Règle « connecteurs » :** on présente toujours le chemin officiel (ChatGPT + CapCut, selon pays), le chemin communautaire (Claude + connecteur MCP, non officiel) et le chemin universel (recette de montage). On rappelle de **vérifier que le brouillon s'ouvre** et de **garder une copie de ses fichiers**.
 - **Projet fil rouge :** l'élève fait monter par l'IA sa propre vidéo au fil des modules. Au Module 8, on fait monter la publicité de la formation (6 images d'Awa, dossier `images/`, + voix off).
-- **Repère :** 28 leçons, environ 4 h 25, identiques au programme (01_PROGRAMME.md).
+- **Repère :** 28 leçons, environ 4 h 27, identiques au programme (01_PROGRAMME.md).
 
 ---
 
@@ -380,7 +380,7 @@ Petit rappel : ce n'est pas ChatGPT qui fabrique la vidéo. ChatGPT comprend ta 
 ---
 
 ## Leçon 2.3 : Chemin B, Claude + un connecteur MCP CapCut, installation pas à pas
-**Durée :** 12 min
+**Durée :** 14 min
 **Objectif :** installer le connecteur communautaire VectCutAPI pour Claude (application ordinateur) ou Claude Code, comprendre l'étape d'adaptation nécessaire avec CapCut 10, déposer un brouillon sans risque et vérifier qu'il s'ouvre.
 
 *[Note de production : testé sur le PC de Fabrice le 19/12/2026 avec CapCut 10.0.0.4298 (détails dans SUIVI_PRODUCTION.md). Connecteur : VectCutAPI, version figée e19f9824d1, installé dans un dossier à part avec un Python isolé (venv). Résultat : la sortie brute du connecteur apparaît dans la liste de CapCut avec une durée de 0 s et ne s'ouvre pas ; la version passée par le script d'adaptation (deposer_test.py) s'ouvre, et CapCut la réenregistre avec tout son contenu (9:16, 12 s, 3 clips, titre). Pendant le test, le serveur MCP a été lancé à part : la déclaration permanente dans l'application Claude et dans Claude Code n'a pas encore été testée. Ne pas tourner cette leçon avant d'avoir remplacé les passages [À FINALISER].]*
