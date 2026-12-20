@@ -80,3 +80,22 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - **Points à vérifier :** J1 au plus tard le 18/01/2027 pour que les 14 jours restent au prix de lancement ; le 01/02/2027, passer les prix à 25 000 / 50 000 et couper les pubs à 15 000 ; test d'achat complet (06, 2.8) avant J1 ; compatibilité « pas de remboursement » à confirmer auprès du support Chariow ; espaces réservés restants : numéro WhatsApp, bloc « Qui t'accompagne », délai Premium.
 - **Décisions restant à Fabrice :** date de J1, délai et format de la correction Premium, groupe (WhatsApp ou Telegram, durée promise), budget pub et plafond, pays ciblés, numéro WhatsApp public, bloc « Qui t'accompagne », hébergement des vidéos, compte à rebours en dernière semaine, codes promo, bonne prise de voix off.
 - **Destinataires :** monteur vidéo (script et voix off de la pub), puis directeur général (l'ensemble : 03, 03b, 05, 06).
+
+### [20/12/2026] Agent : directeur général (relecture finale)
+- **Livré :** `formation/RAPPORT_DIRECTEUR.md` (remplace celui du 16/12) : verdict par livrable, corrections, bloquants, manques, décisions de Fabrice, verdict global.
+- **Correction des fiches précédentes :** `formation/audio/promo_voix_off_Fabrice.mp3` lit l'**ANCIEN texte de la pub**. Il ne correspond pas à `03b_VOIX_OFF_promo.txt` et ne doit pas être monté (les fiches du marketing et de la communication demandaient seulement de le « vérifier »). Même chose pour `lecon_0-1_voix_off_Fabrice.mp3`, qui lit l'ancien texte de la leçon 0.1. `promo_voix_off_Tony.mp3` est un ancien essai avec une autre voix : à ne pas utiliser. **Nouvelle voix off de la pub : environ 315 crédits ElevenLabs, seulement avec l'accord de Fabrice.**
+- **Corrigé moi-même :**
+  - 01 : vente sur Chariow et conditions de Fabrice.
+  - 03 : statut de la voix off.
+  - 04 : boutons V13, V14 et V15 passés à « En savoir plus » ou alignés sur la page, en-tête, renvoi vers le boost.
+  - 05 : script d'adaptation dans le bonus, « Commence ici », mention de non-affiliation.
+  - 06 : voix off, seuil de commission contradictoire.
+  - 02 : notes sur la voix off en 0.1 et au module 8, « Plugins » en 2.2, chiffres sans preuve retirés en 0.2 et 9.3, « en quelques minutes » retiré en 8.2.
+  - 00 : chemin A aux États-Unis seulement (vérifié sur le web le 20/12).
+  - `livrable/index.html` : marquée comme ancienne version, lecteurs audio marqués « ancien texte ».
+- **Verdict global : À REPRENDRE.** Les textes sont bons, mais il manque la voix off de la pub (donc la pub montée), les 100 prompts, le guide des connecteurs, le script d'adaptation (pas de dossier `outils/`), les vidéos de référence et la page de consultation à jour. Les [À FINALISER] des leçons 2.3, 4.3 et 8.2 bloquent leur tournage. Tout le reste est bon pour le tournage.
+- **Renvois :**
+  - **Rédacteur pédagogique** : rédiger les 100 prompts et le guide des connecteurs. Avec Claude Code sur le PC de Fabrice : copier et relire `deposer_test.py` dans `outils/`, puis remplacer les [À FINALISER].
+  - **Monteur vidéo** : après l'accord de Fabrice et la nouvelle voix off, monter promo_A à D et recaler les temps sur l'audio réel. Tester `add_image`, `add_audio` et `add_video_keyframe` pour la leçon 8.2.
+  - **Constructeur de la page `livrable/`** : reconstruire la page à partir des fichiers actuels.
+- **Destinataire :** Fabrice (décisions regroupées dans le rapport, section « Décisions restant à Fabrice »).

@@ -1,6 +1,6 @@
 # Visuels de la formation « Monte tes vidéos avec l'IA dans CapCut »
 
-*Document du directeur artistique. Aucune génération lancée. **Outil de production retenu pour les images réalistes : Nano Banana 3 via ElevenLabs**, en donnant toujours le portrait de référence `00_awa_reference.jpg` (ou celui de Koffi une fois validé) pour garder le même personnage d'une image à l'autre. Aucune génération payante sans annoncer le coût à Fabrice et obtenir son accord. Les textes s'ajoutent ensuite dans Canva. Le directeur valide avant production.*
+*Document du directeur artistique. Les 7 images de la pub (`00` à `06`) existent déjà ; aucune génération lancée pour les visuels V1 à V17. **Outil de production retenu pour les images réalistes : Nano Banana 3 via ElevenLabs**, en donnant toujours le portrait de référence `00_awa_reference.jpg` (ou celui de Koffi une fois validé) pour garder le même personnage d'une image à l'autre. Aucune génération payante sans annoncer le coût à Fabrice et obtenir son accord. Les textes s'ajoutent ensuite dans Canva. Le directeur valide avant production.*
 
 *Orientation : la formation apprend à **connecter une IA (ChatGPT ou Claude) à CapCut pour qu'elle monte tes propres vidéos**, puis à ouvrir le projet dans CapCut, le retoucher (sous-titres IA, son, cadrage) et publier. Les visuels montrent donc des gestes de montage et le duo « ordinateur avec une discussion d'IA + timeline de montage », pas de génération de vidéo par IA.*
 
@@ -149,7 +149,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Sous-titre : Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies.
 - Puces : ✅ 28 leçons en 10 modules (≈ 4 h 27) ✅ ChatGPT ou Claude connecté à CapCut, ou la méthode sans connecteur ✅ 100 prompts pour monter avec l'IA dans CapCut ✅ Atelier : l'IA monte une vraie pub
 - Prix : ~~25 000 FCFA~~ **15 000 FCFA** (prix de lancement) · Premium ~~50 000~~ **30 000 FCFA**
-- Bouton orange : **Je commence aujourd'hui**
+- Bouton orange : **Je commence pour 15 000 FCFA** (même texte que le bouton de la page Chariow, `05_COMMUNICATION.md`)
 - Petite ligne sous le bouton : « Ordinateur (Windows ou Mac) nécessaire pour la connexion. App CapCut dans ChatGPT selon ton pays ; connecteur Claude communautaire, non officiel, selon ta version de CapCut. »
 - Mention bas de page : « CapCut est une marque de ses propriétaires respectifs. Formation indépendante, non affiliée. »
 
@@ -161,7 +161,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Haut : **L'IA monte. Je retouche. Je publie. 🎬**
 - Milieu : Connecte l'IA à CapCut. Envoie tes vidéos. Ouvre le projet.
 - Bas : ~~25 000~~ **15 000 FCFA** · Prix de lancement
-- Bouton : 👉 Envoie « MONTAGE » en message
+- Bouton : 👉 Clique sur « En savoir plus » (la pub mène à la page Chariow, voir `06_MARKETING.md`)
 
 **Prompt image :**
 > Photo verticale 9:16. Awa (même description que V1) en selfie à bout de bras dans une rue animée de Cocody, Abidjan, l'autre main tourne son téléphone vers l'objectif pour montrer l'écran (flou : une vidéo verticale avec de grands sous-titres blancs et un mot orange), grand sourire spontané avec les yeux plissés. Taxis orange flous, vendeuse ambulante, palmiers en arrière-plan. Visage dans le tiers supérieur, espace libre en haut et en bas pour le texte. Objectif 24 mm (grand angle de téléphone), légère distorsion naturelle, lumière du soleil de 17 h. + bloc réalisme.
@@ -173,7 +173,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Étiquettes : à gauche « AVANT : tu montes tout seul » / à droite « APRÈS : l'IA monte, tu retouches »
 - Bandeau : Script · Prompt · L'IA monte · Tu publies
 - Prix : **15 000 FCFA** au lieu de 25 000
-- Bouton : Envoyer un message
+- Bouton : En savoir plus (vers la page Chariow)
 
 **Prompt image :**
 > Générer 2 photos séparées puis les assembler dans Canva. Photo A (avant) : Awa (même description que V1) assise dans son salon le soir, front dans la main, découragée devant son ordinateur portable dont l'écran flou montre une très longue timeline encombrée, lumière froide de l'écran sur son visage, pièce sombre. Photo B (après) : la même Awa, même tenue, en journée sur sa terrasse, souriante, montre à la caméra l'écran de son téléphone avec une vidéo verticale sous-titrée (floue). Objectif 50 mm, f/2, cadrage plan poitrine identique sur les deux photos. + bloc réalisme.
@@ -232,7 +232,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 **Plan 6 — L'appel à l'action (0-8 s)**
 > [Description d'Awa]. Même terrasse, lumière dorée. Awa face caméra, regarde directement l'objectif avec un sourire confiant et chaleureux, fait un signe de la main pour inviter à la rejoindre, puis pointe le doigt vers le bas du cadre (là où sera le bouton). Elle laisse de l'espace en haut et en bas du cadre pour les textes ajoutés au montage. Caméra fixe à hauteur des yeux, plan taille. Objectif 35 mm. Durée 8 s. [Bloc commun].
 
-**Correspondance avec les images existantes (montage principal, sans génération vidéo) :** Plan 1 → `01_probleme.jpg` · Plan 2 → `02_declic.jpg` · Plan 3 → `03_tournage.jpg` · Plan 4 → `04_montage.jpg` · Plan 5 → `05_succes.jpg` · Plan 6 → `06_appel_action.jpg`. Ordre dans la pub (voir 03_VIDEO_PROMO.md) : 01 → 03 → 02 → 04 → 05 → 06. Dans CapCut : zoom lent (images clés) sur chaque image. Variante possible pour un second angle (J7 du plan de boost) : insérer après le plan 4 un vrai enregistrement d'écran où l'on envoie les fichiers à l'IA puis où le projet s'ouvre dans CapCut.
+**Correspondance avec les images existantes (montage principal, sans génération vidéo) :** Plan 1 → `01_probleme.jpg` · Plan 2 → `02_declic.jpg` · Plan 3 → `03_tournage.jpg` · Plan 4 → `04_montage.jpg` · Plan 5 → `05_succes.jpg` · Plan 6 → `06_appel_action.jpg`. Ordre dans la pub (voir 03_VIDEO_PROMO.md) : 01 → 03 → 02 → 04 → 05 → 06. Dans CapCut : zoom lent (images clés) sur chaque image. Variante possible pour un second angle (nouvelle accroche « démo réelle », `06_MARKETING.md`, 5.4) : insérer après le plan 4 un vrai enregistrement d'écran où l'on envoie les fichiers à l'IA puis où le projet s'ouvre dans CapCut.
 
 **Montage conseillé (CapCut) :** environ 39,5 s, voix off de 03_VIDEO_PROMO.md par-dessus, sous-titres selon la charte (section 1), pas de faux compteur de vues ni de faux chiffres de ventes en surimpression (publicité trompeuse, refusée par Meta/TikTok), écran final Nuit + prix Orange sur les 2 dernières secondes.
 

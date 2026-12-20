@@ -28,6 +28,8 @@
 
 🖥️ *Ouvrir sur l'écran de l'ordinateur, sans introduction. On voit : un dossier avec 6 rushes et une voix off ; une conversation avec l'IA où l'on envoie le script et le prompt de montage ; l'IA qui répond « projet créé » ; puis CapCut qui s'ouvre avec le projet monté dans la timeline. Accélérer les temps d'attente. Finir sur la vidéo exportée, plein écran, 15 secondes.*
 
+*[Note de production : la démo doit être réelle (vrai montage fait par l'IA, filmé à l'écran), pas reconstituée. Voix off de cette leçon : texte de `02b_VOIX_OFF_lecon_0-1.txt`. Le fichier `formation/audio/lecon_0-1_voix_off_Fabrice.mp3` lit l'ancien texte : ne pas l'utiliser ; nouvelle génération « Voix Fabrice » seulement après annonce du coût et accord de Fabrice (ou lecture face caméra par Fabrice).]*
+
 🎥 **Texte :**
 
 Regarde bien ce qui vient de se passer.
@@ -94,7 +96,7 @@ Avant de toucher aux outils, je te donne la méthode. Si tu la comprends, tu ne 
 
 Étape sept : tu exportes et tu publies.
 
-Retiens cette phrase : l'IA fait le brouillon, toi tu fais la finition. L'IA fait peut-être quatre-vingts pour cent du travail. Les vingt pour cent qui restent, c'est ce qui rend ta vidéo vraiment bonne. Et c'est toi qui décides. Toujours.
+Retiens cette phrase : l'IA fait le brouillon, toi tu fais la finition. L'IA fait le gros du travail. Ce qui reste, c'est ce qui rend ta vidéo vraiment bonne. Et c'est toi qui décides. Toujours.
 
 ✍️ *Afficher : L'IA fait le brouillon. Toi, tu fais la finition.*
 
@@ -335,7 +337,7 @@ On commence par le chemin officiel : CapCut dans ChatGPT. Il te faut l'applicati
 
 🖥️ **Étapes :**
 1. Télécharge l'application ChatGPT pour ordinateur depuis le site officiel d'OpenAI. Installe-la et connecte-toi.
-2. Dans ChatGPT, va dans la partie des applications. Le nom peut varier : « Apps », « Applications », ou un bouton d'outils dans la zone de message.
+2. Dans ChatGPT, va dans la partie des applications. Le nom peut varier : « Apps », « Applications », « Plugins », ou un bouton d'outils dans la zone de message.
 3. Cherche « CapCut ».
 4. Si elle apparaît : clique dessus, puis sur le bouton pour l'ajouter ou la connecter.
 5. ChatGPT t'envoie vers CapCut pour te connecter. Connecte-toi avec ton compte CapCut.
@@ -1205,6 +1207,7 @@ Avec ce bloc « MON STYLE », chaque vidéo montée par l'IA aura ta signature. 
 # MODULE 8 : ATELIER, L'IA MONTE NOTRE PUB DE A À Z
 
 *Matériel fourni : les 6 images d'Awa (`01_probleme.jpg`, `02_declic.jpg`, `03_tournage.jpg`, `04_montage.jpg`, `05_succes.jpg`, `06_appel_action.jpg`) + la voix off de la publicité + une musique libre de droits. Les élèves suivent avec ces fichiers, puis refont avec leur produit.*
+*[Note de production : la voix off à fournir est celle du texte de `03b_VOIX_OFF_promo.txt`. Le fichier actuel `formation/audio/promo_voix_off_Fabrice.mp3` lit l'ancien texte : ne pas l'utiliser ; nouvelle génération « Voix Fabrice » à faire après accord de Fabrice.]*
 
 ## Leçon 8.1 : Script, plan et prompt de montage de la pub
 **Durée :** 10 min
@@ -1278,7 +1281,7 @@ Nom du projet : « PUB-formation-v1 ». Avant de monter, résume ton plan en 5 l
 
 🎥 **Texte :**
 
-Regarde. [*Lire la pub.*] Les six images, dans l'ordre, calées sur la voix, avec les zooms. En quelques minutes.
+Regarde. [*Lire la pub.*] Les six images, dans l'ordre, calées sur la voix, avec les zooms. *[Note de production : ne dire cette phrase que si c'est ce qu'on voit vraiment à l'écran ; sinon, décrire ce qui est réellement là.]*
 
 Maintenant, la grille de vérification. [*Passer la grille de la leçon 4.3 à voix haute.*]
 
@@ -1494,7 +1497,7 @@ N'oublie pas ton bonus : les cent prompts pour monter avec l'IA dans CapCut, et 
 
 Regarde le chemin parcouru. Tu sais connecter l'IA à CapCut. Tu sais lui écrire un script et un prompt de montage. Tu sais lui envoyer tes vidéos, ouvrir son travail dans CapCut, et le finir comme un pro.
 
-La première vidéo t'a pris du temps. La dixième ira deux fois plus vite. Merci de m'avoir fait confiance. J'ai hâte de voir tes vidéos. À très vite !
+La première vidéo t'a pris du temps. La dixième ira beaucoup plus vite. Merci de m'avoir fait confiance. J'ai hâte de voir tes vidéos. À très vite !
 
 **🎯 Exercice final :** réalise ton projet final avec les 7 étapes. Publie-le, puis partage dans le groupe d'entraide le lien, le chemin utilisé (A, B ou C), ton temps total et tes résultats à 48 heures.
 

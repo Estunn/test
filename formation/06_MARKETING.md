@@ -19,7 +19,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 
 | Point | Ce que dit Chariow | Source | Reste à vérifier |
 |---|---|---|---|
-| **Commission** | **15 %** par vente (offre Starter), sans abonnement ni frais d'installation. Exemple donné par Chariow : vente de 1 000 FCFA → 850 FCFA reçus. Passage automatique à **10 %** (offre Growth) quand le chiffre d'affaires cumulé dépasse **5 000 $**. Au-delà, offre Scale sur devis. | [S1] [S2] [S3] | La devise exacte du seuil (les pages parlent de $, parfois de €) et si les 10 % s'appliquent à toutes les ventes ou seulement au-delà du seuil : à vérifier dans le tableau de bord Chariow ou auprès de support@chariow.com. |
+| **Commission** | **15 %** par vente (offre Starter), sans abonnement ni frais d'installation. Exemple donné par Chariow : vente de 1 000 FCFA → 850 FCFA reçus. Passage automatique à **10 %** (offre Growth) quand le chiffre d'affaires cumulé dépasse **5 000 $**. Au-delà, offre Scale sur devis. | [S1] [S2] [S3] La devise exacte du seuil (les pages parlent de $, parfois de €), **le montant du seuil (une autre page d'aide parle de 15 000 $ ; contre-vérification du directeur le 20/12/2026)** et si les 10 % s'appliquent à toutes les ventes ou seulement au-delà du seuil : à vérifier dans le tableau de bord Chariow ou auprès de support@chariow.com. Sans effet sur le lancement (15 % s'applique dans tous les cas au début). |
 | **Moyens de paiement** | Cartes bancaires + Mobile Money locaux ; Chariow cite Moov, MTN, Wave, Airtel, etc., et « plus de 25 pays africains ». **Côte d'Ivoire (confirmé) :** Wave, Orange Money, Moov Money, MTN Mobile Money, Djamo et cartes bancaires. | [S4] [S5] [S6] | La liste **pays par pays** (Sénégal, Cameroun, Bénin, Togo, Burkina, Mali, Gabon, Congo…) n'a pas pu être lue : à vérifier dans le tableau de bord Chariow et sur la page de paiement en choisissant chaque pays. Un document non officiel liste ces pays comme couverts [S7] : ne pas s'y fier seul. |
 | **Formation vidéo** | Produit de type **« Cours »** : chapitres et leçons ; leçon en vidéo, audio ou texte. Vidéo ajoutée de 3 façons : **téléversement direct sur Chariow** (nouveau), **lien YouTube ou Vimeo**, ou **code d'intégration (iframe)**. | [S8] [S9] | Taille maximale des fichiers vidéo et pièces jointes (PDF des bonus) : à vérifier dans le tableau de bord Chariow. |
 | **Accès de l'acheteur** | Les achats sont dans l'**espace client** **portal.chariow.com**. Connexion sans mot de passe : e-mail utilisé pour payer → code reçu par e-mail. | [S10] [S11] | L'envoi automatique d'un e-mail de confirmation avec lien d'accès n'est pas décrit clairement : à vérifier avec un achat test. |
@@ -288,7 +288,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 **`03_VIDEO_PROMO.md` :**
 - Script plan par plan et accroches A-D : validés sans changement → **transmis au monteur**.
-- Statut : « Aucune génération lancée » était faux (`promo_voix_off_Fabrice.mp3` existe) ; le monteur vérifie que ce fichier lit exactement le texte validé.
+- Statut : « Aucune génération lancée » était faux (`promo_voix_off_Fabrice.mp3` existe). *Correction du directeur (20/12/2026) : ce fichier lit l'ANCIEN texte de la pub, pas celui de 03b ; il faut une nouvelle voix off (≈ 315 crédits ElevenLabs, avec l'accord de Fabrice).*
 - Annonce courte : « Envoyer un message » → « En savoir plus » ; ajout de la méthode sans connecteur et de « Mobile Money ou carte ».
 - Annonce longue : accès dans l'espace client Chariow dès le paiement confirmé ; numéro WhatsApp pour les questions avant achat.
 - Légende TikTok courte : « elle monte TES vidéos » ; mention du bouton en pub.
@@ -319,7 +319,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 8. **Hébergement des vidéos :** téléversement sur Chariow (recommandé) ou Vimeo.
 9. **Compte à rebours** sur la dernière semaine : oui ou non (permis, puisque la date est réelle).
 10. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
-11. **Voix off :** confirmer que `promo_voix_off_Fabrice.mp3` est la bonne prise.
+11. **Voix off :** `promo_voix_off_Fabrice.mp3` lit l'ancien texte de la pub (vérifié par le directeur) : donner ou non l'accord pour générer la nouvelle voix off de 03b avec « Voix Fabrice » (environ 315 crédits ElevenLabs). Même question pour la leçon 0.1 (`lecon_0-1_voix_off_Fabrice.mp3` = ancien texte).
 
 ---
 

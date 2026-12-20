@@ -93,5 +93,6 @@
 | **Essentiel** | 28 leçons (modules 0 à 9) + 100 prompts pour monter avec l'IA dans CapCut + guide des connecteurs + fiches + groupe d'entraide | **15 000 FCFA** (≈ 23 €) | 25 000 FCFA (≈ 38 €) |
 | **Premium** | Tout l'Essentiel + **correction personnalisée** de ta vidéo du projet final (retour plan par plan) | **30 000 FCFA** (≈ 46 €) | 50 000 FCFA (≈ 76 €) |
 
-*Plateformes de vente possibles : Chariow, Systeme.io, Gumroad, Selar, ou paiement Mobile Money + lien privé.*
+**Conditions (décidées par Fabrice le 20/12/2026) :** prix de lancement valable **jusqu'au 31 janvier 2027 inclus**, puis prix normal à partir du 1er février 2027 · **accès à vie** à la formation et à ses mises à jour · **pas de remboursement** (écrit clairement avant l'achat) · correction Premium faite **par Fabrice lui-même**.
+*Vente : boutique **Chariow** (produit « Cours »), paiement Mobile Money ou carte selon le pays. Détails : `06_MARKETING.md`.*
 *Non inclus et non obligatoires : abonnements CapCut Pro, ChatGPT Plus ou Claude Pro. Le chemin C et les plans B permettent de tout suivre en gratuit. Certaines fonctions de connexion peuvent demander un abonnement selon l'outil et le pays : vérifie dans ton compte.*

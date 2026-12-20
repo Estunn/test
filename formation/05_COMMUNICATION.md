@@ -91,7 +91,7 @@ Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé
 
 ### Tes bonus (inclus dès l'offre Essentiel)
 - **100 prompts pour monter avec l'IA dans CapCut** : scripts parlés, plans de montage, prompts de montage à envoyer à ChatGPT ou Claude, analyse de vidéos de référence, demandes de corrections, sous-titres, textes à l'écran, musique, textes de publication, réponses aux commentaires.
-- **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP), mis à jour quand les outils changent.
+- **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP) + **script d'adaptation pour CapCut 10** (il dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent.
 - **Fiche « Couronne ou pas ? »** : les fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli, car la liste change).
 - **Modèle de plan de montage** (Google Sheets) + **checklist d'export** par plateforme.
 - **Groupe d'entraide WhatsApp / Telegram**, notamment pour t'aider à l'installation.
@@ -176,7 +176,7 @@ Non. La formation est un produit numérique, accessible dès que ton paiement es
 À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent).
 
 **Comment je reçois la formation après le paiement ?**
-Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide est dans la première leçon, « Commence ici ». Un souci d'accès ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
+Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide est dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
 
 **Et si CapCut fait une mise à jour et que le connecteur ne marche plus ?**
 Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux poser ta question dans le groupe d'entraide.
@@ -186,6 +186,8 @@ Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est c
 **Bouton :** Je commence pour 15 000 FCFA
 **Bouton Premium :** Je prends le Premium (30 000 FCFA)
 **Sous le bouton :** Prix de lancement jusqu'au 31 janvier 2027 · Paiement Mobile Money ou carte · Accès à vie dans ton espace client Chariow dès le paiement confirmé · Pas de remboursement · Ordinateur nécessaire pour la connexion · Méthode sans connecteur incluse
+
+**Bas de page :** CapCut est une marque de ses propriétaires respectifs. Formation indépendante, non affiliée à CapCut, ByteDance, OpenAI ou Anthropic.
 
 ---
 

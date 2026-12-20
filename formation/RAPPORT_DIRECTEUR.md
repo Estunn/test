@@ -1,60 +1,125 @@
-# Rapport du directeur de production
-*Formation « Monte tes vidéos avec l'IA dans CapCut » · sous-titre « Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies » · relecture complète du 16 décembre 2026, après le recentrage décidé par Fabrice*
+# Rapport du directeur général
+*Formation « Monte tes vidéos avec l'IA dans CapCut » · sous-titre « Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies » · relecture complète du 20 décembre 2026 (après le test VectCutAPI du 19/12, la page Chariow et le plan marketing). Remplace le rapport du 16/12/2026.*
+
+**Décisions de Fabrice vérifiées dans tous les documents :** prix de lancement Essentiel 15 000 / Premium 30 000 FCFA (au lieu de 25 000 / 50 000) jusqu'au 31 janvier 2027 inclus ; pas de remboursement, écrit avant l'achat ; accès à vie ; correction Premium faite par Fabrice lui-même ; leçon 2.3 = 14 min, module 2 = 41 min, 28 leçons ≈ 4 h 27 ; vente sur Chariow ; bouton de pub « En savoir plus » vers Chariow.
+
+**Contrôles chiffrés :** 28 leçons (2+3+4+2+3+3+3+2+3+3) ; total 267 min = 4 h 27 ; chaque module correspond à la somme de ses leçons ; conversions en euros justes (taux fixe 655,957) ; montants nets après les 15 % de Chariow justes (12 750 / 25 500 FCFA) ; budget pub : 21 000 FCFA en semaine 1, plafond de 56 000 FCFA sur 14 jours.
+
+**Faits revérifiés sur le web le 20/12/2026 :**
+- L'app CapCut dans ChatGPT a été annoncée fin novembre 2026, pour les **États-Unis seulement**. Aucune liste d'autres pays n'a été publiée.
+- Sora est fermé : l'app depuis le 26/04/2026, l'API depuis le 24/09/2026.
+- CapCut Pro coûte environ 19,99 $ par mois aux États-Unis.
+- Chariow prend 15 % par vente. Les pages d'aide se contredisent sur le seuil à partir duquel la commission passe à 10 % (5 000 $ ou 15 000 $). Ce point est signalé dans 06 et ne change rien au lancement.
+
+---
 
 ## Verdict par livrable
 
 | Livrable | Verdict | Commentaire |
 |---|---|---|
-| 00_RECHERCHE_faisabilite.md | ⚠️ corrigé | Faits justes (chemin A selon pays, chemin B non officiel et lié à la version de CapCut, Sora fermé, prix de CapCut Pro à revérifier). Le sous-titre était incomplet, la règle « CapCut dans ChatGPT = leçon bonus » était périmée, et l'ancienne promesse « créer et monter » restait affichée. |
-| 01_PROGRAMME.md | ⚠️ corrigé | Conforme : titre, sous-titre, 10 modules, 28 leçons, ≈ 4 h 25 (somme vérifiée : 265 min), prix, offres, bonus « 100 prompts pour monter avec l'IA dans CapCut ». Une seule retouche sur la promesse (chemin C). |
-| 02_SCRIPTS_LECONS.md | ⚠️ corrigé | Très bon : ton humain, pédagogie claire, les trois chemins présentés honnêtement, la règle de la couronne respectée, toujours un plan B. Durées identiques au programme. L'atelier du module 8 n'était plus aligné sur la nouvelle pub. |
-| 02b_VOIX_OFF_lecon_0-1.txt | ✅ validé | Identique au texte de la leçon 0.1, texte brut, bon titre, honnêteté sur les trois chemins et sur l'ordinateur. |
-| 03_VIDEO_PROMO.md | ⚠️ corrigé (réécrit en grande partie) | Il vendait l'ancien cœur (« les fonctions IA de CapCut + Claude/ChatGPT/Gemini pour le script ») et parlait de « plus de vingt-cinq leçons ». Positionnement, script plan par plan, accroches, annonces, légendes, hashtags et fiche de montage réécrits pour le nouveau cœur. Le plan de boost est conservé (total vérifié : 21 000 FCFA). |
-| 03b_VOIX_OFF_promo.txt | ⚠️ corrigé (réécrit) | Nouvelle voix off de 100 mots (≈ 37-38 s) : accroche → différence → méthode → offre → prix → appel à l'action. |
-| 04_VISUELS.md | ⚠️ corrigé | Charte et bloc réalisme excellents. Mais : ancien sous-titre « Gratuit ou Pro », miniatures calées sur les anciens modules, faux chiffres (« en 10 min », « 2 h de montage »), « même en version gratuite », outil de génération différent de la règle du projet. Tout est corrigé. |
+| 00_RECHERCHE_faisabilite.md | ⚠️ corrigé | Les faits sont justes. Le chemin A est précisé : disponible aux États-Unis seulement au lancement, aussi appelé « plugin », limites variables selon la région. |
+| 01_PROGRAMME.md | ⚠️ corrigé | Titre, 10 modules, 28 leçons, 4 h 27 et prix sont conformes. La ligne « Plateformes de vente possibles : Chariow, Systeme.io, Gumroad, Selar… » contredisait la décision Chariow : elle est remplacée par la vente sur Chariow et par les conditions de Fabrice (date, accès à vie, pas de remboursement, correction faite par Fabrice). |
+| 02_SCRIPTS_LECONS.md | ⚠️ corrigé | Très bon : ton humain, tutoiement, exemples d'Abidjan, de Dakar, de Lomé (gbaka, bissap, nouchi), honnêteté sur les trois chemins et sur le test du 19/12, un plan B à chaque couronne. Quatre petits défauts corrigés (voir plus bas). Les passages [À FINALISER] et [À CONFIRMER SUR LE PC] des leçons 2.3, 4.3 et 8.2 sont normaux : ils bloquent le tournage mais ne sont pas des erreurs. |
+| 02b_VOIX_OFF_lecon_0-1.txt | ✅ validé | Identique mot pour mot au texte de la leçon 0.1. **Mais le MP3 existant (`audio/lecon_0-1_voix_off_Fabrice.mp3`) lit l'ancien texte** : il faut une nouvelle voix off (voir les décisions de Fabrice). |
+| 03_VIDEO_PROMO.md | ⚠️ corrigé | Script, accroches A à D, annonces « En savoir plus », honnêteté (ordinateur, pays, non officiel, chemin C) et zones sûres sont bons. **Le statut disait de vérifier que `promo_voix_off_Fabrice.mp3` lisait le texte de 03b : c'est faux, le fichier lit l'ancien texte de la pub.** Le statut est corrigé : ne pas monter ce fichier, une nouvelle voix off est nécessaire. |
+| 03b_VOIX_OFF_promo.txt | ✅ validé | 100 mots (37-38 s), avec la structure accroche, différence, méthode, offre, prix, action. Aucune fausse urgence et aucun chiffre inventé. « Clique sur le bouton » fonctionne avec « En savoir plus ». |
+| 04_VISUELS.md | ⚠️ corrigé | Les boutons de V14 (« Envoie MONTAGE en message ») et de V15 (« Envoyer un message ») contredisaient la décision « En savoir plus vers Chariow » : ils sont corrigés. Le bouton de V13 est aligné sur la page Chariow (« Je commence pour 15 000 FCFA »). L'en-tête « Aucune génération lancée » est précisé, puisque les 7 images de la pub existent déjà. Un renvoi périmé vers l'ancien plan de boost est corrigé. |
+| 05_COMMUNICATION.md | ⚠️ corrigé | **Page Chariow forte :** accroche claire, bloc « Testé avant de te le vendre » honnête, « pas pour toi si », 16 questions de FAQ, « pas de remboursement » visible avant le bouton, date réelle. Corrections : le script d'adaptation est ajouté au bonus « guide » (comme dans 01 et 06) ; le groupe est donné dans la section « Commence ici » et non dans « la première leçon » (alignement sur 06) ; la mention de bas de page « CapCut est une marque… Formation indépendante, non affiliée » est ajoutée (elle était exigée par 04 et absente de la page). |
+| 06_MARKETING.md | ⚠️ corrigé | Bon document : sources citées, ce qui n'a pas été trouvé est marqué « à vérifier », tunnel vers Chariow, seuils de travail présentés comme tels, règle du 1er février. Corrections : la phrase sur la voix off de la pub et la décision n° 11 sont reformulées, car le MP3 lit l'ancien texte ; le seuil de commission contradictoire est signalé. |
+| livrable/index.html (page de consultation) | ❌ à refaire | Ancienne version d'avant le recentrage : titre « Crée et monte tes vidéos avec l'IA », 9 modules, 27 leçons, 4 h 15, badge « Validé par le directeur », lecteurs audio présentés comme les voix off actuelles. J'ai corrigé l'en-tête (« ANCIENNE VERSION : page à reconstruire ») et les deux lecteurs audio (« ANCIEN texte, à régénérer »). **Il faut reconstruire toute la page à partir des fichiers actuels de `formation/`.** |
+| Vidéo pub montée (promo_A à D) | ❌ pas encore livrée | Le montage attend la nouvelle voix off. Aucun export n'existe. |
 
-## Corrections faites
+---
 
-**Cohérence (titre, modules, leçons, prix, offres)**
-1. Le sous-titre officiel est maintenant complet partout (00, 04 : couverture, bannière, titre complet).
-2. **28 leçons** affichées partout dans la pub (voix off « Vingt-huit leçons », texte à l'écran « 28 LEÇONS », annonces, légendes, visuels V1, V13, V16). Il ne reste aucun « plus de vingt-cinq ».
-3. 04_VISUELS : les miniatures V3 à V12 suivent maintenant les 10 vrais modules (M1 Poste de montage, M2 Connecter l'IA, M3 Script, M4 Prompt et rushes, M5 Coupes et sous-titres, M6 Image et son, M7 Style pro, M8 Atelier « l'IA monte notre pub », M9 Publier et vendre). Deux nouveaux prompts d'image (M2 : discussion d'IA et timeline côte à côte ; M4 : téléphone relié à l'ordinateur, envoi des rushes). Exemple de la diapositive V17 aligné sur la leçon 4.1 (10 min).
-4. Les prix ont été vérifiés dans tous les fichiers : Essentiel 15 000 FCFA au lieu de 25 000, Premium 30 000 au lieu de 50 000. Les conversions en euros sont justes. L'option Premium est ajoutée dans l'annonce longue et dans la bannière V13.
-5. Plus aucune trace de l'ancien titre « Crée et monte tes vidéos avec l'IA » (recherche faite dans tous les livrables). Dans 00_RECHERCHE, les anciennes sections sur la génération (Flow, Vids) sont rangées sous « Contexte de la première orientation », et la promesse retenue y est mise à jour.
+## Corrections faites par le directeur (20/12/2026)
 
-**La pub vend le nouveau cœur**
-6. 03 et 03b réécrits. Message : « l'IA connectée à CapCut monte TES vidéos, tu ouvres le projet dans CapCut, tu retouches, tu publies ». Les 6 images d'Awa sont gardées. L'ordre est 01 → 03 → 02 → 04 → 05 → 06, et 02_declic (Awa devant son ordinateur) est utilisée deux fois : un plan large, puis un cadrage serré sur l'écran au moment de « Sur ton ordinateur, tu connectes ChatGPT ou Claude à CapCut ». Cinq cartes numérotées montrent la méthode. Durée : 39,5 s.
-7. Quatre nouvelles accroches A/B (A : la question, B : le contre-pied, C : la curiosité, D : la douleur du soir). Chacune fait 14 à 15 mots, sans aucun chiffre inventé.
-8. **Point ouvert du producteur tranché :** la dernière ligne de l'annonce longue (« la formation te montre aussi comment t'en sortir sans elles ») est **gardée, car elle est vraie** : la leçon 1.2 a un tableau de plans B, et les modules 5 à 7 donnent un plan B à chaque fonction qui peut porter la couronne. Elle est complétée par ce qui est vrai sur la connexion (ordinateur, chemin A selon pays, chemin B non officiel, chemin C sans connecteur). La note au directeur est supprimée.
-9. Leçon 8.1 (02_SCRIPTS) alignée sur la pub : même ordre d'images, même accroche à l'écran (« Tu filmes… mais le montage te bloque ? »), mouvements dans le bon ordre, message central et contenu ajoutés au prompt de la voix off, durée « voix + 2 s ». Leçon 8.3 : le mot-clé « aujourd'hui », qui n'est plus dans la voix off, est remplacé par « bouton ».
+**Voix off (fait important)**
+1. `03_VIDEO_PROMO.md`, statut : `promo_voix_off_Fabrice.mp3` est désigné comme l'**ancien texte de la pub**, à ne pas monter. `promo_voix_off_Tony.mp3` est un ancien essai avec une autre voix, à ne pas utiliser. Une nouvelle génération « Voix Fabrice » est nécessaire, pour environ 315 crédits, avec l'accord de Fabrice.
+2. `06_MARKETING.md`, section 8 et décision n° 11 : même correction.
+3. `02_SCRIPTS_LECONS.md` : une note de production a été ajoutée à la leçon 0.1. Elle dit que la démo doit être réelle et que le MP3 de la leçon 0.1 lit l'ancien texte. Une autre note a été ajoutée au matériel du module 8 : la voix off à fournir est celle de 03b, pas le MP3 actuel.
+4. `livrable/index.html` : les lecteurs audio et le badge ont été corrigés, comme indiqué plus haut.
 
-**Honnêteté**
-10. Écran final de la pub, annonce longue, légende TikTok longue et bannière V13 : mention « Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse ».
-11. Faux chiffres supprimés dans les visuels : « J'ai monté cette vidéo en 10 min » (V14) et « AVANT : 2 h / APRÈS : 10 min » (V15). « Même en version gratuite » (V16) et « Version gratuite ou Pro » (V13) sont aussi supprimés. Les nouvelles formulations décrivent la méthode, sans chiffre.
-12. La phrase « presque personne ne te le montre » est retirée de l'annonce longue, car on ne peut pas la prouver.
-13. 00_RECHERCHE : il n'y a pas de connecteur officiel en dehors de l'app ChatGPT ; c'est maintenant écrit clairement. Le chemin A n'est jamais présenté comme le seul passage possible.
-14. 01_PROGRAMME : la promesse mentionne maintenant le chemin C (« ou, sans connecteur, te dicter la recette de montage »).
-15. La règle de la couronne est respectée partout : aucune fonction CapCut n'est affirmée gratuite (une vérification a été ajoutée dans la checklist de 04 et dans la fiche d'export de 03).
+**Cohérence**
 
-**Règles du projet**
-16. 04_VISUELS : l'outil de production indiqué est maintenant **Nano Banana 3 via ElevenLabs**, avec le portrait de référence `00_awa_reference.jpg`. Le document rappelle aussi qu'aucune génération payante ne se fait sans annoncer le coût et obtenir l'accord de Fabrice. Les clips vidéo optionnels sont soumis à ce même accord.
-17. 03 : voix off avec la voix clonée « Voix Fabrice » dans ElevenLabs, générée seulement après annonce du coût et accord de Fabrice.
+5. `01_PROGRAMME.md` : la vente se fait sur Chariow, et les conditions décidées par Fabrice sont ajoutées.
+6. `05_COMMUNICATION.md` : script d'adaptation dans le bonus, section « Commence ici », mention de non-affiliation.
+7. `04_VISUELS.md` : boutons V13, V14 et V15, en-tête, renvoi vers le plan de boost.
+8. `02_SCRIPTS_LECONS.md`, leçon 2.2 : « Plugins » est ajouté aux noms possibles du menu, car c'est le terme employé à la sortie de CapCut dans ChatGPT.
 
-**Bonus**
-18. « 100 prompts pour monter avec l'IA dans CapCut » : formulation exacte vérifiée dans le programme (bonus et tableau des offres), la leçon 9.3, la voix off, les annonces et la bannière V13.
+**Honnêteté (chiffres sans preuve retirés)**
 
-## Points restant à confirmer sur le PC du client
-- [ ] **Chemin B (bloquant pour tourner les leçons 2.3, 4.3 et 8.2) :** quel connecteur MCP CapCut choisir, son lien, ses prérequis (Python ou Node.js), la commande d'installation, le bloc de configuration pour Claude (app ordinateur) et pour Claude Code, le chemin du dossier des brouillons CapCut et les **versions de CapCut compatibles**. Il faut aussi vérifier qu'un brouillon s'ouvre vraiment et se lit sans média manquant.
-- [ ] **Chemin A :** l'app CapCut apparaît-elle dans ChatGPT pour ordinateur, sur le compte de Fabrice et dans son pays ? Où le projet s'ouvre-t-il (CapCut en ligne ou CapCut ordinateur) ? Quelles limites (durée, nombre de fichiers, abonnement) ?
-- [ ] Leçon 1.1 : le nom exact de l'option « emplacement des brouillons » dans les paramètres de CapCut, et l'endroit où s'affiche le numéro de version.
-- [ ] Prix de CapCut Pro affiché dans l'application (environ 19,99 $/mois aux États-Unis, prix local à relever), et les fonctions qui portent la couronne le jour du tournage.
-- [ ] La voix off de la pub : la générer avec « Voix Fabrice » (après accord sur le coût), mesurer la durée réelle (cible 37-38 s), puis recaler les temps du tableau de 03 sur l'audio.
-- [ ] La pub doit réellement être montée par l'IA pendant l'atelier du module 8 : l'accroche C et la promesse de la leçon 0.1 (démo) supposent que la démo est vraie.
-- [ ] À produire avant de lancer la pub boostée : le bonus « 100 prompts pour monter avec l'IA dans CapCut » et le guide d'installation des connecteurs (promis dans la pub et le programme).
-- [ ] Offre Premium : Fabrice confirme qu'il corrige lui-même chaque vidéo finale.
-- [ ] Groupe WhatsApp / Telegram, paiement Mobile Money et réponses rapides prêts (avec la phrase « ordinateur nécessaire pour la connexion »).
+9. Leçon 0.2 : « l'IA fait peut-être quatre-vingts pour cent du travail » devient « l'IA fait le gros du travail ».
+10. Leçon 9.3 : « la dixième ira deux fois plus vite » devient « beaucoup plus vite ».
+11. Leçon 8.2 : « En quelques minutes » est retiré. Une note demande de ne décrire que ce qu'on voit vraiment à l'écran, car les images, l'audio et les zooms n'ont pas encore été testés.
+
+**Exactitude**
+
+12. `00_RECHERCHE` : le chemin A est disponible aux États-Unis seulement au lancement (vérifié le 20/12/2026).
+13. `06_MARKETING` : le seuil de commission de Chariow est contradictoire (5 000 $ ou 15 000 $), c'est signalé.
+
+*Les fiches de transmission déjà présentes dans `SUIVI_PRODUCTION.md` (dont celle du marketing qui demandait de « vérifier » le MP3) ne sont pas réécrites : ma fiche finale les corrige.*
+
+---
+
+## Bloquants pour le tournage (normaux, pas des erreurs)
+
+| Leçon | Ce qui manque |
+|---|---|
+| 2.3 | [À FINALISER] : commande de téléchargement de la version e19f9824d1, commandes de création du venv et d'installation, bloc de configuration pour l'application Claude, commande d'ajout dans Claude Code, commande pour lancer le script d'adaptation. [À CONFIRMER SUR LE PC] : FFmpeg obligatoire ou non, déclaration permanente du connecteur (non testée), Mac (non testé). |
+| 4.3 (chemin B) | [À FINALISER] : commande du script d'adaptation. |
+| 8.2 | [À FINALISER] : commande du script d'adaptation. [À CONFIRMER SUR LE PC] : `add_image`, `add_audio` et `add_video_keyframe` n'ont jamais été testés. Il faut refaire la pub avec les 6 images d'Awa, la voix off et la musique, puis vérifier dans CapCut 10. |
+| 1.1 | [À CONFIRMER SUR LE PC] : nom exact de l'option « emplacement des brouillons » dans CapCut 10, chemin sur Mac. |
+| 0.1 | La démo doit être un vrai montage fait par l'IA (dépend de 8.2 ou d'un test équivalent avec de vrais rushes). |
+| 2.2 | Le chemin A ne peut être filmé que depuis un compte où l'app CapCut apparaît (aujourd'hui, États-Unis seulement). Sinon, filmer l'écran « CapCut introuvable » et le passage vers le chemin B ou C, sans simuler l'app. |
+
+## Ce qui manque avant le lancement (aucun de ces éléments n'existe dans le projet)
+- [ ] **Bonus « 100 prompts pour monter avec l'IA dans CapCut »** : promis dans la pub (voix off comprise), sur la page, dans l'e-mail et dans le programme. **Pas de lancement sans lui.** → rédacteur pédagogique.
+- [ ] **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + VectCutAPI), avec les commandes qui remplaceront les [À FINALISER]. → rédacteur, à partir du PC de Fabrice.
+- [ ] **Script d'adaptation pour CapCut 10** à remettre aux élèves : il n'y a **pas de dossier `outils/`** dans le projet. Le script testé (`deposer_test.py`) est sur le PC de Fabrice (`Desktop\CLOUDE DOCS\test-mcp-capcut\outils\`). Il faut le copier dans `outils/`, le relire (refus d'écraser un projet, pas de chemin personnel en dur) et écrire son mode d'emploi. → rédacteur avec Claude Code sur le PC.
+- [ ] **Vidéos de référence** (leçon 4.2 et atelier) : Fabrice n'en a pas encore. Il en faut 1 ou 2, à lui ou libres de droits, avec un dossier dédié.
+- [ ] Fiche « Couronne ou pas ? », modèle de plan de montage (Google Sheets), checklist d'export : promis comme bonus, pas encore produits.
+- [ ] Nouvelles voix off (pub et leçon 0.1), puis montage et export de promo_A à D.
+- [ ] Tournage et mise en ligne des 28 leçons sur Chariow, section « Commence ici », test d'achat complet (06, 2.8).
+- [ ] Page de consultation `livrable/index.html` à reconstruire.
+
+---
+
+## Décisions restant à Fabrice (regroupées)
+
+**Coûts (rien ne sera généré sans ton accord)**
+1. **Nouvelle voix off de la pub** (texte de 03b, « Voix Fabrice ») : environ **315 crédits ElevenLabs**. D'accord ?
+2. **Voix off de la leçon 0.1** (texte de 02b) : la régénérer avec « Voix Fabrice » (coût annoncé avant génération) ou la dire toi-même face caméra ?
+3. Les accroches B, C et D se génèrent chacune en un court fichier séparé : coût à annoncer avant génération.
+
+**Offre et page**
+
+4. Délai, format et nombre d'allers-retours de la correction Premium.
+5. Groupe d'entraide : WhatsApp ou Telegram, et pour combien de temps (la page ne promet aucune durée pour le groupe).
+6. Numéro WhatsApp public, bloc « Qui t'accompagne » (des faits vrais et une photo, ou on retire le bloc).
+7. Hébergement des vidéos (téléversement sur Chariow recommandé), compte à rebours la dernière semaine (oui ou non), codes promo (aucun pendant le lancement ?).
+
+**Lancement**
+
+8. Date de J1 (au plus tard le 18/01/2027 pour 14 jours au prix de lancement), seulement quand les conditions de départ sont remplies.
+9. Budget pub : 21 000 FCFA en semaine 1, et plafond de 56 000 FCFA à confirmer. Pays ciblés, une fois les moyens de paiement vérifiés.
+10. Faire confirmer par le support Chariow que « pas de remboursement » est compatible avec leurs conditions.
+
+---
+
+## Points à vérifier par Fabrice
+- Disponibilité de l'app CapCut dans ChatGPT sur ton compte (aujourd'hui, États-Unis seulement).
+- Prix de CapCut Pro affiché dans ton application, et les fonctions qui portent la couronne le jour du tournage.
+- Moyens de paiement Chariow, pays par pays, sur la page de paiement.
+- Les annonces disent « Windows ou Mac » pour l'ordinateur. C'est vrai pour CapCut et les IA, mais le chemin B n'a été testé que sur Windows. La FAQ le dit : garder cette nuance dans les réponses rapides.
+
+---
 
 ## Verdict global
 
-**✅ BON POUR PRODUCTION** pour les leçons des modules 0, 1, 3, 5, 6, 7 et 9, pour la voix off de la pub et pour les visuels, après accord de Fabrice sur les coûts de génération.
-**En attente des tests sur le PC du client** pour les leçons 2.2, 2.3, 4.3 et 8.2. Ne pas lancer la pub boostée avant que le bonus « 100 prompts » et le guide des connecteurs soient rédigés.
+**À REPRENDRE** avant le lancement. Les textes eux-mêmes ne sont pas en cause : ils sont bons, cohérents et honnêtes après mes corrections. Mais :
+- la pub n'a pas de voix off valable (le MP3 lit l'ancien texte), elle n'est donc pas montée ;
+- le bonus « 100 prompts », le guide des connecteurs et le script d'adaptation, promis partout, n'existent pas encore ;
+- les leçons 2.3, 4.3 (chemin B) et 8.2 attendent les commandes exactes et le test des images, de l'audio et des zooms ;
+- la page de consultation est périmée.
+
+**✅ BON POUR PRODUCTION dès maintenant :** tournage des leçons 0.2, 1.2, 1.3, 2.1, 2.4, 3.x, 4.1, 4.2, 5.x, 6.x, 7.x, 8.1, 8.3 et 9.x ; leçon 1.1 avec la vérification du nom de l'option ; leçon 2.2 selon la disponibilité sur ton compte. Textes de la page Chariow (05), plan marketing (06) et textes de pub (03, 03b), une fois les espaces réservés remplis. Visuels V1 à V17, après annonce du coût et accord.
