@@ -37,3 +37,18 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - Les vidéos du brouillon pointent vers `test-mcp-capcut\brouillons\…\assets\` : ne pas supprimer ce dossier tant que les projets test servent.
   - Les liens « draft_url » renvoyés pointent vers un site tiers (install-ai-guider.top) : ils sont inutiles en local, ne pas les ouvrir.
 - **Destinataire :** monteur vidéo (chemin B de la formation), puis directeur général.
+
+### [20/12/2026] Agent : communication
+- **Livré :** `formation/05_COMMUNICATION.md` : page de vente Chariow (titre, sous-titre, description courte, accroche, pour qui / pas pour qui, ce que tu sauras faire, 7 étapes, programme 10 modules / 28 leçons / environ 4 h 25, bonus dont « 100 prompts pour monter avec l'IA dans CapCut », ce qu'il faut avoir dont un ordinateur Windows ou Mac, offres, garanties réelles, foire aux questions de 14 questions dont « Est-ce officiel ? » et « Est-ce que ça marche dans mon pays ? », appel à l'action), calendrier organique sur 14 jours (Facebook, Instagram, TikTok, statut WhatsApp) avec ses conditions de départ, 5 messages WhatsApp et 1 e-mail de lancement.
+- **Relu pour la cohérence :** `03_VIDEO_PROMO.md` et `03b_VOIX_OFF_promo.txt` (titre, 28 leçons, prix, bonus et mentions d'honnêteté conformes). Une seule correction : dans l'annonce longue de 03, « Paiement Mobile Money accepté » devient « Paiement Mobile Money ou carte, sur ma boutique Chariow ». La voix off n'a pas été modifiée.
+- **Faits utilisés :** prix et contenu de `01_PROGRAMME.md` uniquement. Test du 19/12 présenté tel quel : test court (3 clips d'essai, 12 s), Windows, CapCut 10, le projet s'ouvre après une étape d'adaptation. Aucun témoignage, aucun chiffre de résultat, aucune urgence inventée.
+- **Points à vérifier / décisions pour le marketing :**
+  - Les emplacements `[DATE DE FIN DÉCIDÉE PAR FABRICE]` (fin du prix de lancement), remboursement et durée d'accès sont laissés vides : à remplir seulement si Fabrice décide une vraie règle, sinon supprimer ces lignes.
+  - Mode de livraison sur Chariow (e-mail, espace client, page de remerciement) et moyens Mobile Money réellement proposés par pays : à confirmer sur chariow.com, puis compléter la question « Comment je reçois la formation ? ».
+  - La FAQ et l'e-mail disent que l'étape d'adaptation pour CapCut 10 est expliquée : il faut donc que la leçon 2.3 et le guide des connecteurs l'intègrent (outil `deposer_test.py` ou équivalent remis aux élèves). Sinon, adapter ces phrases.
+  - Chemin B sur Mac : pas encore testé. La FAQ renvoie au guide pour ce qui est vérifié sur chaque système.
+  - FAQ « Mes vidéos sont-elles envoyées sur Internet ? » : vraie pour VectCutAPI avec l'envoi vers le nuage désactivé. À revoir si un autre connecteur est retenu.
+  - Le calendrier J3 (capture du test), J9 (extrait de la démo 0.1) et J10 (avant / après) demandent de vraies captures : ne publier que des écrans réels.
+  - Pas de lancement avant que le bonus « 100 prompts » et le guide des connecteurs soient rédigés (rappel du directeur). Premium : Fabrice confirme qu'il corrige lui-même chaque vidéo finale.
+  - 03 garde l'objectif « Envoyer un message » ; avec Chariow, le marketing peut choisir un lien direct vers la page de vente. Le statut de 03 (« Aucune génération lancée ») ne correspond plus aux fichiers présents dans `formation/audio/` (dont `promo_voix_off_Fabrice.mp3`) : à mettre à jour par le monteur ou le directeur.
+- **Destinataire :** marketing

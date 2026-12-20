@@ -12,7 +12,7 @@
 - **Écran ordinateur :** OBS Studio (gratuit) ou l'enregistreur du système. Grossis le curseur de la souris. **Écran téléphone :** enregistreur intégré, affichage des appuis activé si possible.
 - **Texte à dire :** tout ce qui suit « 🎥 Texte » se lit tel quel. Tu peux reformuler avec tes mots : reste naturel.
 - **Étapes cliquables :** numérotées pour être montrées clic par clic. Elles décrivent l'action. **Les noms des boutons et des menus peuvent varier** selon la version, l'appareil, la langue et le pays : montre-les tels qu'ils apparaissent le jour du tournage.
-- **Notes de production** (en italique, entre crochets) : à ne pas lire. Les passages marqués **[À CONFIRMER SUR LE PC DU CLIENT]** seront complétés avec les détails techniques exacts testés (nom du connecteur, commande d'installation, chemin des brouillons).
+- **Notes de production** (en italique, entre crochets) : à ne pas lire. Les détails du chemin B (connecteur VectCutAPI, chemin des brouillons, étape d'adaptation pour CapCut 10) ont été testés sur le PC de Fabrice le 19/12/2026 avec CapCut 10.0.0.4298. Les passages marqués **[À CONFIRMER SUR LE PC]** restent à vérifier le jour du tournage ; les passages **[À FINALISER : …]** attendent une commande exacte qui sera fournie avec le guide d'installation : ne rien inventer à la place.
 - **Règle « couronne » :** on ne dit jamais « cette fonction est gratuite ». On dit « regarde s'il y a la couronne ou le badge Pro chez toi », et on donne toujours le **plan B gratuit**.
 - **Règle « connecteurs » :** on présente toujours le chemin officiel (ChatGPT + CapCut, selon pays), le chemin communautaire (Claude + connecteur MCP, non officiel) et le chemin universel (recette de montage). On rappelle de **vérifier que le brouillon s'ouvre** et de **garder une copie de ses fichiers**.
 - **Projet fil rouge :** l'élève fait monter par l'IA sa propre vidéo au fil des modules. Au Module 8, on fait monter la publicité de la formation (6 images d'Awa, dossier `images/`, + voix off).
@@ -145,7 +145,7 @@ Règle de sécurité numéro un : installe toujours CapCut depuis le site offici
 2. Télécharge la version pour ordinateur (Windows ou Mac).
 3. Installe, puis ouvre CapCut.
 4. Connecte-toi (compte Google, e-mail ou TikTok, selon ce qui est proposé).
-5. Note la version de CapCut : en général dans le menu des paramètres ou « À propos ». Tu en auras besoin pour le connecteur. *[Note de production : montrer où se trouve le numéro de version le jour du tournage.]*
+5. Note la version de CapCut : en général dans le menu des paramètres ou « À propos ». Tu en auras besoin pour le connecteur, parce qu'il dépend de cette version. *[Note de production : montrer où se trouve le numéro de version le jour du tournage. Version testée chez Fabrice : 10.0.0.4298.]*
 
 🖥️ **Étapes (téléphone) :**
 1. Play Store (Android) ou App Store (iPhone), cherche « CapCut », vérifie l'éditeur officiel.
@@ -173,11 +173,23 @@ Et deux raccourcis qui te sauveront la vie : Contrôle Z pour annuler (Commande 
 
 Sur téléphone, c'est la même logique : l'aperçu en haut, la timeline au milieu, la barre d'outils en bas. Quand tu touches un élément, la barre d'outils change pour te montrer ses outils.
 
-Dernier point important : les brouillons. Chaque projet CapCut est enregistré sur ton ordinateur, dans un dossier de brouillons. C'est dans ce dossier que le connecteur de Claude déposera les projets. Dans les paramètres de CapCut, il y a souvent une option qui indique l'emplacement des brouillons. Le nom peut varier. Note ce chemin quelque part.
+Dernier point important : les brouillons. Chaque projet CapCut est enregistré sur ton ordinateur, dans un dossier de brouillons. C'est dans ce dossier que les projets préparés par Claude seront déposés, au chemin B.
 
-🖥️ *Montrer les paramètres de CapCut, l'emplacement des brouillons. [À CONFIRMER SUR LE PC DU CLIENT : nom exact de l'option et chemin.]*
+Sur Windows, ce dossier se trouve en général ici. Je te l'affiche à l'écran, tu n'as pas besoin de le retenir par cœur.
 
-**🎯 Exercice :** installe CapCut sur ton ordinateur et ton téléphone. Crée un projet, importe un rush, déplace le curseur, sélectionne le clip, annule et refais une action. Note la version de CapCut et l'emplacement des brouillons.
+✍️ *Afficher : C:\Users\<ton nom>\AppData\Local\CapCut\User Data\Projects\com.lveditor.draft\*
+
+🎥 **Texte :**
+
+« Ton nom », c'est le nom de ta session Windows. Et attention : le dossier AppData est caché. Si tu le cherches en cliquant dans l'explorateur, tu ne le verras pas forcément. L'astuce : ouvre l'explorateur de fichiers, clique dans la barre d'adresse en haut, colle le chemin, et appuie sur Entrée. Le dossier s'ouvre.
+
+Dedans, tu vois un dossier par projet CapCut. Regarde, mais ne touche à rien : ne renomme pas, ne supprime pas, ne déplace pas.
+
+Et une précision : ce chemin peut être changé dans les réglages de CapCut. Si toi ou quelqu'un d'autre l'avez changé, ton dossier sera ailleurs. Alors vérifie dans les réglages de CapCut, là où il parle de l'emplacement des brouillons, et note ton chemin exact quelque part.
+
+🖥️ *Montrer : 1) les réglages de CapCut, l'emplacement des brouillons ; 2) l'explorateur de fichiers, le chemin collé dans la barre d'adresse, la liste des dossiers de projets. Flouter le nom de session si besoin. [À CONFIRMER SUR LE PC : nom exact de l'option dans les réglages de CapCut 10 et chemin sur Mac.]*
+
+**🎯 Exercice :** installe CapCut sur ton ordinateur et ton téléphone. Crée un projet, importe un rush, déplace le curseur, sélectionne le clip, annule et refais une action. Note la version de CapCut et le chemin exact de ton dossier de brouillons.
 
 ---
 
@@ -289,7 +301,7 @@ On arrive au cœur de la formation : connecter l'IA à CapCut. Il y a trois chem
 | **Qui monte ?** | CapCut, piloté depuis ChatGPT | Le connecteur crée un brouillon de projet CapCut sur ton PC | Toi, en suivant la recette de l'IA |
 | **Disponibilité** | D'abord aux États-Unis, app ordinateur, selon pays | Partout, sur ordinateur, si ta version de CapCut est compatible | Partout, même sur téléphone |
 | **Officiel ?** | Oui | Non (créé par la communauté) | Rien à installer |
-| **Difficulté** | Facile | Moyenne (installation une fois) | Facile |
+| **Difficulté** | Facile | Moyenne (installation une fois + une étape de dépôt à chaque projet) | Facile |
 
 🎥 **Texte :**
 
@@ -297,7 +309,7 @@ Chemin A, l'officiel. CapCut a lancé une application à l'intérieur de ChatGPT
 
 Chemin B, le communautaire. Claude peut utiliser ce qu'on appelle des connecteurs MCP. Un connecteur MCP, c'est un petit programme qui donne à Claude de nouveaux pouvoirs. Des développeurs ont créé des connecteurs pour CapCut : Claude peut alors créer un projet CapCut, un brouillon, directement sur ton ordinateur, avec tes plans, tes textes, ta musique. Tu ouvres CapCut, et le projet est là.
 
-C'est très puissant. Mais je te dois trois vérités. Un : ce n'est pas un outil officiel de CapCut. Deux : il dépend de ta version de CapCut. Après une mise à jour, il peut arrêter de marcher, le temps que les développeurs le corrigent. Trois : il faut toujours vérifier que le brouillon s'ouvre bien dans CapCut.
+C'est très puissant. Mais je te dois trois vérités. Un : ce n'est pas un outil officiel de CapCut. Deux : il dépend de ta version de CapCut. Avec CapCut 10, par exemple, il faut une petite étape d'adaptation en plus, avec un script que je te fournis. Et après une mise à jour, ça peut arrêter de marcher, le temps qu'on le corrige. Trois : il faut toujours vérifier que le brouillon s'ouvre bien dans CapCut.
 
 Chemin C, l'universel. Pas de connexion directe. Tu donnes ton script, tes fichiers et ton prompt à n'importe quelle IA, Claude, ChatGPT ou Gemini. Elle analyse et te rend une recette de montage précise : quel fichier, où couper, quel texte, quelle musique. Et tu l'exécutes dans CapCut. Ça prend dix minutes de plus, mais ça marche partout, même sur téléphone, même en gratuit.
 
@@ -369,85 +381,136 @@ Petit rappel : ce n'est pas ChatGPT qui fabrique la vidéo. ChatGPT comprend ta 
 
 ## Leçon 2.3 : Chemin B, Claude + un connecteur MCP CapCut, installation pas à pas
 **Durée :** 12 min
-**Objectif :** installer un connecteur MCP CapCut dans Claude (application ordinateur) ou Claude Code, le relier au dossier des brouillons CapCut et vérifier qu'un brouillon s'ouvre.
+**Objectif :** installer le connecteur communautaire VectCutAPI pour Claude (application ordinateur) ou Claude Code, comprendre l'étape d'adaptation nécessaire avec CapCut 10, déposer un brouillon sans risque et vérifier qu'il s'ouvre.
 
-*[Note de production : les noms exacts du connecteur, la commande d'installation, la version de CapCut compatible et le chemin des brouillons seront remplacés par les détails testés sur le PC du client. Ne pas tourner cette leçon avant cette validation.]*
+*[Note de production : testé sur le PC de Fabrice le 19/12/2026 avec CapCut 10.0.0.4298 (détails dans SUIVI_PRODUCTION.md). Connecteur : VectCutAPI, version figée e19f9824d1, installé dans un dossier à part avec un Python isolé (venv). Résultat : la sortie brute du connecteur apparaît dans la liste de CapCut avec une durée de 0 s et ne s'ouvre pas ; la version passée par le script d'adaptation (deposer_test.py) s'ouvre, et CapCut la réenregistre avec tout son contenu (9:16, 12 s, 3 clips, titre). Pendant le test, le serveur MCP a été lancé à part : la déclaration permanente dans l'application Claude et dans Claude Code n'a pas encore été testée. Ne pas tourner cette leçon avant d'avoir remplacé les passages [À FINALISER].]*
 
 🎥 **Texte :**
 
 Le chemin B, c'est celui qui donne l'effet « waouh » : tu parles à Claude, et un projet CapCut apparaît sur ton ordinateur.
 
-Je te rappelle les règles avant de commencer. Ce connecteur n'est pas officiel : il a été créé par des développeurs de la communauté. Il dépend de ta version de CapCut. Et à la fin, il faut toujours vérifier que le brouillon s'ouvre. Si à un moment ça bloque, pas de panique : le chemin C marche toujours, et le groupe d'entraide est là pour t'aider.
+Le connecteur que je te montre s'appelle VectCutAPI. Je l'ai testé moi-même, sur mon ordinateur, avec CapCut version dix. Et je vais te dire ce qui marche, mais aussi ce qui ne marche pas tout seul.
 
-Règle de sécurité : un connecteur, c'est un programme qui tourne sur ton ordinateur. Installe uniquement celui que je te montre, depuis sa page officielle, et jamais un fichier reçu par message.
+Les règles d'abord. Ce connecteur n'est pas officiel : il a été créé par un développeur de la communauté, pas par CapCut. Il est gratuit, et son code est public. Il ne demande ni compte, ni clé, ni carte bancaire. Mais il dépend de ta version de CapCut. Et à la fin, il faut toujours vérifier que le brouillon s'ouvre. Si à un moment ça bloque, pas de panique : le chemin C marche toujours, et le groupe d'entraide est là pour t'aider.
 
-✍️ *Afficher : Ce qu'il te faut : un ordinateur · CapCut ordinateur · Claude (application ordinateur) ou Claude Code · le connecteur CapCut · 20 minutes*
+Règle de sécurité : un connecteur, c'est un programme qui tourne sur ton ordinateur. Installe uniquement celui que je te montre, depuis sa vraie page, et jamais un fichier reçu par message. Attention : sur internet, il existe beaucoup de copies avec des noms qui se ressemblent. Vérifie bien l'adresse.
+
+✍️ *Afficher : github.com/sun-guannan/VectCutAPI · gratuit · non officiel · aucun compte, aucune clé*
+
+✍️ *Afficher : Ce qu'il te faut : un ordinateur Windows · CapCut ordinateur · Claude (application ordinateur) ou Claude Code · Python · le connecteur VectCutAPI · le script d'adaptation (ressources de la formation) · 30 minutes*
+
+*[Note de production : seul Windows a été testé. Sur Mac : [À CONFIRMER SUR UN MAC : chemin des brouillons et fonctionnement du script d'adaptation].]*
 
 🖥️ **Étapes (1 : installer Claude pour ordinateur) :**
 1. Va sur le site officiel de Claude et télécharge l'application pour ordinateur (Windows ou Mac).
 2. Installe-la et connecte-toi à ton compte Claude.
 3. Selon ton abonnement, certaines fonctions de connecteurs peuvent être limitées : vérifie dans ton compte.
 
-🖥️ **Étapes (2 : installer le connecteur CapCut) :**
-1. Ouvre la page officielle du connecteur CapCut que je te donne dans le guide d'installation (bonus). **[À CONFIRMER SUR LE PC DU CLIENT : nom et lien du connecteur.]**
-2. Installe les outils dont il a besoin, si la page le demande (par exemple Python ou Node.js, depuis leurs sites officiels). **[À CONFIRMER : prérequis exacts.]**
-3. Installe le connecteur en suivant la commande ou le fichier indiqué sur la page. **[À CONFIRMER : commande exacte.]**
-4. Si le connecteur est proposé comme extension à installer en un clic dans Claude, préfère cette option : c'est la plus simple.
+🖥️ **Étapes (2 : installer le connecteur VectCutAPI) :**
+1. Installe Python, version 3.10 ou plus récente, depuis le site officiel python.org. *[À CONFIRMER SUR LE PC : FFmpeg est-il obligatoire pour le connecteur, ou seulement conseillé ? Pendant le test, il a servi à fabriquer les clips d'essai.]*
+2. Crée un dossier rien que pour le connecteur, par exemple dans tes Documents : « connecteur-capcut ». Pas dans le dossier de CapCut, pas dans le dossier de tes vidéos.
+3. Télécharge le connecteur depuis sa page, github.com/sun-guannan/VectCutAPI, dans ce dossier. Prends la version indiquée dans le guide d'installation (bonus) : c'est celle que j'ai testée. **[À FINALISER : commande exacte de téléchargement de la version testée.]**
+4. Dans ce dossier, crée un Python isolé (on dit un « venv ») et installe ce dont le connecteur a besoin. **[À FINALISER : commandes exactes.]**
+5. Ne change pas les réglages d'envoi vers internet : par défaut, ils sont désactivés, et tout reste sur ton ordinateur.
+
+🎥 **Texte :**
+
+Un Python isolé, c'est comme une boîte fermée. Tout ce que le connecteur installe reste dans sa boîte, dans son dossier. Ça ne touche pas au reste de ton ordinateur. Et si un jour tu veux tout enlever, tu supprimes le dossier du connecteur, c'est fini.
+
+Petit conseil : si tu as Claude Code, tu peux lui demander de faire cette installation à ta place, en lui donnant le guide. C'est comme ça que je l'ai fait. Mais lis chaque commande avant de l'accepter.
 
 🖥️ **Étapes (3 : déclarer le connecteur dans Claude) :**
 1. Dans l'application Claude, ouvre les paramètres. Cherche la partie « Développeur » ou « Extensions » (le nom peut varier).
-2. Clique sur l'option pour modifier la configuration, ou pour ajouter un connecteur ou une extension.
-3. Colle la configuration fournie dans le guide (nom du connecteur, commande, et chemin du dossier des brouillons CapCut). **[À CONFIRMER : bloc de configuration exact.]**
+2. Clique sur l'option pour modifier la configuration, ou pour ajouter un connecteur.
+3. Colle le bloc de configuration fourni dans le guide. Il dit à Claude où se trouvent le Python isolé et le programme du connecteur. **[À FINALISER : bloc de configuration exact pour l'application Claude.]**
 4. Enregistre, puis **ferme complètement Claude et rouvre-le**.
-5. Dans une nouvelle conversation, vérifie que le connecteur CapCut apparaît dans la liste des outils (souvent une icône d'outils ou de prise dans la zone de message).
+5. Dans une nouvelle conversation, ouvre la liste des outils (souvent une icône d'outils ou de prise dans la zone de message). Tu dois voir les onze outils du connecteur.
+
+✍️ *Afficher : Les 11 outils : create_draft · add_video · add_audio · add_image · add_text · add_subtitle · add_effect · add_sticker · add_video_keyframe · get_video_duration · save_draft*
 
 🎥 **Texte :**
 
-Le chemin du dossier des brouillons, c'est celui qu'on a noté dans la leçon 1.1. C'est là que Claude va déposer les projets. Si le chemin est faux, Claude va créer le projet… mais CapCut ne le verra jamais. C'est l'erreur la plus fréquente.
+Pas besoin de tout retenir. Les quatre qu'on utilise le plus : create_draft, pour créer le projet. add_video, pour poser un plan. add_text, pour un texte à l'écran. Et save_draft, pour enregistrer.
 
-🖥️ *Montrer où trouver le chemin dans les paramètres de CapCut, et le copier. [À CONFIRMER : chemin exact sur le PC du client.]*
+Pour les plus à l'aise avec l'ordinateur, la même chose est possible avec Claude Code, la version de Claude qui travaille directement dans les dossiers de ton ordinateur. Tu ouvres Claude Code dans le dossier de ta vidéo, tu ajoutes le connecteur avec la commande donnée dans le guide, et tu lui parles de la même façon. **[À FINALISER : commande exacte d'ajout du connecteur dans Claude Code.]**
+
+Maintenant, le point le plus important de cette leçon. Écoute bien.
+
+Le connecteur fabrique des brouillons dans l'ancien format de CapCut. Mais CapCut dix utilise un format plus récent. Résultat, quand j'ai fait le test : le projet apparaissait bien dans la liste de CapCut… mais avec une durée de zéro seconde. Et il ne s'ouvrait pas.
+
+La solution, c'est une petite étape en plus : l'adaptation. Je te fournis un script d'adaptation dans les ressources de la formation. Il fait deux choses. Un : il met le brouillon au format de CapCut dix. Deux : il le dépose dans ton dossier de brouillons, celui de la leçon 1.1. Avec cette étape, chez moi, le projet s'ouvre. Et CapCut le réenregistre avec tout son contenu : le format vertical, la durée, les plans, le titre.
+
+✍️ *Afficher : Claude + connecteur → brouillon (ancien format) → script d'adaptation → CapCut 10 ✅*
 
 🎥 **Texte :**
 
-Pour les plus à l'aise avec l'ordinateur, la même chose est possible avec Claude Code, la version de Claude qui travaille directement dans les dossiers de ton ordinateur. Tu ouvres Claude Code dans le dossier de ta vidéo, tu ajoutes le connecteur avec la commande donnée dans le guide, et tu lui parles de la même façon. *[À CONFIRMER : commande d'ajout du connecteur dans Claude Code.]*
+Et pourquoi on ne laisse pas le connecteur déposer le projet lui-même dans CapCut ? Parce qu'il y a un piège. Si on lui donne le nom d'un projet qui existe déjà, le connecteur peut SUPPRIMER ce projet pour le remplacer. Ton ancien projet serait perdu. Le script, lui, refuse d'écraser un projet existant.
+
+Donc la règle, c'est : le connecteur enregistre de son côté, sans déposer. Pour ça, on lui demande toujours d'utiliser save_draft avec le réglage auto_deploy sur false. Et ensuite, c'est le script qui dépose.
+
+✍️ *Afficher les règles de sécurité du chemin B :*
+- *CapCut fermé pendant le dépôt*
+- *Toujours save_draft avec auto_deploy: false, puis dépôt avec le script d'adaptation (il refuse d'écraser un projet)*
+- *Toujours un nouveau nom de projet*
+- *Ne supprime pas le dossier des médias du brouillon*
+- *Ignore les liens « draft_url » vers un site extérieur*
+- *Ne touche pas à tes anciens projets CapCut*
+- *Après chaque mise à jour de CapCut : refais le test*
+
+🎥 **Texte :**
+
+Je t'explique les quatre dernières.
+
+Le dossier des médias : quand le connecteur crée un brouillon, il garde une copie de tes vidéos dans son propre dossier. Le projet CapCut va chercher les vidéos là-bas. Si tu supprimes ce dossier, le projet aura des médias manquants. Alors tu le gardes tant que tu travailles sur le projet.
+
+Les liens « draft_url » : parfois, le connecteur renvoie un lien vers un site internet. Chez toi, en local, il ne sert à rien. Ne clique pas dessus.
+
+Tes anciens projets : certains projets CapCut, surtout les plus anciens, sont enregistrés dans un format chiffré, illisible. On n'y touche pas. Le chemin B sert uniquement à créer des projets nouveaux.
+
+Et les mises à jour : tout ça dépend de ta version de CapCut. Après chaque mise à jour de CapCut, refais le petit test avant de lancer un vrai projet.
 
 Maintenant, le test. Le moment de vérité.
 
 🖥️ **Étapes (4 : tester) :**
-1. Ferme CapCut (certains connecteurs demandent que CapCut soit fermé pendant la création du brouillon).
+1. Ferme CapCut complètement.
 2. Dans Claude, envoie le prompt de test ci-dessous.
-3. Accepte l'utilisation de l'outil CapCut quand Claude te le demande, après avoir lu ce qu'il va faire.
-4. Ouvre CapCut. Le nouveau projet doit apparaître dans la liste des projets.
-5. Ouvre-le. Vérifie que les plans, le texte et la durée sont bons, et que la lecture marche.
+3. Accepte l'utilisation des outils quand Claude te le demande, après avoir lu ce qu'il va faire. Vérifie que save_draft est bien utilisé avec auto_deploy: false.
+4. Lance le script d'adaptation pour déposer « TEST-connexion » dans ton dossier de brouillons CapCut. **[À FINALISER : commande exacte pour lancer le script d'adaptation.]** Avec Claude Code, tu peux demander à Claude de le lancer : lis la commande avant d'accepter.
+5. Ouvre CapCut. Le projet « TEST-connexion » doit apparaître dans la liste, avec une durée qui n'est pas zéro.
+6. Ouvre-le. Vérifie que les plans, le texte et la durée sont bons, et que la lecture marche.
 
 ```
-Avec le connecteur CapCut, crée un brouillon de projet CapCut nommé « TEST-connexion ».
+Avec le connecteur CapCut (VectCutAPI), crée un brouillon de projet nommé « TEST-connexion ».
 Format vertical 9:16, 1080x1920.
 Utilise ces fichiers dans cet ordre : [CHEMIN DU DOSSIER]/01-xxx.mp4, [CHEMIN]/02-xxx.mp4, [CHEMIN]/03-xxx.mp4.
 Chaque plan dure 3 secondes. Ajoute un texte « Test réussi » au début.
+Pour enregistrer, utilise save_draft avec auto_deploy: false. Ne dépose rien dans CapCut : je le ferai avec le script d'adaptation.
+N'utilise jamais le nom d'un projet CapCut qui existe déjà. Ne m'envoie pas de lien vers un site extérieur.
 Avant de lancer, explique-moi en 3 lignes ce que tu vas faire.
-Après, dis-moi où le brouillon a été enregistré.
+Après, dis-moi dans quel dossier le brouillon a été enregistré.
 ```
 
 🎥 **Texte :**
 
-Regarde : j'ouvre CapCut… et le projet « TEST-connexion » est là. [*Ouvrir, lire.*] Les trois plans, le texte. Ça marche.
+Regarde : j'ouvre CapCut… et le projet « TEST-connexion » est là. [*Ouvrir, lire.*] Les trois plans, le texte, neuf secondes. Ça marche.
 
-Et si ça ne marche pas ? Les trois causes les plus fréquentes :
+Et si ça ne marche pas ? Les quatre causes les plus fréquentes :
 
-Un : le projet n'apparaît pas. Vérifie le chemin du dossier des brouillons, et redémarre CapCut.
+Un : le projet apparaît avec zéro seconde, et il ne s'ouvre pas. C'est la sortie brute du connecteur, sans l'étape d'adaptation. Ferme CapCut, et dépose le brouillon avec le script d'adaptation, sous un nouveau nom. Si ça arrive juste après une mise à jour de CapCut, le script n'est peut-être plus adapté : regarde le guide, je le mets à jour.
 
-Deux : le projet apparaît mais ne s'ouvre pas, ou les médias sont manquants. Souvent, c'est un problème de compatibilité avec ta version de CapCut, ou des noms de fichiers avec des accents ou des espaces. Renomme tes fichiers, réessaie. Si ça persiste, regarde dans le guide quelles versions de CapCut sont compatibles.
+Deux : le projet n'apparaît pas du tout. Vérifie le chemin du dossier des brouillons, celui de la leçon 1.1. Vérifie que CapCut était bien fermé pendant le dépôt. Puis rouvre CapCut.
 
-Trois : Claude ne voit pas le connecteur. Ferme complètement Claude et rouvre-le, puis vérifie la configuration.
+Trois : le projet s'ouvre, mais des médias sont manquants. Le dossier des médias du brouillon a peut-être été déplacé ou supprimé. Ou tes noms de fichiers ont des accents ou des espaces. Renomme tes fichiers, et refais le test.
 
-✍️ *Afficher : Projet absent → chemin des brouillons · Projet cassé → version de CapCut / noms de fichiers · Connecteur absent → redémarrer Claude*
+Quatre : Claude ne voit pas le connecteur. Ferme complètement Claude et rouvre-le, puis vérifie le bloc de configuration.
+
+✍️ *Afficher : 0 seconde → script d'adaptation · Projet absent → chemin des brouillons + CapCut fermé · Médias manquants → dossier des médias / noms de fichiers · Connecteur absent → redémarrer Claude*
 
 🎥 **Texte :**
 
 Et si après tout ça, ça ne marche toujours pas chez toi ? Ce n'est pas grave du tout. Le chemin C t'attend dans la leçon suivante, et tu pourras suivre toute la formation avec. Poste aussi ton message d'erreur dans le groupe d'entraide.
 
-**🎯 Exercice :** installe Claude pour ordinateur et le connecteur CapCut en suivant le guide. Fais le test « TEST-connexion ». Fais une capture d'écran du projet ouvert dans CapCut et partage-la dans le groupe d'entraide.
+**🎯 Exercice :** installe Claude pour ordinateur (ou Claude Code) et le connecteur VectCutAPI en suivant le guide. Fais le test « TEST-connexion » : brouillon enregistré avec auto_deploy: false, puis déposé avec le script d'adaptation, CapCut fermé. Fais une capture d'écran du projet ouvert dans CapCut et partage-la dans le groupe d'entraide.
 
 ---
 
@@ -494,7 +557,7 @@ Récapitulons. À la fin de ce module, tu dois avoir au moins un chemin qui marc
 
 ✍️ *Afficher la checklist :*
 - ☐ Chemin A : CapCut trouvé dans ChatGPT + vidéo test ouverte
-- ☐ Chemin B : connecteur visible dans Claude + brouillon « TEST-connexion » ouvert dans CapCut
+- ☐ Chemin B : 11 outils visibles dans Claude + brouillon « TEST-connexion » déposé avec le script d'adaptation et ouvert dans CapCut
 - ☐ Chemin C : recette de montage obtenue et exécutée
 
 🎥 **Texte :**
@@ -655,7 +718,7 @@ Adaptation selon ton chemin :
 
 Chemin A, ChatGPT avec CapCut : tu envoies tes fichiers dans la conversation avec ce prompt, et tu commences par « Utilise CapCut pour… ».
 
-Chemin B, Claude avec le connecteur : tu donnes les chemins complets de tes fichiers sur ton ordinateur, et tu commences par « Avec le connecteur CapCut, crée un brouillon nommé… ».
+Chemin B, Claude avec le connecteur : tu donnes les chemins complets de tes fichiers sur ton ordinateur, tu commences par « Avec le connecteur CapCut, crée un brouillon nommé… » avec un nom tout neuf, et tu termines par « Enregistre avec save_draft et auto_deploy: false ». Le dépôt dans CapCut, c'est le script d'adaptation qui s'en charge, comme à la leçon 2.3.
 
 Chemin C : tu termines par « Donne-moi la recette de montage numérotée pour faire tout ça moi-même dans CapCut ».
 
@@ -742,10 +805,11 @@ Le grand moment. On envoie tout, et l'IA monte.
 3. Attends la fin. Ouvre le projet dans CapCut avec le lien ou le bouton proposé (le nom peut varier).
 
 🖥️ **Étapes (chemin B) :**
-1. Ferme CapCut si ton connecteur le demande.
-2. Dans Claude, colle ton prompt de montage avec le chemin de ton dossier et un nom de projet, par exemple « JUS-v1 ».
-3. Lis le résumé, valide, et accepte l'utilisation de l'outil CapCut après avoir lu ce qu'il va faire.
-4. Ouvre CapCut, puis le projet « JUS-v1 » dans la liste.
+1. Ferme CapCut complètement.
+2. Dans Claude, colle ton prompt de montage avec le chemin de ton dossier et un nom de projet tout neuf, par exemple « JUS-v1 ». Termine par : « Enregistre avec save_draft et auto_deploy: false, ne dépose rien dans CapCut. »
+3. Lis le résumé, valide, et accepte l'utilisation des outils après avoir lu ce qu'ils vont faire.
+4. Dépose « JUS-v1 » dans CapCut avec le script d'adaptation (fourni dans les ressources de la formation), comme à la leçon 2.3. **[À FINALISER : commande exacte pour lancer le script d'adaptation.]**
+5. Ouvre CapCut, puis le projet « JUS-v1 » dans la liste. S'il affiche zéro seconde, l'étape d'adaptation a été oubliée : refais le dépôt avec le script, sous un nouveau nom.
 
 🖥️ **Étapes (chemin C) :**
 1. Colle ton prompt de montage, terminé par « Donne-moi la recette numérotée ».
@@ -758,7 +822,7 @@ J'ouvre CapCut… et voilà mon projet. [*Ouvrir, lire en entier.*]
 Maintenant, on ne publie pas tout de suite. On vérifie. Je lis la vidéo une fois en entier, sans rien toucher, avec un papier à côté. Et je note ce qui ne va pas, avec les secondes.
 
 ✍️ *Afficher la grille de vérification :*
-- ☐ Le projet s'ouvre et se lit sans média manquant
+- ☐ Le projet s'ouvre, sa durée n'est pas zéro, et il se lit sans média manquant
 - ☐ L'ordre des plans est bon
 - ☐ Pas de coupe au milieu d'un mot
 - ☐ Les textes sont justes (prix, numéro, nom)
@@ -788,6 +852,8 @@ Garde tout le reste identique. Nomme le projet « [NOM]-v2 ».
 Remarque : « garde tout le reste identique ». Sinon, l'IA risque de tout refaire, et de casser ce qui marchait.
 
 Et nomme chaque version : v1, v2, v3. Ne remplace jamais une version qui marche. Si la v3 est moins bonne, tu reviens à la v2.
+
+Sur le chemin B, c'est encore plus important. Si tu redonnes au connecteur le nom d'un projet qui existe, il peut le supprimer. Alors chaque version a un nouveau nom, Claude enregistre avec auto_deploy: false, et tu déposes avec le script d'adaptation, qui refuse d'écraser un projet existant.
 
 ✍️ *Afficher : Corrections précises + « garde le reste identique » + une version = un nom*
 
@@ -1201,11 +1267,14 @@ Nom du projet : « PUB-formation-v1 ». Avant de monter, résume ton plan en 5 l
 Étapes quatre et cinq : on envoie, l'IA monte. Je te montre avec le chemin B, Claude avec le connecteur. Si tu es sur le chemin A ou C, tu fais exactement la même chose avec ton chemin.
 
 🖥️ **Étapes :**
-1. Ferme CapCut si ton connecteur le demande.
-2. Colle le prompt de montage dans Claude. Lis le résumé en 5 lignes.
-3. Corrige si besoin, puis « C'est bon, monte ». Accepte l'utilisation de l'outil après avoir lu ce qu'il va faire.
-4. Ouvre CapCut. Ouvre « PUB-formation-v1 ».
-5. Lis la pub en entier, une fois, sans rien toucher, en notant les problèmes avec les secondes.
+1. Ferme CapCut complètement.
+2. Colle le prompt de montage dans Claude, avec à la fin : « Enregistre avec save_draft et auto_deploy: false, ne dépose rien dans CapCut. » Lis le résumé en 5 lignes.
+3. Corrige si besoin, puis « C'est bon, monte ». Accepte l'utilisation des outils après avoir lu ce qu'ils vont faire.
+4. Dépose « PUB-formation-v1 » dans CapCut avec le script d'adaptation (fourni dans les ressources de la formation). **[À FINALISER : commande exacte pour lancer le script d'adaptation.]**
+5. Ouvre CapCut. Ouvre « PUB-formation-v1 ». Vérifie d'abord que sa durée n'est pas zéro seconde.
+6. Lis la pub en entier, une fois, sans rien toucher, en notant les problèmes avec les secondes.
+
+*[Note de production : le test du 19/12/2026 a validé create_draft, add_video, add_text et save_draft avec CapCut 10. Les images (add_image), l'audio (add_audio) et les zooms (add_video_keyframe) n'ont pas encore été testés. [À CONFIRMER SUR LE PC : refaire le montage de la pub avec les 6 images d'Awa, la voix off et la musique, puis vérifier dans CapCut 10 que les images, le son et les zooms sont bien là après l'adaptation.]]*
 
 🎥 **Texte :**
 
@@ -1220,9 +1289,12 @@ Merci. Fais « PUB-formation-v2 » avec ces corrections :
 1. [CORRECTION PRÉCISE AVEC LES SECONDES]
 2. [CORRECTION PRÉCISE]
 Garde tout le reste identique.
+Enregistre avec save_draft et auto_deploy: false, sous ce nouveau nom. Ne touche pas à « PUB-formation-v1 ».
 ```
 
 🎥 **Texte :**
+
+Remarque : un nouveau nom pour la version deux, et toujours auto_deploy sur false. Comme ça, la version un reste intacte. Ensuite, CapCut fermé, je dépose la version deux avec le script d'adaptation.
 
 Et si tu es sur le chemin C, la recette te fait faire tout ça toi-même : placer les images, les caler sur la voix, faire les zooms avec les images clés. Ça prend un peu plus de temps, mais le résultat est le même.
 
@@ -1428,4 +1500,8 @@ La première vidéo t'a pris du temps. La dixième ira deux fois plus vite. Merc
 
 ---
 
-*Fin des scripts. À compléter avant le tournage avec les détails testés sur le PC du client (leçons 1.1, 2.3, 4.3, 8.2) : nom et lien du connecteur MCP CapCut, prérequis, commande d'installation, bloc de configuration Claude, chemin des brouillons, versions de CapCut compatibles. À revérifier le jour J : disponibilité de CapCut dans ChatGPT dans le pays, noms exacts des menus, fonctions qui portent la couronne, prix de CapCut Pro affiché dans l'application.*
+*Fin des scripts. Mis à jour le 20/12/2026 avec le test réel du 19/12/2026 sur le PC de Fabrice (Windows, CapCut 10.0.0.4298) : connecteur VectCutAPI (github.com/sun-guannan/VectCutAPI, communautaire, non officiel, gratuit, licence Apache-2.0, version figée e19f9824d1, dossier à part avec Python isolé, aucun compte ni clé, 11 outils) ; brouillons dans C:\Users\<nom>\AppData\Local\CapCut\User Data\Projects\com.lveditor.draft\ (dossier caché, modifiable dans les réglages de CapCut) ; sortie brute = projet à 0 s qui ne s'ouvre pas, version passée par le script d'adaptation (deposer_test.py) = projet qui s'ouvre avec tout son contenu. Leçons concernées : 1.1, 2.1, 2.3, 4.1, 4.3, 8.2.*
+
+*Reste à finaliser avant le tournage : [À FINALISER] commandes exactes de téléchargement de la version testée, de création du venv et d'installation, bloc de configuration pour l'application Claude, commande d'ajout dans Claude Code, commande pour lancer le script d'adaptation. [À CONFIRMER SUR LE PC] nom de l'option « emplacement des brouillons » dans les réglages de CapCut 10, FFmpeg obligatoire ou non, déclaration permanente du connecteur dans Claude (non testée), images + audio + zooms (pub du module 8, non testés), chemin et fonctionnement sur Mac. Tout dépend de la version de CapCut : refaire le test « TEST-connexion » après chaque mise à jour de CapCut, et avant chaque tournage.*
+
+*À revérifier le jour J : disponibilité de CapCut dans ChatGPT dans le pays, noms exacts des menus, fonctions qui portent la couronne, prix de CapCut Pro affiché dans l'application.*

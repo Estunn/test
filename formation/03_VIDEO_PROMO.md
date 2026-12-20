@@ -98,7 +98,7 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 >
 > 💰 **Prix de lancement : 15 000 FCFA au lieu de 25 000.**
 > ⭐ Option Premium : 30 000 FCFA au lieu de 50 000, avec la correction personnalisée de ta vidéo finale.
-> 💳 Paiement Mobile Money accepté.
+> 💳 Paiement Mobile Money ou carte, sur ma boutique Chariow.
 > 👉 Clique sur « Envoyer un message » et reçois ton lien d'accès.
 >
 > ℹ️ À savoir : il faut un ordinateur (Windows ou Mac) pour connecter l'IA à CapCut. L'app CapCut dans ChatGPT n'est pas encore disponible dans tous les pays, et le connecteur pour Claude est un outil communautaire non officiel qui dépend de ta version de CapCut. Si aucune connexion ne marche chez toi, la formation te donne une méthode sans connecteur : l'IA te dicte le montage, tu l'exécutes dans CapCut. Certaines fonctions de CapCut dépendent de ton appareil, de ton pays et de ton offre : la formation te montre aussi comment t'en sortir sans elles.

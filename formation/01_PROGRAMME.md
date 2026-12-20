@@ -18,7 +18,7 @@
 
 **Honnêteté (dit clairement dans la formation) :**
 - **Chemin officiel :** l'app **CapCut dans ChatGPT** (app ChatGPT pour ordinateur), d'abord lancée aux États-Unis : pas encore disponible partout.
-- **Chemin communautaire :** **Claude (application ordinateur) ou Claude Code + un connecteur MCP CapCut** créé par la communauté, qui fabrique des brouillons de projet CapCut sur ton PC. Ce n'est **pas officiel**, ça **dépend de ta version de CapCut**, et il faut **toujours vérifier que le brouillon s'ouvre**.
+- **Chemin communautaire :** **Claude (application ordinateur) ou Claude Code + un connecteur MCP CapCut** créé par la communauté, qui fabrique des brouillons de projet CapCut sur ton PC. Connecteur testé : **VectCutAPI** (gratuit, sans compte ni clé). Ce n'est **pas officiel**, ça **dépend de ta version de CapCut** (avec CapCut 10, il faut une étape d'adaptation, faite par un petit script fourni avec la formation), et il faut **toujours vérifier que le brouillon s'ouvre**.
 - **Chemin universel :** si aucun connecteur ne marche chez toi, l'IA te donne une « recette de montage » que tu exécutes dans CapCut. Personne n'est laissé de côté.
 - Dans CapCut, certaines fonctions IA sont gratuites, d'autres Pro (couronne), et la liste change : on t'apprend à la repérer et on te donne **toujours un plan B gratuit**.
 - ChatGPT ne génère pas de vidéo (Sora est fermé) : l'IA **monte** tes images, elle ne les invente pas.
@@ -82,7 +82,7 @@
 
 ## Bonus inclus
 - 📄 **100 prompts pour monter avec l'IA dans CapCut** : scripts parlés, plans de montage, prompts de montage à envoyer à ChatGPT / Claude, analyse de vidéos de référence, demandes de corrections, sous-titres, textes à l'écran, musique, textes de publication, réponses aux commentaires.
-- 📄 **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP), mis à jour quand les outils changent.
+- 📄 **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP VectCutAPI) + **script d'adaptation pour CapCut 10** (dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent.
 - 📄 **Fiche « Couronne ou pas ? »** : fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli).
 - 📄 **Modèle de plan de montage** (Google Sheets) + **checklist d'export** par plateforme.
 - 🎁 **Groupe WhatsApp / Telegram d'entraide** (inclus dès l'offre Essentiel), notamment pour l'aide à l'installation.
