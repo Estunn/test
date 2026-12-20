@@ -1,12 +1,13 @@
 # Communication de lancement
 ### Formation « Monte tes vidéos avec l'IA dans CapCut » · Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies
 
-**Rédigé le 20/12/2026 par la communication · Destinataire : marketing, puis directeur général.**
-Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4 h 25, bonus, prix). Pub et voix off : `03_VIDEO_PROMO.md` et `03b_VOIX_OFF_promo.txt`. Test du connecteur : `SUIVI_PRODUCTION.md`, fiche du 19/12/2026.
+**Rédigé le 20/12/2026 par la communication · Relu et complété par le marketing le 20/12/2026 (voir sa fiche dans `SUIVI_PRODUCTION.md`) · Destinataire : directeur général.**
+Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4 h 27, bonus, prix). Pub et voix off : `03_VIDEO_PROMO.md` et `03b_VOIX_OFF_promo.txt`. Test du connecteur : `SUIVI_PRODUCTION.md`, fiche du 19/12/2026.
 
 > **Règles appliquées dans tout ce document**
 > - **Prix :** Essentiel **15 000 FCFA** (prix de lancement, ≈ 23 €) au lieu de 25 000 FCFA ; Premium **30 000 FCFA** (≈ 46 €) au lieu de 50 000 FCFA. Rien d'autre.
-> - **Pas de fausse urgence :** pas de « places limitées », pas de compte à rebours, pas de « dernière chance » inventée. Une date de fin du prix de lancement ne sera écrite que si Fabrice en fixe une vraie et la respecte (emplacement prévu : `[DATE DE FIN DÉCIDÉE PAR FABRICE]`, sinon on supprime la phrase).
+> - **Pas de fausse urgence :** pas de « places limitées », pas de compte à rebours, pas de « dernière chance » inventée. Fabrice a fixé une vraie date de fin du prix de lancement : **31 janvier 2027 inclus** ; à partir du 1er février 2027, la formation est vendue au prix normal (25 000 / 50 000 FCFA). Cette date est la seule « échéance » qu'on cite, et elle doit être tenue.
+> - **Conditions décidées par Fabrice (20/12/2026) :** **pas de remboursement** (écrit clairement avant l'achat) ; **accès à vie** à la formation et à ses mises à jour ; Premium : **Fabrice corrige lui-même** chaque vidéo.
 > - **Pas de faux témoignages, pas de faux chiffres :** aucun avis d'élève, aucun nombre d'élèves, de vues ou de ventes, aucun « montage en X minutes ». Les seuls faits mis en avant sont ceux de la formation et du test réel du 19/12/2026.
 > - **Honnêteté sur la connexion :** un ordinateur (Windows ou Mac) est nécessaire pour connecter l'IA à CapCut. Chemin A (app CapCut dans ChatGPT) : officiel, mais pas disponible dans tous les pays. Chemin B (Claude + connecteur MCP CapCut) : **communautaire, non officiel, dépend de la version de CapCut**, il faut toujours vérifier que le brouillon s'ouvre. Chemin C (sans connecteur, l'IA te dicte la recette de montage) : marche partout.
 > - **Fonctions CapCut :** on ne dit jamais qu'une fonction précise est gratuite. On dit : « certaines sont gratuites, d'autres Pro, la liste change ; la formation te donne toujours un plan B gratuit ».
@@ -27,7 +28,7 @@ Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4
 **Connecte l'IA à CapCut : elle monte pour toi, tu retouches, tu publies.**
 
 ### Description courte (2 lignes, sous le prix)
-Tu donnes à l'IA ton script, tes vidéos brutes et ta consigne de montage. Elle prépare le montage, tu l'ouvres dans CapCut, tu retouches et tu publies. 28 leçons vidéo en français, pas à pas, pour débutants.
+Tu donnes à l'IA ton script, tes vidéos brutes et ta consigne de montage. Elle prépare le montage, tu l'ouvres dans CapCut, tu retouches et tu publies. 28 leçons vidéo en français, pas à pas, pour débutants, avec une méthode sans connecteur si la connexion ne marche pas chez toi.
 
 ### Accroche (début de la description longue)
 Tu filmes tes produits, ta boutique, ton activité… et les vidéos restent dans ton téléphone parce que le montage te bloque ?
@@ -35,6 +36,12 @@ Tu filmes tes produits, ta boutique, ton activité… et les vidéos restent dan
 Créer des vidéos avec l'IA, tout le monde en parle. Ici, on fait autre chose : **l'IA monte TES vidéos à toi, dans CapCut.** Tu lui donnes ton script, tes rushes et un prompt de montage. Elle analyse, elle prépare le projet. Toi, tu ouvres le projet dans CapCut, tu fais les retouches avec les outils IA de CapCut (sous-titres automatiques, silences, son, cadrage) et tu publies une vidéo prête à vendre.
 
 Et si la connexion ne marche pas chez toi ? Tu n'es pas laissé de côté : l'IA te dicte alors ta « recette de montage », étape par étape, et tu l'exécutes dans CapCut.
+
+### Testé avant de te le vendre
+Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé un projet de test via un connecteur communautaire : 3 clips d'essai, 12 secondes, format vertical, un titre. Le projet s'ouvre dans CapCut avec tout son contenu, **après une étape d'adaptation** que je te montre (sans elle, il ne s'ouvre pas). C'est un test court, pas encore un montage complet : je te le dis tel quel. *[Visuel : capture réelle du projet ouvert dans CapCut, la même que celle du calendrier J3.]*
+
+### Qui t'accompagne
+*[À COMPLÉTER par Fabrice : 2 ou 3 phrases vraies sur toi (ce que tu fais, depuis quand tu montes des vidéos ou formes des gens, ce que tu as déjà produit), avec une photo réelle. Pas de chiffre qui ne soit pas vérifiable. Si tu préfères ne rien mettre, supprimer ce bloc.]*
 
 ### C'est pour toi si…
 - tu es **commerçant(e), créateur ou créatrice, formateur, formatrice ou community manager**, en Afrique francophone ou ailleurs ;
@@ -68,12 +75,12 @@ Et si la connexion ne marche pas chez toi ? Tu n'es pas laissé de côté : l'IA
 6. Ouvrir le projet dans CapCut et retoucher toi-même
 7. Exporter et publier
 
-### Le programme (10 modules · 28 leçons vidéo de 6 à 12 min · environ 4 h 25)
+### Le programme (10 modules · 28 leçons vidéo de 6 à 14 min · environ 4 h 27)
 | Module | Contenu | Leçons | Durée |
 |---|---|---|---|
 | 0. Bienvenue | La démo : je donne mes rushes à l'IA, elle monte dans CapCut. La méthode en 7 étapes, et ce qui est officiel ou non. | 2 | 13 min |
 | 1. Préparer ton poste de montage | Installer CapCut (ordinateur et téléphone), gratuit ou Pro : repérer la couronne, ranger tes rushes, réglages d'export. | 3 | 24 min |
-| 2. Connecter l'IA à CapCut (le cœur) | Les 3 chemins. Chemin A : CapCut dans ChatGPT. Chemin B : Claude + connecteur MCP CapCut, installation pas à pas. Chemin C : sans connecteur. Le test de connexion. | 4 | 39 min |
+| 2. Connecter l'IA à CapCut (le cœur) | Les 3 chemins. Chemin A : CapCut dans ChatGPT. Chemin B : Claude + connecteur MCP CapCut, installation pas à pas. Chemin C : sans connecteur. Le test de connexion. | 4 | 41 min |
 | 3. Écrire le script avec l'IA | Le script parlé qui accroche. Du script au plan de montage. | 2 | 18 min |
 | 4. Le prompt de montage et l'envoi des rushes | Écrire le prompt. Envoyer rushes et vidéos de référence. L'IA monte, tu ouvres le projet et tu demandes des corrections. | 3 | 32 min |
 | 5. Retoucher : coupes et sous-titres IA | Vérifier le brouillon, couper, enlever les silences. Sous-titres automatiques. Le style qui retient. | 3 | 29 min |
@@ -104,10 +111,12 @@ Les 28 leçons (modules 0 à 9) + les 100 prompts pour monter avec l'IA dans Cap
 Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan.
 
 Paiement sécurisé sur Chariow, par **Mobile Money ou carte bancaire** (les moyens disponibles dans ton pays s'affichent sur la page de paiement).
-*[Si Fabrice fixe une vraie date de fin du prix de lancement : « Prix de lancement valable jusqu'au [DATE DE FIN DÉCIDÉE PAR FABRICE]. » Sinon, ne rien écrire.]*
+**Prix de lancement valable jusqu'au 31 janvier 2027 inclus.** À partir du 1er février 2027 : 25 000 FCFA (Essentiel) et 50 000 FCFA (Premium).
+**Accès à vie** à la formation et à ses mises à jour.
+**Pas de remboursement :** c'est un produit numérique, accessible dès le paiement confirmé. Lis bien la page, la liste « Ce n'est pas pour toi si… » et la foire aux questions, et pose-moi tes questions sur WhatsApp **avant** de payer. Si tu as payé et que tu n'as pas accès, ce n'est pas un remboursement qu'il te faut : écris-moi, je règle ton accès.
 
 ### Ce que je te garantis vraiment
-- **La méthode complète en 28 leçons**, telles que décrites dans le programme ci-dessus.
+- **La méthode complète en 28 leçons**, telles que décrites dans le programme ci-dessus, **accessibles à vie**, mises à jour comprises.
 - **Une solution pour chaque situation de connexion :** si l'app officielle n'est pas disponible dans ton pays et si le connecteur ne marche pas avec ta version de CapCut, le chemin C (l'IA te dicte la recette de montage) marche partout.
 - **Un plan B gratuit** pour chaque fonction de CapCut qui peut porter la couronne.
 - **Un guide des connecteurs mis à jour** quand les outils changent.
@@ -116,7 +125,7 @@ Paiement sécurisé sur Chariow, par **Mobile Money ou carte bancaire** (les moy
 
 **Ce que je ne peux pas te garantir (et personne ne le peut honnêtement) :** que l'app CapCut dans ChatGPT arrive dans ton pays à une date précise, qu'un connecteur communautaire marche avec toutes les futures versions de CapCut, ni un nombre de vues ou de ventes.
 
-*[À COMPLÉTER par Fabrice avant publication, et seulement si c'est vrai : politique de remboursement (oui / non, délai, conditions) et durée d'accès aux leçons. Ne rien écrire tant que ce n'est pas décidé.]*
+**Conditions, écrites avant que tu paies :** accès à vie à la formation et à ses mises à jour ; **pas de remboursement** une fois l'achat fait. C'est pour ça que je te dis tout ici, limites comprises.
 
 ### Foire aux questions
 
@@ -155,13 +164,19 @@ Non, ce n'est pas obligatoire. Dans CapCut, certaines fonctions IA sont gratuite
 Ça dépend du chemin. Avec le chemin A, tes fichiers passent par ChatGPT et CapCut, comme pour tout service en ligne. Avec le chemin B, le connecteur fabrique le projet directement sur ton ordinateur : tes vidéos restent dans tes dossiers, seuls tes messages à Claude (et ce que tu choisis de lui montrer) passent par Internet. Avec le chemin C, tu choisis ce que tu envoies à l'IA (un script, des captures, une vidéo).
 
 **Combien de temps faut-il ?**
-28 leçons de 6 à 12 minutes, environ 4 h 25 au total. Le parcours est pensé pour être suivi en 7 jours, mais tu avances à ton rythme. Prévois du temps en plus pour les exercices : c'est en les faisant que tu progresses.
+28 leçons de 6 à 14 minutes, environ 4 h 27 au total. Le parcours est pensé pour être suivi en 7 jours, mais tu avances à ton rythme. Prévois du temps en plus pour les exercices : c'est en les faisant que tu progresses.
 
 **Quelle différence entre Essentiel et Premium ?**
-Les deux donnent accès à toutes les leçons, aux 100 prompts, au guide, aux fiches et au groupe d'entraide. Le Premium ajoute la **correction personnalisée de ta vidéo finale** par Fabrice, avec un retour plan par plan.
+Les deux donnent accès à toutes les leçons, aux 100 prompts, au guide, aux fiches et au groupe d'entraide. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan. *[Délai de retour : à confirmer par Fabrice avant publication, par exemple « sous 7 jours après réception de ta vidéo ». Ne rien écrire tant qu'il ne l'a pas confirmé.]*
+
+**Puis-je être remboursé ?**
+Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi sur WhatsApp avant de payer : [NUMÉRO WHATSAPP DE FABRICE]. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi : je règle ton accès.
+
+**Combien de temps je garde l'accès ?**
+À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent).
 
 **Comment je reçois la formation après le paiement ?**
-Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès. Le lien du groupe d'entraide est donné avec l'accès. *[Le marketing précise ici le mode de livraison exact configuré sur Chariow : e-mail, espace client, page de remerciement.]*
+Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide est dans la première leçon, « Commence ici ». Un souci d'accès ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
 
 **Et si CapCut fait une mise à jour et que le connecteur ne marche plus ?**
 Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux poser ta question dans le groupe d'entraide.
@@ -170,7 +185,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 **Texte :** Tes vidéos méritent mieux que de dormir dans ton téléphone. Laisse l'IA préparer le montage, et garde la touche finale.
 **Bouton :** Je commence pour 15 000 FCFA
 **Bouton Premium :** Je prends le Premium (30 000 FCFA)
-**Sous le bouton :** Paiement Mobile Money ou carte · Ordinateur nécessaire pour la connexion · Méthode sans connecteur incluse
+**Sous le bouton :** Prix de lancement jusqu'au 31 janvier 2027 · Paiement Mobile Money ou carte · Accès à vie dans ton espace client Chariow dès le paiement confirmé · Pas de remboursement · Ordinateur nécessaire pour la connexion · Méthode sans connecteur incluse
 
 ---
 
@@ -184,7 +199,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 - les réponses rapides sont prêtes (lien Chariow, résumé du programme, phrase « ordinateur nécessaire pour la connexion IA ↔ CapCut ») ;
 - la pub est montée (accroches A, B, C, D).
 
-**Principes :** une idée par jour, publiée sur les 4 canaux (adaptée au format). Chaque publication renvoie vers la page Chariow (lien en bio sur Instagram et TikTok, lien direct sur Facebook et WhatsApp). On montre de vrais écrans et de vraies étapes, jamais de faux résultats. Étiquette « contenu généré par IA » activée quand on utilise les images d'Awa ou la voix clonée. Le boost payant suit le plan du marketing (7 jours) ; ce calendrier, c'est la publication organique.
+**Principes :** une idée par jour, publiée sur les 4 canaux (adaptée au format). Chaque publication renvoie vers la page Chariow (lien en bio sur Instagram et TikTok, lien direct sur Facebook et WhatsApp). On montre de vrais écrans et de vraies étapes, jamais de faux résultats. Étiquette « contenu généré par IA » activée quand on utilise les images d'Awa ou la voix clonée. Le boost payant suit le plan du marketing (`06_MARKETING.md`, sections 5 et 6) ; ce calendrier, c'est la publication organique.
 
 | Jour | Thème | Facebook | Instagram | TikTok | Statut WhatsApp |
 |---|---|---|---|---|---|
@@ -201,7 +216,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 | **J11** | Pour qui, pas pour qui | Post texte : « Cette formation n'est pas pour toi si… » (liste honnête de la page) | Carrousel | Face caméra | Message WhatsApp n° 4 (relance des personnes qui ont demandé des infos) |
 | **J12** | Pub, accroche C ou D | Pub accroche retenue par le marketing | Reel | Pub | Pub |
 | **J13** | Premium | Post : ce que contient la correction personnalisée (retour plan par plan), pour qui c'est utile | Story + carrousel | Face caméra 30 s | Présentation du Premium + lien |
-| **J14** | Récapitulatif | Post récapitulatif : programme, bonus, prix, ce qu'il faut avoir, lien. Si Fabrice a fixé une vraie date de fin du prix de lancement, la rappeler ici, sinon rien | Carrousel récapitulatif | Pub accroche gagnante | Message WhatsApp n° 5 (relance finale douce) |
+| **J14** | Récapitulatif | Post récapitulatif : programme, bonus, prix, ce qu'il faut avoir, lien. Rappeler, une seule fois et sans dramatiser, que le prix de lancement est valable jusqu'au 31 janvier 2027 inclus | Carrousel récapitulatif | Pub accroche gagnante | Message WhatsApp n° 5 (relance finale douce) |
 
 **Après J14 :** on continue avec les contenus qui ont le mieux marché (selon les vrais chiffres des plateformes), et on publie les projets d'élèves **uniquement avec leur accord écrit**, tels quels.
 
@@ -216,7 +231,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 > **Monte tes vidéos avec l'IA dans CapCut**
 > Tu donnes ton script et tes vidéos à l'IA, elle prépare le montage dans CapCut, tu retouches, tu publies.
 > 28 leçons en français · 100 prompts · groupe d'entraide
-> Prix de lancement : **15 000 FCFA** au lieu de 25 000
+> Prix de lancement : **15 000 FCFA** au lieu de 25 000, jusqu'au 31 janvier 2027
 > Ordinateur nécessaire pour la connexion IA ↔ CapCut.
 > 👉 [LIEN CHARIOW]
 
@@ -244,7 +259,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 ### Message 5 : relance finale douce (J14, uniquement aux personnes qui ont demandé des informations et n'ont pas répondu « non »)
 > Bonjour [Prénom], dernier petit message de ma part sur la formation, promis 🙂
 > Si le montage te bloque toujours, la méthode est là : l'IA prépare le montage, tu retouches dans CapCut, tu publies. Et si la connexion ne marche pas chez toi, tu as la méthode sans connecteur.
-> [Seulement si Fabrice a fixé une vraie date : « Le prix de lancement de 15 000 FCFA est valable jusqu'au [DATE DE FIN DÉCIDÉE PAR FABRICE]. »]
+> Le prix de lancement de 15 000 FCFA est valable jusqu'au 31 janvier 2027 inclus ; ensuite, ce sera 25 000 FCFA.
 > 👉 [LIEN CHARIOW]
 > Bonne continuation dans tous les cas, et bonnes ventes !
 
@@ -282,7 +297,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 > - si aucune connexion ne marche chez toi, tu as la **méthode sans connecteur** : l'IA te dicte le montage, tu l'exécutes dans CapCut. Personne n'est laissé de côté.
 >
 > **Ce que tu reçois :**
-> - 28 leçons vidéo en français (10 modules, environ 4 h 25)
+> - 28 leçons vidéo en français (10 modules, environ 4 h 27), accès à vie
 > - 100 prompts pour monter avec l'IA dans CapCut
 > - le guide d'installation des connecteurs, mis à jour quand les outils changent
 > - la fiche « Couronne ou pas ? », le modèle de plan de montage et la checklist d'export
@@ -293,7 +308,7 @@ Tu paies sur la page Chariow (Mobile Money ou carte), puis tu reçois ton accès
 > - **Premium : 30 000 FCFA** au lieu de 50 000, avec ma correction personnalisée de ta vidéo finale, plan par plan
 >
 > Paiement par Mobile Money ou carte sur ma boutique Chariow.
-> [Seulement si Fabrice a fixé une vraie date : « Le prix de lancement est valable jusqu'au [DATE DE FIN DÉCIDÉE PAR FABRICE]. »]
+> Le prix de lancement est valable jusqu'au 31 janvier 2027 inclus. Accès à vie, mises à jour comprises. Pas de remboursement : pose-moi tes questions avant d'acheter, je réponds à tout.
 >
 > 👉 **[Voir le programme complet et m'inscrire]([LIEN CHARIOW])**
 >
