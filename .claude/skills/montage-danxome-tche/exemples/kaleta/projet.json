@@ -1,0 +1,22 @@
+{
+  "dossier_clips": "/root/.claude/uploads/REMPLACER-PAR-LE-DOSSIER-DES-CLIPS",
+  "sortie": "danxome-tche-atelier-kaleta.mp4",
+  "habillage": {
+    "surtitre": "Atelier de dessin",
+    "titre": "CARNAVAL KALETA",
+    "etiquette": "École Le Joyeux Lutin",
+    "date": "Mardi 1<sup>er</sup> décembre 2026",
+    "lieu": "Cotonou",
+    "logo_evenement": "logo-kaleta.png"
+  },
+  "legendes": {
+    "theme_fr": { "etiquette": "Thème du carnaval", "texte": "« On ne peut pas m’apprendre<br>ce qui m’appartient »" },
+    "theme_fon": { "etiquette": "Thème du carnaval · en fongbé", "texte": "« É non gni tchéwé<br>si yopkovou si a »" }
+  },
+  "fin": {
+    "logo_evenement": "logo-kaleta.png",
+    "lignes": ["Du 1<sup>er</sup> au 6 décembre 2026 · Terrain Soweto"],
+    "duree": 3.5
+  },
+  "musique": { "niveau": 0.5, "sous_voix": 0.08, "ambiance": 0.25, "graine": 7 }
+}

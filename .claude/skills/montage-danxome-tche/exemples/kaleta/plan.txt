@@ -1,0 +1,18 @@
+# Montage « Atelier de dessin — Carnaval Kaleta » (version validée, 1 min 35)
+# fichier                 début  durée  son       légende
+93bbf8cd-IMG_5639.mov     1.0    5.0    coupe     -          # affiche (ouverture)
+18089e6b-IMG_5638.mov     0.5    4.0    coupe     -          # tableau noir : situe l'atelier
+cba94904-IMG_5632.mov     0.0    3.6    coupe     -
+8994f180-IMG_5633.mov     0.5    4.0    coupe     -
+93de802b-IMG_5635.mov     0.3    4.0    coupe     -
+bb26f534-IMG_5661.mov     1.4    3.8    coupe     -
+bcfaec02-IMG_5643.mov     1.0    4.5    coupe     -
+607cf3fb-IMG_5645.mov     0.3    4.0    coupe     -
+3b85ba17-IMG_5646.mov     1.0    4.5    coupe     -
+d1bdaca3-IMG_5647.mov     0.5    4.0    coupe     -
+babed049-IMG_5651.mov     0.3    3.5    coupe     -
+8ee903b7-IMG_5655.mov     1.0    4.5    coupe     -
+68aa65e0-IMG_5652.mov     0.2    3.7    coupe     -          # élèves devant l'affiche
+c93e050c-IMG_5662.mov     0.0    17.55  voix      theme_fr   # thème récité en français
+331872b2-IMG_5663.mov     0.0    15.0   voix      theme_fon  # thème récité en fongbé
+a0474c6d-IMG_5664.mov     0.0    5.6    ambiance  -          # applaudissements : fin
