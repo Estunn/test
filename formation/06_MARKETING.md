@@ -354,7 +354,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
 2. *(Supprimé : pas de groupe d'entraide, décision du 23/12/2026.)*
-3. **Présentation** : faite (05, bloc « Qui t'accompagne », depuis sa vidéo) ; reste à confirmer l'orthographe « Estunn Digit » et à fournir une photo ou la vidéo sans filigrane.
+3. **Présentation** : faite (05, bloc « Qui t'accompagne », depuis sa vidéo) ; orthographe « Estunn Digit » confirmée ; reste à fournir une photo ou la vidéo sans filigrane.
 4. **Adresse e-mail de service client** de la boutique (remplace estournedigit@gmail.com).
 5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
 6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.

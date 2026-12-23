@@ -49,7 +49,7 @@ Salut, moi c'est **Fabrice**, jeune marketeur passionné de communication digita
 Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je veux construire une vraie communauté autour du marketing et de l'IA. Cette formation, c'est ce que j'ai testé moi-même pour monter mes vidéos plus vite avec l'IA dans CapCut.
 
 *[Vidéo : `estunn_digit_pourquoi_j_ai_cree_la_page.mp4`, 38 s, ou photo réelle de Fabrice.]*
-*(Texte repris fidèlement de la vidéo de présentation de Fabrice, transcrite le 23/12/2026. Orthographe « Estunn Digit » à confirmer par Fabrice. Aucun chiffre ajouté.)*
+*(Texte repris fidèlement de la vidéo de présentation de Fabrice, transcrite le 23/12/2026. Aucun chiffre ajouté.)*
 
 ### C'est pour toi si…
 - tu es **commerçant(e), créateur ou créatrice, formateur, formatrice ou community manager**, en Afrique francophone ou ailleurs ;
