@@ -207,3 +207,10 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - **Monteur** : la v3 avec la mention d'honnêteté et « PRIX DE LANCEMENT » sur l'écran final, si Fabrice le lui confie.
   - **Constructeur de `livrable/`** : la page à reconstruire.
 - **Destinataire :** Fabrice.
+
+### [23/12/2026] Monteur vidéo : pub v3 (sans groupe d'entraide)
+- Livré : `formation/audio/promo_voix_off_Fabrice_v3.mp3` (« Voix Fabrice », eleven_v4, 34,0 s, 303 crédits, texte exact du nouveau 03b) ; `formation/montage/pub_v3.json` ; `formation/montage/pub_monte_ia_capcut_v3.mp4` (1080×1920, 36 s).
+- Corrigé par rapport à la v2 : « quatre fiches pratiques » au lieu du groupe ; écran final avec l'étiquette « PRIX DE LANCEMENT » et la mention « Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse » (outil `montage_pub.py` : champs `badge` et `note`).
+- Contrôle : images à 1, 9, 16, 25, 29 et 35 s, textes lisibles, prix correct, aucun numéro.
+- La v2 (voix et vidéo) est périmée : ne pas diffuser.
+- Destinataire : directeur général.

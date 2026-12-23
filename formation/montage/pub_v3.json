@@ -1,0 +1,465 @@
+{
+ "voice": "../audio/promo_voix_off_Fabrice_v3.mp3",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "filmes,",
+   "start": 0.24,
+   "end": 0.8
+  },
+  {
+   "text": "mais",
+   "start": 0.84,
+   "end": 0.96
+  },
+  {
+   "text": "le",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "montage",
+   "start": 1.2,
+   "end": 1.52
+  },
+  {
+   "text": "te",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "bloque ?",
+   "start": 1.76,
+   "end": 2.0
+  },
+  {
+   "text": "Tes",
+   "start": 2.507,
+   "end": 2.56
+  },
+  {
+   "text": "vidéos",
+   "start": 2.64,
+   "end": 2.96
+  },
+  {
+   "text": "dorment",
+   "start": 3.0,
+   "end": 3.28
+  },
+  {
+   "text": "dans",
+   "start": 3.307,
+   "end": 3.36
+  },
+  {
+   "text": "ton",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "text": "téléphone ?",
+   "start": 3.6,
+   "end": 4.0
+  },
+  {
+   "text": "Créer",
+   "start": 4.507,
+   "end": 4.72
+  },
+  {
+   "text": "des",
+   "start": 4.8,
+   "end": 4.88
+  },
+  {
+   "text": "vidéos",
+   "start": 4.96,
+   "end": 5.2
+  },
+  {
+   "text": "avec",
+   "start": 5.32,
+   "end": 5.44
+  },
+  {
+   "text": "l'IA,",
+   "start": 5.48,
+   "end": 6.0
+  },
+  {
+   "text": "tout",
+   "start": 6.04,
+   "end": 6.08
+  },
+  {
+   "text": "le",
+   "start": 6.12,
+   "end": 6.16
+  },
+  {
+   "text": "monde",
+   "start": 6.2,
+   "end": 6.32
+  },
+  {
+   "text": "en",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "text": "parle.",
+   "start": 6.56,
+   "end": 7.2
+  },
+  {
+   "text": "Ici,",
+   "start": 7.28,
+   "end": 7.84
+  },
+  {
+   "text": "l'IA",
+   "start": 7.88,
+   "end": 8.16
+  },
+  {
+   "text": "monte",
+   "start": 8.24,
+   "end": 8.52
+  },
+  {
+   "text": "tes",
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "text": "vidéos",
+   "start": 8.8,
+   "end": 9.04
+  },
+  {
+   "text": "à",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "text": "toi,",
+   "start": 9.32,
+   "end": 9.76
+  },
+  {
+   "text": "dans",
+   "start": 9.787,
+   "end": 9.84
+  },
+  {
+   "text": "CapCut.",
+   "start": 9.92,
+   "end": 10.8
+  },
+  {
+   "text": "Sur",
+   "start": 10.84,
+   "end": 10.88
+  },
+  {
+   "text": "ton",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "text": "ordinateur,",
+   "start": 11.28,
+   "end": 11.84
+  },
+  {
+   "text": "tu",
+   "start": 11.88,
+   "end": 11.92
+  },
+  {
+   "text": "connectes",
+   "start": 12.0,
+   "end": 12.32
+  },
+  {
+   "text": "ChatGPT",
+   "start": 12.4,
+   "end": 13.12
+  },
+  {
+   "text": "ou",
+   "start": 13.16,
+   "end": 13.2
+  },
+  {
+   "text": "Claude",
+   "start": 13.28,
+   "end": 13.68
+  },
+  {
+   "text": "à",
+   "start": 13.72,
+   "end": 13.76
+  },
+  {
+   "text": "CapCut.",
+   "start": 13.84,
+   "end": 14.64
+  },
+  {
+   "text": "Tu",
+   "start": 14.72,
+   "end": 14.8
+  },
+  {
+   "text": "envoies",
+   "start": 14.88,
+   "end": 15.04
+  },
+  {
+   "text": "ton",
+   "start": 15.12,
+   "end": 15.2
+  },
+  {
+   "text": "script,",
+   "start": 15.4,
+   "end": 15.76
+  },
+  {
+   "text": "tes",
+   "start": 15.8,
+   "end": 15.84
+  },
+  {
+   "text": "vidéos",
+   "start": 15.92,
+   "end": 16.16
+  },
+  {
+   "text": "brutes,",
+   "start": 16.24,
+   "end": 16.72
+  },
+  {
+   "text": "ta",
+   "start": 16.76,
+   "end": 16.8
+  },
+  {
+   "text": "consigne.",
+   "start": 16.88,
+   "end": 17.68
+  },
+  {
+   "text": "L'IA",
+   "start": 17.76,
+   "end": 18.08
+  },
+  {
+   "text": "analyse",
+   "start": 18.16,
+   "end": 18.8
+  },
+  {
+   "text": "et",
+   "start": 18.88,
+   "end": 18.96
+  },
+  {
+   "text": "monte.",
+   "start": 19.08,
+   "end": 19.6
+  },
+  {
+   "text": "Tu",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "text": "ouvres",
+   "start": 19.84,
+   "end": 20.0
+  },
+  {
+   "text": "le",
+   "start": 20.04,
+   "end": 20.08
+  },
+  {
+   "text": "projet",
+   "start": 20.16,
+   "end": 20.4
+  },
+  {
+   "text": "dans",
+   "start": 20.427,
+   "end": 20.48
+  },
+  {
+   "text": "CapCut,",
+   "start": 20.56,
+   "end": 21.2
+  },
+  {
+   "text": "tu",
+   "start": 21.24,
+   "end": 21.28
+  },
+  {
+   "text": "retouches,",
+   "start": 21.36,
+   "end": 22.0
+  },
+  {
+   "text": "tu",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "text": "publies.",
+   "start": 22.24,
+   "end": 22.907
+  },
+  {
+   "text": "28",
+   "start": 22.933,
+   "end": 23.2
+  },
+  {
+   "text": "leçons,",
+   "start": 23.28,
+   "end": 23.92
+  },
+  {
+   "text": "100",
+   "start": 24.0,
+   "end": 24.08
+  },
+  {
+   "text": "prompts",
+   "start": 24.16,
+   "end": 24.56
+  },
+  {
+   "text": "pour",
+   "start": 24.64,
+   "end": 24.72
+  },
+  {
+   "text": "monter",
+   "start": 24.76,
+   "end": 25.04
+  },
+  {
+   "text": "avec",
+   "start": 25.16,
+   "end": 25.28
+  },
+  {
+   "text": "l'IA",
+   "start": 25.32,
+   "end": 25.6
+  },
+  {
+   "text": "dans",
+   "start": 25.653,
+   "end": 25.76
+  },
+  {
+   "text": "CapCut,",
+   "start": 25.88,
+   "end": 26.4
+  },
+  {
+   "text": "et",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "text": "4",
+   "start": 26.6,
+   "end": 26.72
+  },
+  {
+   "text": "fiches",
+   "start": 26.76,
+   "end": 26.96
+  },
+  {
+   "text": "pratiques.",
+   "start": 27.0,
+   "end": 27.76
+  }
+ ],
+ "duration": 36.0,
+ "keywords": [
+  "CapCut.",
+  "CapCut,",
+  "l'IA",
+  "monte",
+  "monte.",
+  "toi,",
+  "28",
+  "100",
+  "Claude",
+  "ChatGPT",
+  "publies.",
+  "4",
+  "fiches"
+ ],
+ "shots": [
+  {
+   "img": "../images/01_probleme.jpg",
+   "start": 0,
+   "end": 2.45,
+   "zoom": "in"
+  },
+  {
+   "img": "../images/03_tournage.jpg",
+   "start": 2.45,
+   "end": 4.5,
+   "zoom": "in"
+  },
+  {
+   "img": "../images/02_declic.jpg",
+   "start": 4.5,
+   "end": 10.82,
+   "zoom": "out"
+  },
+  {
+   "img": "../images/04_montage.jpg",
+   "start": 10.82,
+   "end": 22.92,
+   "zoom": "in"
+  },
+  {
+   "img": "../images/05_succes.jpg",
+   "start": 22.92,
+   "end": 27.78,
+   "zoom": "in"
+  },
+  {
+   "img": "../images/06_appel_action.jpg",
+   "start": 27.78,
+   "end": 36.0,
+   "zoom": "in"
+  }
+ ],
+ "endcard": {
+  "start": 27.78,
+  "title": "MONTE TES VIDÉOS AVEC L'IA DANS CAPCUT",
+  "price": "15 000 FCFA",
+  "old": "25 000 FCFA",
+  "cta": "CLIQUE SUR « EN SAVOIR PLUS »",
+  "badge": "PRIX DE LANCEMENT",
+  "note": "Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse"
+ },
+ "fontsdir": "/root/.fonts",
+ "output": "pub_monte_ia_capcut_v3.mp4"
+}

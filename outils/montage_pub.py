@@ -61,6 +61,10 @@ def build_ass(cfg, path):
     ev.append(f"Dialogue: 2,{ts(end_start + 0.3)},{ts(total)},Price,,0,0,0,,{ec['price']}")
     ev.append(f"Dialogue: 2,{ts(end_start + 0.3)},{ts(total)},Old,,0,0,0,,{ec['old']}")
     ev.append(f"Dialogue: 2,{ts(end_start + 0.6)},{ts(total)},Cta,,0,0,0,,{ec['cta']}")
+    if ec.get("badge"):
+        ev.append(f"Dialogue: 2,{ts(end_start)},{ts(total)},Badge,,0,0,0,,{ec['badge']}")
+    if ec.get("note"):
+        ev.append(f"Dialogue: 2,{ts(end_start + 0.9)},{ts(total)},Note,,0,0,0,,{ec['note']}")
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -71,10 +75,12 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Montserrat,96,&H00FFFFFF,&H00FFFFFF,{ass_color('000000')},&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
 Style: Box,Montserrat,10,{ass_color(NIGHT, '18')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,1160,1
-Style: Title,Montserrat,64,{ass_color(SAND)},&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,60,60,1215,1
-Style: Price,Montserrat,120,{ass_color(ORANGE)},&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,60,60,1395,1
-Style: Old,Montserrat,52,{ass_color(SAND, '40')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,1,100,100,0,0,1,0,0,8,60,60,1545,1
-Style: Cta,Montserrat,58,&H00FFFFFF,&H00FFFFFF,{ass_color(GREEN)},&H00000000,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,1680,1
+Style: Title,Montserrat,64,{ass_color(SAND)},&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,60,60,1265,1
+Style: Price,Montserrat,120,{ass_color(ORANGE)},&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,60,60,1425,1
+Style: Old,Montserrat,52,{ass_color(SAND, '40')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,1,100,100,0,0,1,0,0,8,60,60,1560,1
+Style: Badge,Montserrat,44,&H00FFFFFF,&H00FFFFFF,{ass_color(ORANGE)},&H00000000,-1,0,0,0,100,100,0,0,3,14,0,8,60,60,1185,1
+Style: Note,Montserrat,32,{ass_color(SAND, '30')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,90,90,1775,1
+Style: Cta,Montserrat,58,&H00FFFFFF,&H00FFFFFF,{ass_color(GREEN)},&H00000000,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,1650,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
