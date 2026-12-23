@@ -106,3 +106,34 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - Contrôle : images extraites à 1, 9, 16, 25, 31 et 35,5 s ; sous-titres lisibles, mots-clés en couleur, écran prix correct.
 - Écarts avec la fiche de montage 03 : pas de cartes numérotées ① à ⑤ ni de musique (à ajouter dans CapCut si souhaité) ; plans calés sur la voix réelle au lieu des temps théoriques.
 - Destinataire : directeur général.
+
+### [23/12/2026] Agent : rédacteur pédagogique (ressources élèves)
+- **Livré** (dossier créé `formation/ressources/`, documents datés du 20/12/2026 comme demandé) :
+  - `GUIDE_CONNECTEURS.md` : les 3 chemins (tableau). A = app CapCut dans ChatGPT, États-Unis seulement au lancement, revérifié sur le web : aucune extension annoncée. B = VectCutAPI : non officiel, version e19f9824d1, testé sur Windows avec CapCut 10.0.0.4298, Mac pas testé. Pour B : prérequis (Python 3.10+, FFmpeg conseillé), installation dans un dossier à part avec venv, déclaration dans Claude, 8 règles de sécurité expliquées, bloc de règles à coller, test « TEST-connexion », dépannage en 9 cas (dont 0 s = adaptation oubliée, et le refus d'écraser), tableau testé / pas testé en 13 lignes. C = recette de montage. Checklist de fin de module 2.
+  - `FICHE_COURONNE.md` : comment repérer la couronne ou le badge Pro, 3 réflexes, 16 fonctions IA avec une case « couronne chez toi ? » et un plan B sans abonnement, prompt « signale le Pro ». La fiche n'affirme jamais qu'une fonction est gratuite. Prix Pro US : environ 19,99 $.
+  - `MODELE_PLAN_DE_MONTAGE.md` : fiche de la vidéo et tableau vierge (temps, image, texte, voix, son, transition), puis un exemple rempli : pub de 30 s, 9 plans, pour une boutique de pagnes fictive à Lomé (6 yards à 12 000 F, présenté comme prix d'exemple), avec le prompt du chemin C.
+  - `CHECKLIST_EXPORT.md` : checklist contenu et technique, réglages CapCut (1080p, 30 i/s, MP4), tableau pour TikTok, Reels, Shorts, Facebook (Reels et fil 4:5), statut WhatsApp, zone sûre expliquée. « Vérifie dans l'application » partout où les valeurs changent.
+- **Faits revérifiés sur le web (23/12/2026) :**
+  - Statut WhatsApp : 90 s maximum selon l'aide de WhatsApp (c'était 60 s avant).
+  - YouTube Shorts : jusqu'à 3 min.
+  - Instagram Reels : les sources se contredisent (3, 15 ou 20 min), donc aucun chiffre n'est donné.
+  - Chemin A : toujours États-Unis seulement.
+- **Rien d'inventé :** commandes et contenu du script laissés en **[À FINALISER]**.
+  - Téléchargement de la version e19f9824d1.
+  - Création du venv.
+  - Installation.
+  - Emplacement et mode d'emploi du script.
+  - Bloc de configuration pour l'application Claude.
+  - Ajout dans Claude Code.
+  - Lancement du script d'adaptation.
+  - Copie de `deposer_test.py` dans les ressources.
+- **[À CONFIRMER SUR LE PC]** :
+  - FFmpeg obligatoire ou non.
+  - Déclaration permanente du connecteur dans Claude et dans Claude Code.
+  - Endroit où le projet du chemin A apparaît (impossible à tester hors États-Unis).
+- **Points à vérifier :**
+  - Le guide n'est pas remettable aux élèves tant que les [À FINALISER] restent. Il faut le faire avec Claude Code sur le PC de Fabrice.
+  - L'exemple de pagnes est fictif : prix et quartier (Bè) sont des exemples.
+  - Les zones sûres sont données en repères approximatifs.
+  - Le bonus « 100 prompts » n'est toujours pas rédigé (hors de cette commande).
+- **Destinataire :** directeur général.
