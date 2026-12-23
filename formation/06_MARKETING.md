@@ -4,14 +4,24 @@
 **Rédigé le 20/12/2026 par le marketing · Destinataires : monteur vidéo (pour la pub), puis directeur général.**
 Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (page de vente, calendrier, messages), `03_VIDEO_PROMO.md` et `03b_VOIX_OFF_promo.txt` (pub). Sources externes : liste numérotée en fin de document, notées [S1], [S2]…
 
-> **Règles :** pas de fausse urgence (pas de compte à rebours ni de « places limitées » inventés), pas de faux témoignages, pas de faux chiffres. Tous les seuils de pub ci-dessous sont des **seuils de travail** à corriger avec nos vrais chiffres après la première semaine, pas des prévisions. Ce qui n'a pas pu être confirmé dans l'aide Chariow est écrit **« à vérifier dans le tableau de bord Chariow »**.
+> **Règles :** pas de fausse urgence (pas de compte à rebours ni de « places limitées » inventés ; le seul compte à rebours est celui de la page Chariow, du 25 au 31 janvier 2027, réglé sur la vraie date de fin), aucun numéro de téléphone affiché, pas de faux témoignages, pas de faux chiffres. Tous les seuils de pub ci-dessous sont des **seuils de travail** à corriger avec nos vrais chiffres après la première semaine, pas des prévisions. Ce qui n'a pas pu être confirmé dans l'aide Chariow est écrit **« à vérifier dans le tableau de bord Chariow »**.
 
 > **Décisions de Fabrice (20/12/2026), appliquées dans ce document et dans `05_COMMUNICATION.md` :**
 > 1. **Prix de lancement jusqu'au 31 janvier 2027 inclus**, puis prix normal (25 000 / 50 000 FCFA) à partir du 1er février 2027.
 > 2. **Pas de remboursement**, écrit clairement avant l'achat (page Chariow + FAQ).
 > 3. **Accès à vie** à la formation et à ses mises à jour.
-> 4. **Premium : Fabrice corrige lui-même** chaque vidéo des élèves Premium (délai de retour : à confirmer par Fabrice).
+> 4. **Premium : Fabrice corrige lui-même** chaque vidéo des élèves Premium.
 > 5. Leçon 2.3 à 14 min : **28 leçons de 6 à 14 min, environ 4 h 27**, module 2 = 41 min.
+>
+> **Décisions de lancement de Fabrice, appliquées le 23/12/2026 (dans ce document, 05, 03, 04) :**
+> 6. **J1 = lundi 18 janvier 2027**, J14 = dimanche 31 janvier 2027 (dernier jour du prix de lancement).
+> 7. **Délai de la correction Premium : « sous 3 jours ouvrés après l'envoi de la vidéo »** (*proposé par le marketing, à valider par Fabrice*).
+> 8. **Groupe d'entraide sur WhatsApp**, durée : **[DURÉE DU GROUPE À CONFIRMER PAR FABRICE]** ; on ne promet rien d'autre.
+> 9. **Pays ciblés par la pub, par ordre de priorité :** Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, puis Bénin en dernier.
+> 10. **Aucun numéro de téléphone affiché nulle part** (annonces, page, visuels, page de remerciement) : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
+> 11. **Vidéos hébergées sur Chariow** (produit « Cours », téléversement direct).
+> 12. **Compte à rebours : oui, du 25 au 31 janvier 2027**, réglé sur la vraie fin (31/01/2027, 23 h 59).
+> 13. **Bloc « Qui t'accompagne » :** la présentation de Fabrice (déjà sur son blog) sera fournie par lui : [PRÉSENTATION DE FABRICE À COLLER], rien d'inventé.
 
 ---
 
@@ -20,7 +30,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 | Point | Ce que dit Chariow | Source | Reste à vérifier |
 |---|---|---|---|
 | **Commission** | **15 %** par vente (offre Starter), sans abonnement ni frais d'installation. Exemple donné par Chariow : vente de 1 000 FCFA → 850 FCFA reçus. Passage automatique à **10 %** (offre Growth) quand le chiffre d'affaires cumulé dépasse **5 000 $**. Au-delà, offre Scale sur devis. | [S1] [S2] [S3] La devise exacte du seuil (les pages parlent de $, parfois de €), **le montant du seuil (une autre page d'aide parle de 15 000 $ ; contre-vérification du directeur le 20/12/2026)** et si les 10 % s'appliquent à toutes les ventes ou seulement au-delà du seuil : à vérifier dans le tableau de bord Chariow ou auprès de support@chariow.com. Sans effet sur le lancement (15 % s'applique dans tous les cas au début). |
-| **Moyens de paiement** | Cartes bancaires + Mobile Money locaux ; Chariow cite Moov, MTN, Wave, Airtel, etc., et « plus de 25 pays africains ». **Côte d'Ivoire (confirmé) :** Wave, Orange Money, Moov Money, MTN Mobile Money, Djamo et cartes bancaires. | [S4] [S5] [S6] | La liste **pays par pays** (Sénégal, Cameroun, Bénin, Togo, Burkina, Mali, Gabon, Congo…) n'a pas pu être lue : à vérifier dans le tableau de bord Chariow et sur la page de paiement en choisissant chaque pays. Un document non officiel liste ces pays comme couverts [S7] : ne pas s'y fier seul. |
+| **Moyens de paiement** | Cartes bancaires + Mobile Money locaux ; Chariow cite Moov, MTN, Wave, Airtel, etc., et « plus de 25 pays africains ». **Côte d'Ivoire (confirmé) :** Wave, Orange Money, Moov Money, MTN Mobile Money, Djamo et cartes bancaires. **Burkina Faso (confirmé) :** Wave est disponible pour les clients au Burkina Faso (nouveauté Chariow). | [S4] [S5] [S6] [S30] | Revérifié le 23/12/2026 pour les 6 pays ciblés : **Cameroun, Mali, Togo, Bénin : aucune page Chariow trouvée qui liste leurs moyens de paiement** → à vérifier dans le tableau de bord Chariow et sur la page de paiement en choisissant chaque pays. Burkina Faso : seul Wave est confirmé ; les autres moyens (Orange Money, Moov, carte) sont à vérifier dans le tableau de bord. Un document non officiel liste ces pays comme couverts [S7] : ne pas s'y fier seul. |
 | **Formation vidéo** | Produit de type **« Cours »** : chapitres et leçons ; leçon en vidéo, audio ou texte. Vidéo ajoutée de 3 façons : **téléversement direct sur Chariow** (nouveau), **lien YouTube ou Vimeo**, ou **code d'intégration (iframe)**. | [S8] [S9] | Taille maximale des fichiers vidéo et pièces jointes (PDF des bonus) : à vérifier dans le tableau de bord Chariow. |
 | **Accès de l'acheteur** | Les achats sont dans l'**espace client** **portal.chariow.com**. Connexion sans mot de passe : e-mail utilisé pour payer → code reçu par e-mail. | [S10] [S11] | L'envoi automatique d'un e-mail de confirmation avec lien d'accès n'est pas décrit clairement : à vérifier avec un achat test. |
 | **Page de remerciement** | Pour les coachings, Chariow permet d'écrire un message affiché sur la page de succès après l'achat. | [S11] | Même option pour un produit « Cours », et lien cliquable possible : à vérifier dans le tableau de bord Chariow. |
@@ -30,6 +40,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 | **Pixel Meta** | Paramètres > Paramètres avancés > champ Analytics : coller l'identifiant du pixel. Chariow envoie automatiquement les événements de base (PageView, Purchase…). | [S16] | Rien trouvé sur le **pixel TikTok** : à vérifier dans le tableau de bord Chariow. |
 | **Alertes de vente** | Bot Telegram pour recevoir les ventes en temps réel (Paramètres > Notifications > Telegram). | [S17] | — |
 | **Compte à rebours** | La fonction existe. | [S18] | Fuseau horaire utilisé par le compte à rebours : à vérifier dans le tableau de bord Chariow. |
+| **Contact entre l'acheteur et le vendeur** | Dans la boutique, onglet **Service client** de la rubrique **Communication** : le vendeur renseigne les contacts que ses clients utiliseront (Chariow cite une adresse e-mail, un numéro de téléphone et un numéro WhatsApp). **On ne remplit que l'adresse e-mail** (décision : aucun numéro affiché). Chaque boutique a aussi une **page d'aide intégrée** (adresse de la boutique + `/help`), centrée sur le paiement sécurisé et l'accès aux téléchargements, qu'on peut faire s'ouvrir sur la page produit avec le paramètre `?help=buy`. Le support Chariow lui-même répond par chat et par e-mail. | [S31] [S32] [S33] | **Formulaire de contact vers le vendeur : aucun trouvé dans l'aide** → à vérifier dans le tableau de bord Chariow. Vérifier aussi que les champs téléphone et WhatsApp peuvent rester vides sans qu'un numéro (celui du compte, par exemple) s'affiche quand même. |
 | **Retraits** | Retrait par Mobile Money (MTN, Orange, Wave, Moov, autres selon pays), minimum 1 $. Gains disponibles sous 72 h maximum. Chariow annonce prendre à sa charge les 2 % de frais opérateur au retrait. | [S19] [S20] [S21] | L'annonce sur les 2 % n'est pas datée : vérifier les frais réels au premier retrait. |
 | **Remboursement** | Les conditions d'utilisation indiquent que Chariow (service d'Axa Zara LLC) fournit le logiciel et **n'est pas partie à la transaction** entre vendeur et acheteur. Aucune règle Chariow trouvée qui **oblige** le vendeur à rembourser. | [S28] | Compatibilité de « pas de remboursement » : **rien de contraire trouvé**, mais le texte complet des conditions et la procédure Chariow en cas de litige ou d'opposition bancaire sur une carte n'ont pas pu être lus : à vérifier dans les conditions d'utilisation et auprès du support avant J1. Un document Google non officiel parle de remboursement « pour raisons techniques sous 3 jours » [S29] : auteur et lien avec Chariow inconnus, ne pas le prendre pour la règle Chariow. |
 
@@ -40,7 +51,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 ### Les deux formules
 | | **Essentiel** | **Premium** |
 |---|---|---|
-| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + guide des connecteurs et script d'adaptation CapCut 10 + fiche « Couronne ou pas ? » + modèle de plan de montage + checklist d'export + groupe d'entraide | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan |
+| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + guide des connecteurs et script d'adaptation CapCut 10 + fiche « Couronne ou pas ? » + modèle de plan de montage + checklist d'export + groupe d'entraide WhatsApp ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE]) | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan, **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) |
 | **Prix de lancement (jusqu'au 31/01/2027 inclus)** | **15 000 FCFA** (≈ 22,87 €) | **30 000 FCFA** (≈ 45,73 €) |
 | Prix normal (à partir du 01/02/2027) | 25 000 FCFA (≈ 38,11 €) | 50 000 FCFA (≈ 76,22 €) |
 | Reçu par Fabrice après 15 % de commission Chariow (lancement) | **12 750 FCFA** | **25 500 FCFA** |
@@ -55,7 +66,7 @@ Conversions au taux fixe 1 € = 655,957 FCFA (même valeur pour le franc CFA d'
 2. **Guide d'installation des connecteurs** + **script d'adaptation CapCut 10** (`deposer_test.py` ou équivalent remis aux élèves).
 3. **Fiche « Couronne ou pas ? »**.
 4. **Modèle de plan de montage** (Google Sheets) + **checklist d'export**.
-5. **Groupe d'entraide** (WhatsApp ou Telegram : décision de Fabrice).
+5. **Groupe d'entraide WhatsApp** (durée : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE]).
 
 **Pas de nouveau bonus** : les 5 existants suffisent ; un bonus pas encore produit serait une promesse de plus à tenir avant le lancement.
 
@@ -66,7 +77,7 @@ Conversions au taux fixe 1 € = 655,957 FCFA (même valeur pour le franc CFA d'
 - **Accès à vie et mises à jour :** les outils changent vite ; l'élève garde la version à jour.
 - **L'aide humaine :** groupe d'entraide pour l'installation ; Premium = le regard de Fabrice lui-même sur sa vidéo.
 - **La transparence :** ce qui est officiel, ce qui ne l'est pas, ce qui a été testé.
-- **Le Premium coûte 15 000 FCFA de plus** parce qu'il contient du temps de Fabrice : 12 750 FCFA nets de plus par correction. À lui de vérifier que c'est rentable au regard du temps réel d'une correction.
+- **Le Premium coûte 15 000 FCFA de plus** parce qu'il contient du temps de Fabrice : 12 750 FCFA nets de plus par correction. À lui de vérifier que c'est rentable au regard du temps réel d'une correction, **et que le délai proposé de 3 jours ouvrés est tenable** si plusieurs vidéos arrivent la même semaine (sinon, choisir un délai plus long avant publication : mieux vaut promettre moins et tenir).
 
 ### Ce qu'on n'utilise pas pour justifier le prix
 Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des concurrents, pas de promesse de vues, de ventes ou de gains, pas de « montage en X minutes ».
@@ -79,7 +90,7 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 
 ### Pas de remboursement : comment l'écrire honnêtement
 - Visible **avant** l'achat : sous les offres, sous le bouton, et dans la FAQ « Puis-je être remboursé ? » (fait dans `05_COMMUNICATION.md`).
-- Contrepartie honnête : tout est dit avant (limites, matériel, pays), le chemin C marche partout, et Fabrice répond aux questions sur WhatsApp avant l'achat.
+- Contrepartie honnête : tout est dit avant (limites, matériel, pays), le chemin C marche partout, et Fabrice répond aux questions avant l'achat via le contact de la boutique (e-mail), la FAQ couvrant les questions fréquentes.
 - Distinguer **remboursement** et **problème d'accès ou paiement en double** : ceux-là, Fabrice les règle (accès rétabli ; un paiement en double se traite avec le support Chariow, à vérifier).
 - Limite à connaître : un acheteur par carte peut toujours contester le paiement auprès de sa banque, et selon le pays de l'acheteur, le droit de la consommation peut prévoir des règles particulières. Ce document n'est pas un avis juridique ; en cas de doute, demander au support Chariow.
 
@@ -90,7 +101,8 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 *Les noms des menus viennent de l'aide Chariow ; s'ils ont changé, chercher l'équivalent. Chaque étape « à vérifier » doit être confirmée dans le tableau de bord avant le lancement.*
 
 ### 2.1 Boutique
-1. Créer ou ouvrir la boutique [S22] : nom, logo, photo de Fabrice, courte présentation (même texte que « Qui t'accompagne » de `05_COMMUNICATION.md`, une fois rempli par Fabrice).
+1. Créer ou ouvrir la boutique [S22] : nom, logo, photo de Fabrice, courte présentation : [PRÉSENTATION DE FABRICE À COLLER] (sa présentation du blog, fournie par lui, même texte que « Qui t'accompagne » de `05_COMMUNICATION.md`).
+1 bis. **Communication > Service client** [S31] : renseigner **uniquement l'adresse e-mail** de service client ; laisser vides les champs téléphone et WhatsApp. Ouvrir ensuite la boutique en navigation privée et vérifier qu'aucun numéro n'apparaît (page produit, page d'aide `/help`, page de paiement, e-mail de confirmation).
 2. Devise d'affichage : **FCFA**. Affichage du prix pour un acheteur en Guinée, en RD Congo ou hors zone franc : à vérifier dans le tableau de bord Chariow.
 3. Paramètres > Paramètres avancés > **Analytics** : identifiant du **pixel Meta** [S16]. Vérifier avec l'extension Chrome « Meta Pixel Helper » que la page produit envoie PageView.
 4. Paramètres > Notifications > **Telegram** : bot d'alertes de vente [S17].
@@ -105,8 +117,8 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 
 ### 2.3 Contenu du cours
 - **Chapitres = modules 0 à 9**, **leçons = les 28 leçons** de `01_PROGRAMME.md`, mêmes titres (leçon 2.3 : 14 min).
-- **En tête, une section texte « Commence ici »** (pas une leçon vidéo ; il y a toujours 28 leçons) : mot d'accueil, **lien du groupe d'entraide**, règles du groupe, numéro WhatsApp pour l'aide à l'accès, ordre conseillé sur 7 jours, lien des bonus, et pour le Premium la marche à suivre pour envoyer sa vidéo. C'est **la façon la plus sûre de donner le groupe** : seuls les acheteurs voient le contenu du cours.
-- **Vidéos : recommandation = téléversement direct sur Chariow** [S9] : pas de compte tiers, pas de lien YouTube « non répertorié » qui peut circuler. Si la taille maximale l'empêche (à vérifier), Vimeo avec vidéo masquée et lecture limitée au domaine Chariow (selon l'offre Vimeo, à vérifier).
+- **En tête, une section texte « Commence ici »** (pas une leçon vidéo ; il y a toujours 28 leçons) : mot d'accueil, **lien du groupe d'entraide WhatsApp** (et sa durée, une fois confirmée), règles du groupe, adresse e-mail de service client pour l'aide à l'accès (pas de numéro), ordre conseillé sur 7 jours, lien des bonus, et pour le Premium la marche à suivre pour envoyer sa vidéo. C'est **la façon la plus sûre de donner le groupe** : seuls les acheteurs voient le contenu du cours.
+- **Vidéos : décision de Fabrice = téléversement direct sur Chariow** (produit « Cours ») [S9] : pas de compte tiers, pas de lien YouTube « non répertorié » qui peut circuler. Taille maximale d'un fichier : à vérifier dans le tableau de bord Chariow avant d'exporter les leçons ; si une leçon dépasse, réexporter en 1080p avec un débit plus bas plutôt que changer d'hébergeur.
 - **Bonus :** PDF joints dans une leçon « Bonus » si Chariow l'accepte (à vérifier dans le tableau de bord Chariow) ; sinon lien Google Drive en lecture seule dans « Commence ici ».
 - **Mises à jour (accès à vie) :** quand le guide ou une leçon change, remplacer le fichier dans le cours et prévenir dans le groupe.
 
@@ -114,7 +126,7 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 - **Option recommandée : 2 variantes de prix sur le même produit** [S15] : « Essentiel » 15 000 FCFA et « Premium » 30 000 FCFA, chacune avec son lien de paiement (le bouton « Je prends le Premium » pointe sur le lien Premium).
 - **Prix barré** (25 000 / 50 000) : à vérifier dans le tableau de bord Chariow. Sinon, le prix normal reste écrit dans la description.
 - **Durée d'accès : aucune durée de validité** sur les variantes (accès à vie), pas de renouvellement automatique.
-- **Premium :** Fabrice repère les acheteurs Premium dans sa liste de clients [S23] et leur écrit (WhatsApp ou e-mail) pour expliquer comment envoyer leur vidéo finale (lien Google Drive ou WhatsApp) et le délai de retour **qu'il aura confirmé**.
+- **Premium :** Fabrice repère les acheteurs Premium dans sa liste de clients [S23] et leur écrit par e-mail pour expliquer comment envoyer leur vidéo finale (lien Google Drive) et le délai de retour : **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*). Le délai court à partir de la réception d'un lien qui marche.
 - *Si les variantes ne conviennent pas* : 2 produits séparés, « … Essentiel » et « … Premium ».
 - **Le 01/02/2027 :** passer les variantes à 25 000 et 50 000 FCFA (voir 1).
 
@@ -122,30 +134,32 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 - Mobile Money et carte sont proposés par Chariow selon le pays de l'acheteur [S4] [S5] ; la page dit « les moyens disponibles dans ton pays s'affichent sur la page de paiement ».
 - **Avant de cibler un pays en pub**, ouvrir la page de paiement, choisir ce pays et noter les moyens affichés :
 
-| Pays | Moyens affichés sur la page de paiement | Vérifié le |
-|---|---|---|
-| Côte d'Ivoire | Wave, Orange Money, Moov Money, MTN MoMo, Djamo, carte (selon Chariow [S6]) | à confirmer à l'écran |
-| Sénégal | à vérifier dans le tableau de bord Chariow | |
-| Cameroun | à vérifier dans le tableau de bord Chariow | |
-| Bénin | à vérifier dans le tableau de bord Chariow | |
-| Togo | à vérifier dans le tableau de bord Chariow | |
-| Burkina Faso | à vérifier dans le tableau de bord Chariow | |
-| Mali | à vérifier dans le tableau de bord Chariow | |
-| Gabon / Congo | à vérifier dans le tableau de bord Chariow | |
+Les 6 pays ciblés, dans l'ordre de priorité décidé par Fabrice (recherche dans l'aide et les nouveautés Chariow du 23/12/2026) :
+
+| Priorité | Pays | Ce que Chariow confirme publiquement | Moyens affichés sur la page de paiement (à noter à l'écran) | Vérifié le |
+|---|---|---|---|---|
+| 1 | Cameroun | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 2 | Côte d'Ivoire | Wave, Orange Money, Moov Money, MTN MoMo, Djamo, carte [S6] | à confirmer à l'écran | |
+| 3 | Mali | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 4 | Burkina Faso | Wave [S30] | Wave à confirmer à l'écran ; autres moyens à vérifier dans le tableau de bord Chariow | |
+| 5 | Togo | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 6 | Bénin | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+
+**Règle :** un pays dont la page de paiement n'affiche ni Mobile Money ni carte n'est **pas** ciblé, même s'il est dans la liste. Le plus rapide pour lever le doute avant J1 : poser la question au chat du support Chariow (depuis le tableau de bord) pour ces 6 pays, et noter la réponse ici. Sénégal, Gabon, Congo : hors ciblage payant pour ce lancement (ils restent bienvenus en organique).
 
 ### 2.6 Après l'achat : remerciement et groupe
-1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : le lien du groupe d'entraide y est. Un souci d'accès ? WhatsApp : [NUMÉRO]. »
-2. **Groupe d'entraide :** activer la **validation des nouveaux membres par l'administrateur** si l'option est disponible dans WhatsApp, pour qu'un lien partagé ne fasse pas entrer des non-acheteurs ; comparer avec la liste de clients Chariow [S23].
+1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : le lien du groupe d'entraide WhatsApp y est. Un souci d'accès ? Écris au service client de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. » (aucun numéro de téléphone)
+2. **Groupe d'entraide WhatsApp** (durée : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE]) : activer la **validation des nouveaux membres par l'administrateur** si l'option est disponible dans WhatsApp, pour qu'un lien partagé ne fasse pas entrer des non-acheteurs ; comparer avec la liste de clients Chariow [S23]. **Point à décider par Fabrice :** dans un groupe WhatsApp, les membres voient en principe le numéro des autres participants, y compris celui de l'administrateur. Si son numéro personnel doit rester privé, créer le groupe avec un numéro dédié (deuxième puce ou WhatsApp Business), à vérifier dans l'application. Ce numéro n'est de toute façon jamais affiché sur la page ni dans les pubs.
 3. **Accueil manuel** au début : à chaque alerte Telegram, un message de bienvenue (et pour le Premium, les consignes d'envoi de la vidéo). Les intégrations automatiques [S12] [S13] ne valent le coût (à vérifier) qu'avec beaucoup de ventes.
 
 ### 2.7 Compte à rebours et codes promo
-- **Compte à rebours** [S18] : **facultatif**. Comme la date du 31 janvier 2027 est réelle, il est permis, **réglé exactement sur le 31/01/2027 à 23 h 59** (fuseau à vérifier dans le tableau de bord Chariow ; écrire le fuseau sur la page si ce n'est pas l'heure d'Abidjan). Recommandation : ne l'afficher que pendant la dernière semaine, et le retirer le 1er février.
+- **Compte à rebours** [S18] : **décidé par Fabrice : oui, du lundi 25 au dimanche 31 janvier 2027**. Il est honnête parce que la date est réelle et tenue. Réglage : fin **le 31/01/2027 à 23 h 59** (fuseau à vérifier dans le tableau de bord Chariow ; si c'est l'heure GMT, c'est l'heure d'Abidjan, de Bamako, d'Ouagadougou et de Lomé, mais il est déjà 0 h 59 le 1er février à Douala et à Cotonou : écrire « jusqu'au 31 janvier 23 h 59, heure d'Abidjan » sur la page). Le mettre en place le 25 janvier au matin, le retirer le 1er février au matin avec le changement de prix. Jamais remis à zéro, jamais prolongé.
 - **Codes promo** [S14] : aucun pendant le lancement (le prix de lancement est déjà la réduction). Plus tard, seulement pour une vraie occasion, décidé par Fabrice.
 
 ### 2.8 Test complet avant J1 (obligatoire)
 1. Créer une variante test à petit prix (ou un code promo de 100 % si Chariow l'accepte, à vérifier), cachée.
 2. Acheter avec un vrai compte Mobile Money (et une carte si possible), sur téléphone.
-3. Vérifier : e-mail reçu ? connexion à portal.chariow.com avec le code ? les 28 leçons se lisent sur téléphone et ordinateur ? « Commence ici » et le lien du groupe marchent ? les PDF s'ouvrent ? la vente apparaît dans Chariow et dans Meta (Purchase) ? l'alerte Telegram arrive ? la mention « pas de remboursement » est visible **avant** le bouton de paiement ?
+3. Vérifier : e-mail reçu ? connexion à portal.chariow.com avec le code ? les 28 leçons se lisent sur téléphone et ordinateur ? « Commence ici » et le lien du groupe marchent ? les PDF s'ouvrent ? la vente apparaît dans Chariow et dans Meta (Purchase) ? l'alerte Telegram arrive ? la mention « pas de remboursement » est visible **avant** le bouton de paiement ? **aucun numéro de téléphone** n'apparaît (page produit, page d'aide, paiement, page de succès, e-mail) ? un message envoyé au contact de la boutique arrive bien dans la boîte de Fabrice ?
 4. Supprimer la variante test ; garder des captures pour « Commence ici » et pour les réponses rapides.
 
 ---
@@ -165,17 +179,19 @@ Statuts et messages WhatsApp┘       accès à vie, pas de remboursement)
           page de succès → espace client portal.chariow.com (e-mail + code)
                                                                      │
                                                                      ▼
-          « Commence ici » → groupe d'entraide → leçons → (Premium : vidéo finale envoyée à Fabrice)
+          « Commence ici » → groupe d'entraide WhatsApp → leçons → (Premium : vidéo finale envoyée à Fabrice)
 
-À côté : une question avant d'acheter → WhatsApp de Fabrice → réponse rapide avec le lien Chariow.
+À côté : une question avant d'acheter → FAQ de la page Chariow → sinon contact de la boutique
+         (e-mail de service client) ou commentaire / message privé Facebook-Instagram → réponse rapide
+         avec le lien Chariow. Aucun numéro de téléphone affiché.
 ```
 
 ### Décision : le bouton de la pub va **directement à la page Chariow** (« En savoir plus »), pas vers « Envoyer un message »
 1. **Chariow encaisse et livre seul, 24 h sur 24.** Avec l'objectif « Messages », chaque vente dépend d'une réponse de Fabrice dans les 15 minutes ; la nuit ou pendant qu'il travaille, les gens attendent et partent.
 2. **On mesure la vraie vente.** Le pixel Meta branché sur Chariow envoie l'achat [S16] : Meta affiche le coût par achat. Avec les messages, il faudrait relier chaque conversation à une vente à la main.
 3. **La page répond déjà aux objections** (ordinateur, pays, officiel ou non, gratuit ou Pro, remboursement) ; c'est aussi là que la mention « pas de remboursement » est lue **avant** de payer, ce qui protège l'acheteur et Fabrice.
-4. **Le besoin de parler avant d'acheter reste couvert** : numéro WhatsApp dans l'annonce longue, sur la page et dans la FAQ, réponses rapides prêtes.
-5. **Plan B prévu :** si après ≈ 300 visites de la page il n'y a aucune vente, on teste en semaine 2 un petit ensemble « Messages vers WhatsApp » (5.4).
+4. **Le besoin de parler avant d'acheter reste couvert, sans numéro affiché** : FAQ complète sur la page, contact de la boutique (e-mail), réponses aux commentaires et messages privés de la page Facebook / Instagram, réponses rapides prêtes.
+5. **Plan B prévu :** si après ≈ 300 visites de la page il n'y a aucune vente, on teste en semaine 2 un petit ensemble « Messages » vers **Messenger et Instagram Direct** (pas vers WhatsApp : une conversation WhatsApp ouverte par une pub montre le numéro) (5.4).
 
 Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.** Meta a besoin d'un volume régulier d'achats pour apprendre (souvent cité : environ 50 par semaine par ensemble de publicités [S24], chiffre non vérifié sur l'aide officielle de Meta) ; avec ce budget, on ne l'atteindra pas. On reste en **Trafic, optimisation « vues de la page de destination »**, et on lit les achats dans les colonnes du gestionnaire grâce au pixel.
 
@@ -183,28 +199,28 @@ Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.**
 
 ## 4. Plan de lancement sur 14 jours
 
-**Contrainte de date :** le prix de lancement finit le **31 janvier 2027**. Pour que les 14 jours se déroulent entièrement au prix de lancement, **J1 doit tomber au plus tard le 18 janvier 2027** (J14 = 31 janvier). Si J1 est plus tôt, les jours entre J14 et le 31 janvier continuent en organique et avec la pub gagnante à petit budget. Si le lancement glisse après le 18 janvier, Fabrice choisit : lancement plus court au prix de lancement, ou lancement directement au prix normal ; **on ne repousse pas la date du 31 janvier** une fois annoncée.
+**Dates décidées par Fabrice :** **J1 = lundi 18 janvier 2027**, **J14 = dimanche 31 janvier 2027**, dernier jour du prix de lancement. Les 14 jours se déroulent donc entièrement au prix de lancement. Si une condition de départ manque le 18 janvier, J1 recule et le lancement est plus court (ou Fabrice lance directement au prix normal) : **on ne repousse pas la date du 31 janvier** une fois annoncée.
 
-**Conditions de départ (sinon on décale J1)** : celles de `05_COMMUNICATION.md` (28 leçons en ligne, 100 prompts et guide des connecteurs rédigés, page publiée, groupe prêt, réponses rapides, pub montée) **+** test complet 2.8 réussi **+** pixel Meta vérifié **+** moyens de paiement notés pour chaque pays ciblé **+** délai de retour Premium confirmé par Fabrice **+** compatibilité « pas de remboursement » vérifiée auprès de Chariow (section 0).
+**Conditions de départ (sinon on décale J1)** : celles de `05_COMMUNICATION.md` (28 leçons en ligne, 100 prompts et guide des connecteurs rédigés, page publiée, groupe prêt, réponses rapides, pub montée) **+** test complet 2.8 réussi **+** pixel Meta vérifié **+** moyens de paiement notés pour chaque pays ciblé (2.5) **+** délai de retour Premium validé par Fabrice (3 jours ouvrés proposés) **+** durée du groupe WhatsApp confirmée **+** présentation de Fabrice collée **+** adresse e-mail de service client renseignée, aucun numéro affiché **+** compatibilité « pas de remboursement » vérifiée auprès de Chariow (section 0).
 
-| Jour | Organique (calendrier de `05_COMMUNICATION.md`) | Pub payante | Vente et suivi |
-|---|---|---|---|
-| J-3 à J-1 | Teasing léger possible : « Je prépare quelque chose sur le montage avec l'IA dans CapCut » | Campagnes créées en brouillon, zones sûres vérifiées sur téléphone | Test 2.8 ; réponses rapides enregistrées ; tableau de suivi (section 7) créé |
-| **J1** | Annonce : pub A + annonce longue, message WhatsApp 1, e-mail de lancement | **Meta :** accroches A, B, C (5.2) | Répondre à tous les commentaires et messages ; noter les questions |
-| J2 | La différence (5 gestes) | Ne rien toucher | Remplir le tableau |
-| J3 | Coulisses : le test réel | **Meta :** 1re décision (5.4). **TikTok :** Promote sur le meilleur TikTok organique (6) | Ajouter à la FAQ les questions reçues deux fois ou plus |
-| J4 | Les 3 chemins + message WhatsApp 2 | **Meta :** accroche D face à la meilleure | |
-| J5 | 3 prompts gratuits | +20 à 30 % si les seuils sont bons | Point : visites, ventes, questions |
-| J6 | FAQ + message WhatsApp 3 (groupes, avec accord) | Idem | |
-| **J7** | La couronne | **Bilan semaine 1** (5.5) : continuer, corriger ou arrêter | Bilan écrit en 5 lignes |
-| J8 | Pub accroche B (organique) | Semaine 2 seulement si les seuils sont atteints ; reciblage des visiteurs (5.4) | |
-| J9 | Démo 0.1 (si tournée) | Si l'extrait existe : le tester en pub face à la gagnante | |
-| J10 | Avant / après retouches | — | Point vente |
-| J11 | Pour qui / pas pour qui + message 4 (relances) | — | |
-| J12 | Pub accroche C ou D (la gagnante en pub) | Plan B « Messages » si 0 vente après ≈ 300 visites (5.4) | |
-| J13 | Premium | — | Chaque acheteur Premium a reçu les consignes d'envoi |
-| **J14** | Récapitulatif + message 5 (relance douce) : rappel calme de la fin du prix de lancement le 31 janvier 2027 | **Bilan des 14 jours** | Bilan complet (section 7) |
-| **01/02/2027** | Plus aucune mention « prix de lancement » | Pubs à 15 000 FCFA coupées ou remplacées | Prix des variantes passés à 25 000 / 50 000 FCFA |
+| Jour | Date | Organique (calendrier de `05_COMMUNICATION.md`) | Pub payante | Vente et suivi |
+|---|---|---|---|---|
+| J-3 à J-1 | ven. 15 au dim. 17/01/2027 | Teasing léger possible : « Je prépare quelque chose sur le montage avec l'IA dans CapCut » | Campagnes créées en brouillon (2 ensembles par zone, 5.1), zones sûres vérifiées sur téléphone | Test 2.8 ; moyens de paiement des 6 pays notés (2.5) ; réponses rapides enregistrées ; tableau de suivi (section 7) créé |
+| **J1** | **lun. 18/01** | Annonce : pub A + annonce longue, message WhatsApp 1, e-mail de lancement | **Meta :** accroches A, B, C (5.2) | Répondre à tous les commentaires et messages ; noter les questions |
+| J2 | mar. 19/01 | La différence (5 gestes) | Ne rien toucher | Remplir le tableau |
+| J3 | mer. 20/01 | Coulisses : le test réel | **Meta :** 1re décision (5.4). **TikTok :** Promote sur le meilleur TikTok organique (6) | Ajouter à la FAQ les questions reçues deux fois ou plus |
+| J4 | jeu. 21/01 | Les 3 chemins + message WhatsApp 2 | **Meta :** accroche D face à la meilleure | |
+| J5 | ven. 22/01 | 3 prompts gratuits | +20 à 30 % si les seuils sont bons | Point : visites, ventes, questions ; ventes par pays |
+| J6 | sam. 23/01 | FAQ + message WhatsApp 3 (groupes, avec accord) | Idem | |
+| **J7** | **dim. 24/01** | La couronne | **Bilan semaine 1** (5.5) : continuer, corriger ou arrêter ; répartition entre pays (5.2) | Bilan écrit en 5 lignes |
+| J8 | lun. 25/01 | Pub accroche B (organique) | Semaine 2 seulement si les seuils sont atteints ; reciblage des visiteurs (5.4) | **Compte à rebours activé** sur la page Chariow (fin 31/01, 23 h 59) |
+| J9 | mar. 26/01 | Démo 0.1 (si tournée) | Si l'extrait existe : le tester en pub face à la gagnante | |
+| J10 | mer. 27/01 | Avant / après retouches | — | Point vente |
+| J11 | jeu. 28/01 | Pour qui / pas pour qui + message 4 (relances) | — | |
+| J12 | ven. 29/01 | Pub accroche C ou D (la gagnante en pub) | Plan B « Messages » (Messenger / Instagram) si 0 vente après ≈ 300 visites (5.4) | |
+| J13 | sam. 30/01 | Premium | — | Chaque acheteur Premium a reçu les consignes d'envoi ; délai de retour suivi (section 7) |
+| **J14** | **dim. 31/01** | Récapitulatif + message 5 (relance douce) : rappel calme que c'est le dernier jour du prix de lancement | **Bilan des 14 jours** | Bilan complet (section 7) |
+| **J+1** | **lun. 01/02/2027** | Plus aucune mention « prix de lancement » | Pubs à 15 000 FCFA coupées ou remplacées | Prix des variantes passés à 25 000 / 50 000 FCFA ; compte à rebours retiré |
 
 ---
 
@@ -213,7 +229,12 @@ Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.**
 ### 5.1 Réglages
 - **Campagne :** objectif **Trafic** ; optimisation **vues de la page de destination** ; destination : **lien de la page produit Chariow** ; bouton **« En savoir plus »**.
 - **Pixel :** celui branché sur Chariow (2.1). Ajouter les colonnes « Achats » et « Coût par achat ».
-- **Pays (semaine 1) :** Côte d'Ivoire + les pays francophones **dont le paiement a été vérifié en 2.5** (proposition : Sénégal, Cameroun, Bénin, Togo). Un pays non vérifié n'est pas ciblé.
+- **Pays (décision de Fabrice, par ordre de priorité) :** 1. Cameroun, 2. Côte d'Ivoire, 3. Mali, 4. Burkina Faso, 5. Togo, 6. Bénin. **Seulement ceux dont le paiement a été vérifié en 2.5** : un pays non vérifié n'est pas ciblé.
+- **Deux ensembles de publicités** pour que la priorité se voie dans le budget (sinon Meta répartit seul, souvent vers le pays le moins cher, pas vers le plus important) :
+  - **Ensemble 1 « Priorité 1 » : Cameroun + Côte d'Ivoire**, 60 % du budget Meta ;
+  - **Ensemble 2 « Priorité 2 » : Mali + Burkina Faso + Togo + Bénin**, 40 % du budget Meta. Bénin est le dernier : si un pays doit sortir (paiement non vérifié, budget réduit), c'est lui d'abord.
+  - Chaque ensemble contient les mêmes pubs (A, B, C, puis D), pour comparer les accroches sur l'ensemble des deux.
+  - *Si le gestionnaire refuse un budget aussi bas par ensemble* (le minimum quotidien s'affiche dans le gestionnaire, à vérifier) : un seul ensemble avec les 6 pays à 2 000 FCFA/jour, et lecture des résultats par pays (ventilation « Pays ») ; si Meta dépense surtout hors Cameroun et Côte d'Ivoire sans ventes, repasser à deux ensembles en semaine 2.
 - **Âge :** 20-45 ans ; tous genres ; langue : français.
 - **Intérêts (suggestions, ciblage large accepté) :** CapCut, montage vidéo, création de contenu, TikTok, Instagram Reels, ChatGPT, intelligence artificielle, entrepreneuriat, petites entreprises, commerce en ligne, marketing digital.
 - **Exclusion :** audience « Achat » (pixel, 180 jours) dès qu'il y a des acheteurs.
@@ -228,7 +249,16 @@ Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.**
 | Semaine 2 (J8-J14), **seulement si les seuils sont atteints** | jusqu'à 3 500 FCFA/jour prospection + 1 000 FCFA/jour reciblage = **jusqu'à 31 500** | jusqu'à **3 500** | **jusqu'à 35 000 FCFA** |
 | **Plafond 14 jours** | | | **56 000 FCFA** (≈ 85 €), **à confirmer par Fabrice** |
 
-Semaine 1 : un seul ensemble de publicités avec 3 pubs (A, B, C), budget réparti par Meta. **Ne rien toucher pendant 48 h.**
+**Répartition par pays (Meta) :**
+
+| Période | Ensemble 1 : Cameroun + Côte d'Ivoire (60 %) | Ensemble 2 : Mali + Burkina Faso + Togo + Bénin (40 %) | Reciblage (6 pays) | Total Meta |
+|---|---|---|---|---|
+| Semaine 1 (18-24/01) | 1 200 FCFA/jour × 7 = **8 400** | 800 FCFA/jour × 7 = **5 600** | — | **14 000** |
+| Semaine 2 (25-31/01), si seuils atteints | jusqu'à 2 100 FCFA/jour × 7 = **14 700** | jusqu'à 1 400 FCFA/jour × 7 = **9 800** | 1 000 FCFA/jour × 7 = **7 000** | **jusqu'à 31 500** |
+
+Les totaux ne changent pas (14 000 + 31 500 = 45 500 FCFA Meta ; + 10 500 TikTok = plafond de 56 000 FCFA). **À J7, les vrais chiffres priment sur l'ordre de départ** : si l'ensemble 2 a un coût par vente nettement meilleur sur au moins 2 ventes, on peut lui donner jusqu'à 50 % en semaine 2 ; s'il n'a aucune vente et un coût par visite 2 fois plus élevé, on le ramène à 25 %. Dans chaque ensemble, Meta répartit lui-même entre les pays : regarder la ventilation « Pays » chaque jour et retirer un pays qui dépense sans aucune visite utile.
+
+Semaine 1 : 3 pubs (A, B, C) dans chaque ensemble. **Ne rien toucher pendant 48 h.**
 
 ### 5.3 Indicateurs et seuils de travail
 | Indicateur (où le lire) | Bon | À couper |
@@ -240,13 +270,13 @@ Semaine 1 : un seul ensemble de publicités avec 3 pubs (A, B, C), budget répar
 | Coût par vente | ≤ 6 000 FCFA | > 12 750 FCFA (= ce que rapporte une vente Essentiel : on perd de l'argent) |
 | Fréquence | ≤ 2,5 | > 3 |
 
-*Exemple de calcul, pas une prévision :* à 100 FCFA la visite, 14 000 FCFA donnent ≈ 140 visites ; à 1 % d'achat, 1 ou 2 ventes. La semaine 1 sert surtout à **trouver l'accroche qui fait cliquer** ; la rentabilité se juge sur 14 jours.
+*Exemple de calcul, pas une prévision :* à 100 FCFA la visite, 14 000 FCFA donnent ≈ 140 visites ; à 1 % d'achat, 1 ou 2 ventes. Le coût par visite peut être très différent d'un pays à l'autre : on compare les ensembles et les pays entre eux, avec ces mêmes seuils. La semaine 1 sert surtout à **trouver l'accroche qui fait cliquer** ; la rentabilité se juge sur 14 jours.
 
 ### 5.4 Règles : couper, garder, augmenter
 - **Couper une pub :** après 48 h **et** au moins 1 500 FCFA dépensés sur elle, si elle est « À couper » sur le taux d'accroche ou le coût par visite, ou si son coût par visite dépasse 2 fois celui de la meilleure.
 - **Augmenter :** coût par vente ≤ 6 000 FCFA sur 2 jours de suite avec au moins 2 ventes → +20 à 30 % du budget, au plus une fois tous les 2 jours.
 - **Reciblage (semaine 2) :** visiteurs de la page Chariow des 14 derniers jours (pixel), sauf acheteurs, avec une vidéo qui répond aux objections (FAQ de J6 ou coulisses J3). 1 000 FCFA/jour, si Meta accepte de diffuser à cette audience.
-- **Plan B « Messages » (J12) :** si ≈ 300 visites et 0 vente, un petit ensemble « Messages » vers WhatsApp (1 500 FCFA/jour pendant 3 jours, pris dans le budget de la semaine 2). Réponse en moins de 15 minutes avec les réponses rapides ; jamais d'urgence inventée (la seule échéance qu'on peut citer est le 31 janvier 2027).
+- **Plan B « Messages » (J12, ven. 29/01) :** si ≈ 300 visites et 0 vente, un petit ensemble « Messages » vers **Messenger et Instagram Direct** (Cameroun + Côte d'Ivoire, 1 500 FCFA/jour du 29 au 31 janvier, pris dans le budget de la semaine 2). **Pas vers WhatsApp** : la conversation ouverte par la pub montrerait le numéro, ce que Fabrice ne veut pas. Réponse en moins de 15 minutes avec les réponses rapides ; jamais d'urgence inventée (la seule échéance qu'on peut citer est le 31 janvier 2027).
 - **Arrêter tout :** si à J7 aucune pub n'atteint « Bon » en accroche **et** en coût par visite : pas de budget semaine 2, nouvelle accroche (par exemple la démo réelle filmée à l'écran : l'IA reçoit les fichiers, le projet s'ouvre dans CapCut), puis relance.
 
 ### 5.5 Bilan de J7 et de J14
@@ -257,7 +287,8 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 ## 6. Boost TikTok
 
 - **Pourquoi Promote et pas TikTok Ads Manager :** dans Ads Manager, le budget quotidien minimum est de plus de **20 $ par groupe d'annonces** et plus de **50 $ par campagne** [S25], soit plus de 12 000 FCFA par jour : trop pour ce lancement. **Promote** (depuis l'application, sur une vidéo déjà publiée) a des budgets plus bas ; une source tierce parle d'environ 3 $/jour, le minimum réel s'affiche dans l'application [S26]. Disponibilité de Promote dans le pays du compte de Fabrice : à vérifier dans l'application.
-- **Réglages :** objectif **« Plus de visites du site web »** (pas besoin de pixel) [S27] ; lien = page produit Chariow ; bouton **« En savoir plus »** ; audience automatique ou personnalisée (20-45 ans, intérêts proches de Meta) selon l'application ; durée 5 jours (J3-J7).
+- **Réglages :** objectif **« Plus de visites du site web »** (pas besoin de pixel) [S27] ; lien = page produit Chariow ; bouton **« En savoir plus »** ; audience automatique ou personnalisée (20-45 ans, intérêts proches de Meta) selon l'application ; durée 5 jours (J3-J7, du mer. 20 au dim. 24/01).
+- **Pays :** si Promote permet de choisir les pays (à vérifier dans l'application), même ordre que Meta : Cameroun et Côte d'Ivoire d'abord ; avec ce petit budget, ne pas viser plus de 2 ou 3 pays par promotion (par exemple Cameroun + Côte d'Ivoire en semaine 1, puis Mali + Burkina Faso en semaine 2 si le coût par visite le permet). Togo et Bénin passent par Meta. Si Promote ne permet pas de choisir, l'audience suit le pays du compte : le noter dans le tableau de suivi.
 - **Quelle vidéo :** la version de la pub publiée en organique à J1 qui a le meilleur taux de visionnage dans les statistiques TikTok à J3.
 - **Budget :** 7 000 FCFA en semaine 1 (≈ 1 400 FCFA/jour ; si le minimum de l'application est plus élevé, réduire le nombre de jours, pas dépasser le total). Semaine 2 : jusqu'à 3 500 FCFA si le coût par visite est proche de celui de Meta.
 - **Mesure :** pas de pixel TikTok documenté sur Chariow (à vérifier). Visites dans Promote, ventes dans Chariow, comparaison par heure de vente. Option à vérifier : une variante de prix identique réservée au lien TikTok (chaque variante a son lien [S15]), seulement si elle peut être cachée de la page.
@@ -269,12 +300,13 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 **Un tableau Google Sheets, une ligne par jour** (chaque soir, 10 minutes) :
 
-| Date | Dépense Meta | Dépense TikTok | Impressions | Vues 3 s | Clics lien | Visites page (Meta) | Visites (TikTok) | Ventes Essentiel | Ventes Premium | Chiffre d'affaires | Commission 15 % | Net | Coût par vente | Messages WhatsApp reçus | Source déclarée | Problèmes d'accès / litiges | Note du jour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Date | Dépense Meta ens. 1 (CM + CI) | Dépense Meta ens. 2 (ML + BF + TG + BJ) | Dépense TikTok | Impressions | Vues 3 s | Clics lien | Visites page (Meta) | Visites (TikTok) | Ventes Essentiel | Ventes Premium | Ventes par pays | Chiffre d'affaires | Commission 15 % | Net | Coût par vente | Questions reçues (contact boutique, commentaires, messages privés) | Source déclarée | Problèmes d'accès / litiges | Note du jour |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 - **La vérité des ventes = le tableau de bord Chariow** (ventes, rapports de gains). Le pixel Meta sert à comparer les pubs entre elles.
 - **Source :** dans le message de bienvenue, demander « Comment as-tu connu la formation ? » et noter la réponse.
-- **Premium :** une colonne de plus dans un onglet à part : date de réception de la vidéo, date du retour de Fabrice (pour tenir le délai qu'il aura confirmé).
+- **Ventes par pays :** le pays de l'acheteur se lit dans la liste de clients Chariow (champ disponible à vérifier dans le tableau de bord) ; sinon, le demander dans le message de bienvenue.
+- **Premium :** un onglet à part : date de réception de la vidéo, date limite (réception + 3 jours ouvrés, délai proposé à valider par Fabrice), date du retour de Fabrice. Une ligne en retard = on prévient l'élève avant la date limite.
 - **Chaque semaine :** total dépensé, total net, coût par vente, taux visites → achats, part du Premium, questions récurrentes (→ FAQ), retours du groupe.
 - **Retraits :** gains disponibles sous 72 h maximum [S19] ; noter les frais réels au premier retrait.
 - **Seuil de 10 % :** vers 5 000 $ de chiffre d'affaires cumulé (≈ 3 millions de FCFA), vérifier le passage à 10 % [S2].
@@ -303,23 +335,25 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - Durées : 4 h 27, leçons de 6 à 14 min, module 2 = 41 min.
 - Calendrier : renvoi vers ce document pour le boost.
 
+**Mise à jour du 23/12/2026 (décisions de lancement de Fabrice) :**
+- `05_COMMUNICATION.md` : vraies dates du 18 au 31 janvier 2027 dans le calendrier ; compte à rebours de la page du 25 au 31 janvier ; délai Premium « sous 3 jours ouvrés » marqué *proposé, à valider* (offre, FAQ, e-mail) ; groupe WhatsApp avec [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] (bonus, FAQ accès, e-mail) ; tous les [NUMÉRO WHATSAPP DE FABRICE] remplacés par le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ; nouvelle FAQ « Comment te poser une question avant d'acheter ? » ; message 3 sans « écrivez-moi en privé » ; point d'attention sur la visibilité du numéro dans les groupes WhatsApp ; « Qui t'accompagne » = [PRÉSENTATION DE FABRICE À COLLER].
+- `03_VIDEO_PROMO.md` : numéro retiré de l'annonce longue, date de fin du prix ajoutée, règle « aucun numéro » ; **script plan par plan, accroches et voix off (03b) inchangés.**
+- `04_VISUELS.md` : checklist « aucun numéro, aucun compte à rebours sur les visuels, photo réelle de Fabrice » ; rappel sur V13.
+
 ---
 
 ## 9. Décisions qui restent à Fabrice
 
-*Déjà décidé le 20/12/2026 et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même.*
+*Déjà décidé et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même (20/12/2026) ; J1 = 18/01/2027, groupe sur WhatsApp, pays ciblés et ordre de priorité, aucun numéro affiché, vidéos hébergées sur Chariow, compte à rebours du 25 au 31/01/2027, présentation tirée du blog (23/12/2026).*
 
-1. **Date de J1** (idéalement au plus tard le 18 janvier 2027, voir section 4), seulement quand les conditions sont remplies.
-2. **Délai de retour du Premium** (par exemple « sous 7 jours après réception de la vidéo » : à confirmer ou à changer), format du retour (écrit, vocal, vidéo), nombre d'allers-retours inclus, et éventuel nombre maximum de corrections par semaine (s'il est réel, on peut l'écrire).
-3. **Groupe d'entraide :** WhatsApp ou Telegram ; qui l'anime ; règles. (Avec l'accès à vie, préciser si le groupe est lui aussi promis à vie ou pour une durée donnée ; tant que ce n'est pas décidé, la page ne promet pas de durée pour le groupe.)
-4. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre).
-5. **Pays ciblés** après vérification des moyens de paiement (2.5).
-6. **Numéro WhatsApp** affiché publiquement (annonce, page, FAQ).
-7. **Bloc « Qui t'accompagne »** : 2-3 phrases vraies et une photo réelle, ou suppression du bloc.
-8. **Hébergement des vidéos :** téléversement sur Chariow (recommandé) ou Vimeo.
-9. **Compte à rebours** sur la dernière semaine : oui ou non (permis, puisque la date est réelle).
-10. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
-11. **Voix off :** `promo_voix_off_Fabrice.mp3` lit l'ancien texte de la pub (vérifié par le directeur) : donner ou non l'accord pour générer la nouvelle voix off de 03b avec « Voix Fabrice » (environ 315 crédits ElevenLabs). Même question pour la leçon 0.1 (`lecon_0-1_voix_off_Fabrice.mp3` = ancien texte).
+1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
+2. **Durée du groupe WhatsApp** : remplacer [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] (à vie, ou une durée précise) ; qui l'anime ; règles. Et décider avec quel numéro le groupe est créé (dans un groupe, les membres voient le numéro de l'administrateur : numéro dédié si le tien doit rester privé).
+3. **Présentation** : coller le texte du blog à la place de [PRÉSENTATION DE FABRICE À COLLER], avec une photo réelle.
+4. **Adresse e-mail de service client** de la boutique (remplace [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]).
+5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
+6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.
+7. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
+8. **Voix off :** `promo_voix_off_Fabrice.mp3` lit l'ancien texte de la pub (vérifié par le directeur) : donner ou non l'accord pour générer la nouvelle voix off de 03b avec « Voix Fabrice » (environ 315 crédits ElevenLabs). Même question pour la leçon 0.1 (`lecon_0-1_voix_off_Fabrice.mp3` = ancien texte).
 
 ---
 
@@ -353,5 +387,12 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - [S27] TikTok, « How to set up Promote for website visits and conversions » : https://ads.tiktok.com/help/article/how-to-set-up-promote-for-website-visits-and-conversions
 - [S28] Chariow, conditions d'utilisation : https://chariow.com/terms-of-service
 - [S29] Document Google non officiel sur le remboursement (auteur inconnu) : https://docs.google.com/document/d/1nQuIJfpflFBIj3PY1J1JSWYIix1yWadI2J0olQfW4SA/export?format=pdf
+
+*Ajoutées le 23/12/2026 :*
+- [S30] Chariow, nouveautés, « Wave est désormais disponible pour vos clients au Burkina Faso » : https://roadmap.chariow.com/en/changelogs/wave-est-desormais-disponible-pour-vos-clients-au-burkina-faso
+- [S31] Aide Chariow, « Contact customer service for a shop on Chariow » (onglet Service client, rubrique Communication) : https://help.chariow.com/en/articles/154-contact-customer-service-for-a-shop-on-chariow
+- [S32] Aide Chariow, « How to optimize the customer experience with your shop's built-in help page » (page `/help`, paramètre `?help=buy`) : https://help.chariow.com/en/articles/291-how-to-optimize-the-customer-experience-with-your-shop-s-built-in-help-page
+- [S33] Aide Chariow, « Contact Chariow support » (chat depuis le tableau de bord, e-mail) : https://help.chariow.com/en/articles/199-contact-chariow-support-get-help-fast
+- Pays recherchés sans résultat propre à Chariow le 23/12/2026 : Cameroun, Mali, Togo, Bénin (la page [S4] renvoie à une liste de pays qui n'a pas pu être lue).
 
 *Limite de cette vérification : les pages ont été lues à travers un moteur de recherche (extraits), pas ouvertes en entier. Tout ce qui est marqué « à vérifier » doit l'être dans le tableau de bord Chariow avant le lancement.*

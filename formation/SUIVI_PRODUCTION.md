@@ -156,3 +156,25 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - Le prompt 98 donne un exemple de budget de pub (3 000 FCFA par jour). Ce n'est qu'un exemple, différent du budget de lancement de Fabrice (06).
   - Prompt 61 : « micro à moins de 10 000 FCFA » est un ordre de grandeur, à vérifier ou à retirer.
 - **Destinataire :** directeur général.
+
+### [23/12/2026] Agent : marketing (décisions de lancement de Fabrice)
+- **Livré :** `05_COMMUNICATION.md`, `06_MARKETING.md`, `03_VIDEO_PROMO.md`, `04_VISUELS.md` mis à jour. Dans `RAPPORT_DIRECTEUR.md`, la liste des décisions en attente est mise à jour : ce qui est décidé est retiré, ce qui reste est listé.
+- **Décisions appliquées :**
+  - **Dates.** J1 = lundi 18/01/2027, J14 = dimanche 31/01/2027. Les vraies dates sont dans les calendriers de 05 et 06. J+1 = lundi 01/02 : changement de prix et retrait du compte à rebours.
+  - **Correction Premium.** « Sous 3 jours ouvrés après l'envoi de la vidéo », marqué *proposé, à valider par Fabrice* (offre, FAQ, e-mail, 06). Un onglet de suivi des délais est ajouté (06, section 7).
+  - **Groupe d'entraide.** WhatsApp, avec [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] partout. Plus aucune mention de Telegram pour le groupe ; le bot d'alertes de vente Telegram, qui sert seulement à Fabrice, est conservé.
+  - **Pays.** Ordre Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, Bénin. Deux ensembles Meta : Cameroun + Côte d'Ivoire à 60 % (8 400 FCFA en semaine 1), les 4 autres à 40 % (5 600 FCFA). Le Bénin sort en premier si un pays doit être retiré. Les totaux sont inchangés : 21 000 en semaine 1, plafond de 56 000. Règle de rééquilibrage à J7 sur les vrais chiffres. Pour TikTok Promote, 2 ou 3 pays au plus par promotion.
+  - **Aucun numéro.** Tous les [NUMÉRO WHATSAPP DE FABRICE] sont retirés de 03, 05 et 06. Les questions passent par la FAQ, le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) et les messages privés Facebook / Instagram. Le plan B « Messages » passe de WhatsApp à Messenger / Instagram Direct, parce qu'une conversation WhatsApp ouverte par une pub montre le numéro. La checklist de 04 interdit tout numéro et tout espace réservé sur les visuels. Pub v2 du monteur contrôlée : aucun numéro.
+  - **Vidéos.** Hébergées sur Chariow (« Cours »).
+  - **Compte à rebours.** Du 25 au 31/01/2027, fin à 23 h 59. Ce fuseau est à vérifier : à 23 h 59 GMT, il est déjà 0 h 59 le 1er février à Douala et à Cotonou, donc la page dira « heure d'Abidjan ».
+  - **Présentation.** [PRÉSENTATION DE FABRICE À COLLER], rien d'inventé.
+- **Vérifié sur l'aide Chariow le 23/12/2026 (sources [S30] à [S33] dans 06) :**
+  - Paiement confirmé pour la Côte d'Ivoire (déjà) et pour le **Burkina Faso (Wave)**.
+  - **Cameroun, Mali, Togo, Bénin : rien de publié par Chariow pour ces pays, donc « à vérifier dans le tableau de bord »** (ou par le chat du support), avant de les cibler.
+  - Contact vendeur : onglet Service client (Communication), où le vendeur peut mettre un e-mail, un téléphone ou un WhatsApp ; **on ne remplit que l'e-mail**. Chaque boutique a aussi une page d'aide intégrée (`/help`), et le support Chariow répond par chat et par e-mail. **Aucun formulaire de contact vers le vendeur trouvé : à vérifier dans le tableau de bord.**
+- **Points d'attention pour Fabrice :**
+  - Dans un groupe WhatsApp, les membres voient en principe le numéro de l'administrateur. Il en va de même pour le message 3 posté dans des groupes. Si ton numéro doit rester privé, utilise un numéro dédié ou demande aux administrateurs de partager le lien.
+  - Vérifier que les champs téléphone et WhatsApp vides dans Chariow n'affichent aucun numéro ailleurs (test 2.8).
+- **Inchangés :** script plan par plan, accroches, texte de voix off (03b). Rien à refaire pour le monteur.
+- **Restent à Fabrice :** valider le délai Premium, la durée du groupe et son numéro, la présentation et la photo, l'e-mail de service client, le budget et la répartition 60 / 40, les moyens de paiement des 4 pays non confirmés, les codes promo.
+- **Destinataire :** directeur général.

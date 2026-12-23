@@ -91,17 +91,19 @@
 2. **Voix off de la leçon 0.1** (texte de 02b) : la régénérer avec « Voix Fabrice » (coût annoncé avant génération) ou la dire toi-même face caméra ?
 3. Les accroches B, C et D se génèrent chacune en un court fichier séparé : coût à annoncer avant génération.
 
-**Offre et page**
+**Déjà décidé par Fabrice (appliqué le 23/12/2026 par le marketing dans 03, 04, 05 et 06) :** J1 = lundi 18/01/2027, calendrier daté jusqu'au dimanche 31/01/2027 ; groupe d'entraide sur WhatsApp ; pays ciblés par ordre de priorité Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, puis Bénin ; **aucun numéro de téléphone affiché** (questions par la FAQ et le contact e-mail de la boutique Chariow) ; vidéos hébergées sur Chariow (« Cours ») ; compte à rebours du 25 au 31/01/2027 sur la page Chariow ; bloc « Qui t'accompagne » = présentation du blog de Fabrice, à coller.
 
-4. Délai, format et nombre d'allers-retours de la correction Premium.
-5. Groupe d'entraide : WhatsApp ou Telegram, et pour combien de temps (la page ne promet aucune durée pour le groupe).
-6. Numéro WhatsApp public, bloc « Qui t'accompagne » (des faits vrais et une photo, ou on retire le bloc).
-7. Hébergement des vidéos (téléversement sur Chariow recommandé), compte à rebours la dernière semaine (oui ou non), codes promo (aucun pendant le lancement ?).
+**Offre et page (reste à faire)**
 
-**Lancement**
+4. Correction Premium : valider le délai **proposé** « sous 3 jours ouvrés après l'envoi de la vidéo » (ou le changer), puis format et nombre d'allers-retours.
+5. Groupe WhatsApp : durée promise (aujourd'hui [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] partout) et numéro utilisé pour le créer (les membres d'un groupe voient le numéro de l'administrateur).
+6. Coller la présentation du blog à la place de [PRÉSENTATION DE FABRICE À COLLER], avec une photo réelle ; fournir l'adresse e-mail de service client ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]).
+7. Codes promo (aucun pendant le lancement ?).
 
-8. Date de J1 (au plus tard le 18/01/2027 pour 14 jours au prix de lancement), seulement quand les conditions de départ sont remplies.
-9. Budget pub : 21 000 FCFA en semaine 1, et plafond de 56 000 FCFA à confirmer. Pays ciblés, une fois les moyens de paiement vérifiés.
+**Lancement (reste à faire)**
+
+8. J1 = 18/01/2027 est fixé ; si une condition de départ manque ce jour-là, le lancement est raccourci, la date du 31/01 ne bouge pas.
+9. Budget pub : 21 000 FCFA en semaine 1 et plafond de 56 000 FCFA à confirmer, avec la répartition proposée de 60 % pour Cameroun + Côte d'Ivoire et 40 % pour Mali + Burkina Faso + Togo + Bénin. Moyens de paiement : confirmés publiquement par Chariow seulement pour la Côte d'Ivoire et (Wave) le Burkina Faso ; Cameroun, Mali, Togo et Bénin sont **à vérifier dans le tableau de bord** (ou par le chat du support) avant de les cibler.
 10. Faire confirmer par le support Chariow que « pas de remboursement » est compatible avec leurs conditions.
 
 ---

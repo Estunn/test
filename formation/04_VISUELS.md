@@ -152,6 +152,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - Bouton orange : **Je commence pour 15 000 FCFA** (même texte que le bouton de la page Chariow, `05_COMMUNICATION.md`)
 - Petite ligne sous le bouton : « Ordinateur (Windows ou Mac) nécessaire pour la connexion. App CapCut dans ChatGPT selon ton pays ; connecteur Claude communautaire, non officiel, selon ta version de CapCut. »
 - Mention bas de page : « CapCut est une marque de ses propriétaires respectifs. Formation indépendante, non affiliée. »
+- Pas de numéro de téléphone ni de bloc « contact WhatsApp » sur la bannière (les questions passent par la FAQ et le contact de la boutique Chariow).
 
 **Prompt image :**
 > Photo horizontale 16:9. Awa (même description que V1) assise sur un tabouret dans sa boutique à Treichville, Abidjan, devant un ordinateur portable posé sur le comptoir, casque audio sur une oreille. L'écran flou montre une interface de montage générique : aperçu d'une vidéo verticale avec des sous-titres en bas, timeline colorée orange et verte en dessous. Elle se tourne à moitié vers Koffi (même description que V3), debout à côté d'elle, qui se penche pour regarder l'écran en souriant, une main posée sur le dossier du tabouret. Micro-cravate et téléphone posés sur le comptoir. Pagnes empilés, rideau de perles à l'entrée, lumière de fin d'après-midi entrant par la porte. Cadrage plan moyen, sujets sur la moitié droite, moitié gauche sombre et simple pour le texte. Objectif 35 mm, f/2.2. Ambiance « coulisses vraies ». + bloc réalisme.
@@ -248,4 +249,7 @@ Gabarit commun : fond photo + bandeau Nuit à gauche (40 %), numéro du module e
 - [ ] Prix identiques partout : 15 000 FCFA au lieu de 25 000 (Premium 30 000 au lieu de 50 000) ; « 28 leçons », « 10 modules ».
 - [ ] Aucun chiffre non prouvé (« en 10 min », « 2 h de montage », vues, ventes) et aucune fonction CapCut présentée comme gratuite.
 - [ ] Page de vente : ligne « ordinateur nécessaire · ChatGPT selon pays · connecteur Claude non officiel » visible sous le bouton.
+- [ ] **Aucun numéro de téléphone** (ni WhatsApp) sur aucun visuel, ni espace réservé pour un numéro (décision de Fabrice, 23/12/2026). Les visuels renvoient seulement vers la page Chariow (« En savoir plus », lien en bio).
+- [ ] Aucun compte à rebours dessiné sur les visuels : le seul compte à rebours est celui de la page Chariow (25 au 31 janvier 2027).
+- [ ] Bloc « Qui t'accompagne » de la page : photo réelle de Fabrice fournie par lui (pas d'image générée).
 - [ ] Zones de sécurité respectées sur les formats 9:16.
