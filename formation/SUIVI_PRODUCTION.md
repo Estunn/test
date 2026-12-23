@@ -137,3 +137,22 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - Les zones sûres sont données en repères approximatifs.
   - Le bonus « 100 prompts » n'est toujours pas rédigé (hors de cette commande).
 - **Destinataire :** directeur général.
+
+### [23/12/2026] Agent : rédacteur pédagogique (bonus « 100 prompts »)
+- **Livré :** `formation/07_BONUS_100_PROMPTS.md`, « 100 prompts pour monter avec l'IA dans CapCut ».
+  - En tête : mode d'emploi en 6 points (remplir les [CROCHETS], donner des détails vrais, quel chemin pour quels prompts, demander une correction précise avec « Garde tout le reste identique », 2 allers-retours maximum, une version = un nom) et rappel honnête (l'IA peut se tromper, toujours vérifier dans CapCut ; on regarde la couronne et on n'affirme jamais qu'une fonction est gratuite ; chemin B non officiel avec ses règles ; Sora fermé ; données privées).
+  - 10 catégories de 10 prompts, numérotés de 1 à 100 (vérifié : 100 titres). Pour chacun : un titre, « quand l'utiliser », le prompt dans un bloc de code avec des [CROCHETS], et souvent un conseil ou un plan B.
+  - Exemples locaux : pagnes à Dantokpa, maquis à Angré, salon à Yopougon, téléphones à Adjamé, couture à Bamako et Ouagadougou, cosmétiques à Douala, église à Akpakpa, gâteaux, langues locales. Prix en FCFA.
+  - Mention de non-affiliation en fin de document.
+- **Cohérence avec les leçons :** les prompts 1, 11, 34, 41, 51 et 81 reprennent ceux des leçons 3.1, 3.2, 4.2, 2.4, 5.2 et 4.3, avec de légers ajouts (vérifier le total des durées, compte rendu final).
+- **Catégorie 3 (chemin B) :**
+  - Seuls les noms des outils VectCutAPI sont utilisés (create_draft, add_video, add_text, add_subtitle, add_audio, add_image, add_video_keyframe, get_video_duration, save_draft), avec un seul réglage nommé : `auto_deploy: false`.
+  - **Aucun autre nom de paramètre n'est inventé.** Les prompts demandent à Claude de lire les réglages de chaque outil et de dire si un réglage n'existe pas. La recherche web du 23/12 n'a trouvé que des copies du README chez des tiers, sans liste fiable des paramètres.
+  - Partout : nom de projet tout neuf, CapCut fermé, dépôt par le script d'adaptation, pas de lien « draft_url ».
+- **Points à vérifier :**
+  - **[À CONFIRMER SUR LE PC]** : add_image (prompt 25), add_audio (26), add_video_keyframe (27) et add_subtitle (28) n'ont pas été testés. Il faut aussi savoir si add_subtitle accepte un fichier .srt. Le prompt 40 (extraire des images avec Claude Code) a peut-être besoin de FFmpeg.
+  - Le prompt 29 renvoie au script d'adaptation, dont la commande est encore [À FINALISER] dans le guide.
+  - Les noms de fonctions CapCut (supprimer les silences, ducking, karaoké, vidéo longue en shorts, ajustement automatique) sont toujours donnés comme « le nom peut varier, peut porter la couronne ». À revérifier le jour J.
+  - Le prompt 98 donne un exemple de budget de pub (3 000 FCFA par jour). Ce n'est qu'un exemple, différent du budget de lancement de Fabrice (06).
+  - Prompt 61 : « micro à moins de 10 000 FCFA » est un ordre de grandeur, à vérifier ou à retirer.
+- **Destinataire :** directeur général.
