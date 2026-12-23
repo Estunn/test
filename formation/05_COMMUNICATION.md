@@ -6,8 +6,9 @@ Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4
 
 > **Règles appliquées dans tout ce document**
 > - **Prix :** Essentiel **15 000 FCFA** (prix de lancement, ≈ 23 €) au lieu de 25 000 FCFA ; Premium **30 000 FCFA** (≈ 46 €) au lieu de 50 000 FCFA. Rien d'autre.
-> - **Pas de fausse urgence :** pas de « places limitées », pas de compte à rebours, pas de « dernière chance » inventée. Fabrice a fixé une vraie date de fin du prix de lancement : **31 janvier 2027 inclus** ; à partir du 1er février 2027, la formation est vendue au prix normal (25 000 / 50 000 FCFA). Cette date est la seule « échéance » qu'on cite, et elle doit être tenue.
+> - **Pas de fausse urgence :** pas de « places limitées », pas de « dernière chance » inventée, pas de compte à rebours inventé. Fabrice a fixé une vraie date de fin du prix de lancement : **31 janvier 2027 inclus** ; à partir du 1er février 2027, la formation est vendue au prix normal (25 000 / 50 000 FCFA). Cette date est la seule « échéance » qu'on cite, et elle doit être tenue. **Seul compte à rebours autorisé :** celui de la page Chariow, affiché **du 25 au 31 janvier 2027**, réglé sur la vraie fin (31/01/2027 à 23 h 59), retiré le 1er février (décision de Fabrice).
 > - **Conditions décidées par Fabrice (20/12/2026) :** **pas de remboursement** (écrit clairement avant l'achat) ; **accès à vie** à la formation et à ses mises à jour ; Premium : **Fabrice corrige lui-même** chaque vidéo.
+> - **Décisions de lancement de Fabrice (appliquées le 23/12/2026) :** lancement **du lundi 18 au dimanche 31 janvier 2027** ; correction Premium **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) ; groupe d'entraide sur **WhatsApp**, durée : **[DURÉE DU GROUPE À CONFIRMER PAR FABRICE]** (rien d'autre n'est promis) ; vidéos hébergées sur Chariow (produit « Cours ») ; **aucun numéro de téléphone affiché nulle part** : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
 > - **Pas de faux témoignages, pas de faux chiffres :** aucun avis d'élève, aucun nombre d'élèves, de vues ou de ventes, aucun « montage en X minutes ». Les seuls faits mis en avant sont ceux de la formation et du test réel du 19/12/2026.
 > - **Honnêteté sur la connexion :** un ordinateur (Windows ou Mac) est nécessaire pour connecter l'IA à CapCut. Chemin A (app CapCut dans ChatGPT) : officiel, mais pas disponible dans tous les pays. Chemin B (Claude + connecteur MCP CapCut) : **communautaire, non officiel, dépend de la version de CapCut**, il faut toujours vérifier que le brouillon s'ouvre. Chemin C (sans connecteur, l'IA te dicte la recette de montage) : marche partout.
 > - **Fonctions CapCut :** on ne dit jamais qu'une fonction précise est gratuite. On dit : « certaines sont gratuites, d'autres Pro, la liste change ; la formation te donne toujours un plan B gratuit ».
@@ -41,7 +42,8 @@ Et si la connexion ne marche pas chez toi ? Tu n'es pas laissé de côté : l'IA
 Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé un projet de test via un connecteur communautaire : 3 clips d'essai, 12 secondes, format vertical, un titre. Le projet s'ouvre dans CapCut avec tout son contenu, **après une étape d'adaptation** que je te montre (sans elle, il ne s'ouvre pas). C'est un test court, pas encore un montage complet : je te le dis tel quel. *[Visuel : capture réelle du projet ouvert dans CapCut, la même que celle du calendrier J3.]*
 
 ### Qui t'accompagne
-*[À COMPLÉTER par Fabrice : 2 ou 3 phrases vraies sur toi (ce que tu fais, depuis quand tu montes des vidéos ou formes des gens, ce que tu as déjà produit), avec une photo réelle. Pas de chiffre qui ne soit pas vérifiable. Si tu préfères ne rien mettre, supprimer ce bloc.]*
+[PRÉSENTATION DE FABRICE À COLLER]
+*(Fabrice fournit sa présentation, déjà publiée sur son blog, et une photo réelle. On la colle telle quelle ; on n'ajoute rien, et aucun chiffre qui ne soit pas vérifiable.)*
 
 ### C'est pour toi si…
 - tu es **commerçant(e), créateur ou créatrice, formateur, formatrice ou community manager**, en Afrique francophone ou ailleurs ;
@@ -94,7 +96,7 @@ Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé
 - **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP) + **script d'adaptation pour CapCut 10** (il dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent.
 - **Fiche « Couronne ou pas ? »** : les fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli, car la liste change).
 - **Modèle de plan de montage** (Google Sheets) + **checklist d'export** par plateforme.
-- **Groupe d'entraide WhatsApp / Telegram**, notamment pour t'aider à l'installation.
+- **Groupe d'entraide WhatsApp** ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE]), notamment pour t'aider à l'installation.
 
 ### Ce qu'il te faut
 - **Un ordinateur Windows ou Mac** pour la connexion IA ↔ CapCut (le téléphone sert pour filmer et pour certaines retouches).
@@ -108,12 +110,12 @@ Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé
 Les 28 leçons (modules 0 à 9) + les 100 prompts pour monter avec l'IA dans CapCut + le guide des connecteurs + les fiches + le groupe d'entraide.
 
 **Premium : 30 000 FCFA** (prix de lancement, au lieu de 50 000 FCFA · ≈ 46 €)
-Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan.
+Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication.]*
 
 Paiement sécurisé sur Chariow, par **Mobile Money ou carte bancaire** (les moyens disponibles dans ton pays s'affichent sur la page de paiement).
 **Prix de lancement valable jusqu'au 31 janvier 2027 inclus.** À partir du 1er février 2027 : 25 000 FCFA (Essentiel) et 50 000 FCFA (Premium).
 **Accès à vie** à la formation et à ses mises à jour.
-**Pas de remboursement :** c'est un produit numérique, accessible dès le paiement confirmé. Lis bien la page, la liste « Ce n'est pas pour toi si… » et la foire aux questions, et pose-moi tes questions sur WhatsApp **avant** de payer. Si tu as payé et que tu n'as pas accès, ce n'est pas un remboursement qu'il te faut : écris-moi, je règle ton accès.
+**Pas de remboursement :** c'est un produit numérique, accessible dès le paiement confirmé. Lis bien la page, la liste « Ce n'est pas pour toi si… » et la foire aux questions, et pose-moi tes questions **avant** de payer, par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Si tu as payé et que tu n'as pas accès, ce n'est pas un remboursement qu'il te faut : écris-moi à la même adresse, je règle ton accès.
 
 ### Ce que je te garantis vraiment
 - **La méthode complète en 28 leçons**, telles que décrites dans le programme ci-dessus, **accessibles à vie**, mises à jour comprises.
@@ -167,16 +169,19 @@ Non, ce n'est pas obligatoire. Dans CapCut, certaines fonctions IA sont gratuite
 28 leçons de 6 à 14 minutes, environ 4 h 27 au total. Le parcours est pensé pour être suivi en 7 jours, mais tu avances à ton rythme. Prévois du temps en plus pour les exercices : c'est en les faisant que tu progresses.
 
 **Quelle différence entre Essentiel et Premium ?**
-Les deux donnent accès à toutes les leçons, aux 100 prompts, au guide, aux fiches et au groupe d'entraide. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan. *[Délai de retour : à confirmer par Fabrice avant publication, par exemple « sous 7 jours après réception de ta vidéo ». Ne rien écrire tant qu'il ne l'a pas confirmé.]*
+Les deux donnent accès à toutes les leçons, aux 100 prompts, au guide, aux fiches et au groupe d'entraide. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication ; format du retour et nombre d'allers-retours : à préciser par Fabrice.]*
 
 **Puis-je être remboursé ?**
-Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi sur WhatsApp avant de payer : [NUMÉRO WHATSAPP DE FABRICE]. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi : je règle ton accès.
+Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi avant de payer, par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi à la même adresse : je règle ton accès.
 
 **Combien de temps je garde l'accès ?**
-À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent).
+À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent). Le groupe d'entraide WhatsApp : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE].
 
 **Comment je reçois la formation après le paiement ?**
-Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide est dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
+Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide WhatsApp est dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Tu peux aussi consulter la page d'aide de la boutique (paiement et accès) et le support Chariow (chat ou e-mail).
+
+**Comment te poser une question avant d'acheter ?**
+Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sinon, écris-moi par le contact de la boutique Chariow : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Je réponds à tout le monde.
 
 **Et si CapCut fait une mise à jour et que le connecteur ne marche plus ?**
 Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux poser ta question dans le groupe d'entraide.
@@ -197,28 +202,31 @@ Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est c
 - les 28 leçons sont en ligne sur Chariow ;
 - le bonus **« 100 prompts pour monter avec l'IA dans CapCut »** et le **guide des connecteurs** sont rédigés (ils sont promis partout) ;
 - la page Chariow est publiée, le paiement Mobile Money et carte est testé ;
-- le groupe d'entraide existe et son lien est prêt ;
+- le groupe d'entraide WhatsApp existe et son lien est prêt (et sa durée est confirmée par Fabrice) ;
+- l'adresse e-mail de service client est renseignée dans la boutique Chariow (aucun numéro de téléphone) ;
 - les réponses rapides sont prêtes (lien Chariow, résumé du programme, phrase « ordinateur nécessaire pour la connexion IA ↔ CapCut ») ;
 - la pub est montée (accroches A, B, C, D).
 
 **Principes :** une idée par jour, publiée sur les 4 canaux (adaptée au format). Chaque publication renvoie vers la page Chariow (lien en bio sur Instagram et TikTok, lien direct sur Facebook et WhatsApp). On montre de vrais écrans et de vraies étapes, jamais de faux résultats. Étiquette « contenu généré par IA » activée quand on utilise les images d'Awa ou la voix clonée. Le boost payant suit le plan du marketing (`06_MARKETING.md`, sections 5 et 6) ; ce calendrier, c'est la publication organique.
 
-| Jour | Thème | Facebook | Instagram | TikTok | Statut WhatsApp |
-|---|---|---|---|---|---|
-| **J1** | Annonce | Pub (accroche A) + annonce longue de `03_VIDEO_PROMO.md` + lien Chariow | Reel : pub accroche A + légende courte | Pub accroche A + légende TikTok longue | Message WhatsApp n° 1 (ci-dessous) + la pub |
-| **J2** | La différence | Post texte : « Créer avec l'IA, tout le monde en parle. Monter TES vidéos avec l'IA, c'est autre chose » (expliquer en 5 lignes) | Carrousel 5 diapos : les 5 gestes (connecte, envoie, l'IA monte, tu retouches, tu publies) | Face caméra 30 s : la même idée | Image de la diapo « 5 gestes » + lien |
-| **J3** | Coulisses : le test réel | Vidéo d'écran : le projet créé par l'IA qui s'ouvre dans CapCut 10 (test du 19/12) + texte honnête : test court, étape d'adaptation nécessaire | Reel de la même capture | Même vidéo, légende « Je l'ai testé avant de te le vendre » | Capture d'écran du projet ouvert dans CapCut + 1 phrase |
-| **J4** | Les 3 chemins | Post : officiel, communautaire, universel. Lequel pour toi ? (résumé de la leçon 2.1) | Carrousel : tableau des 3 chemins | Face caméra : « ChatGPT, Claude ou sans connecteur ? » | Message WhatsApp n° 2 (FAQ) |
-| **J5** | Valeur gratuite : 3 prompts | Post : 3 prompts tirés des 100 (un script, un prompt de montage, une demande de correction) | Carrousel : les 3 prompts, à enregistrer | Vidéo écran : un prompt collé dans l'IA, la réponse | Un des 3 prompts en texte + lien |
-| **J6** | Réponse aux questions | Post FAQ : « Est-ce officiel ? » et « Ça marche dans mon pays ? » (réponses de la page) | Story questions-réponses + Reel court | Réponse vidéo au commentaire le plus fréquent | Message WhatsApp n° 3 (groupes) |
-| **J7** | La couronne | Post : « Gratuit ou Pro ? Comment repérer la couronne dans CapCut, et le plan B » (extrait de la leçon 1.2) | Reel : la couronne à l'écran | Astuce 20 s | Astuce en 2 lignes + lien |
-| **J8** | Pub, accroche B | Pub accroche B + annonce courte | Reel accroche B | Pub accroche B | Pub accroche B |
-| **J9** | Démo de la méthode | Extrait de la leçon 0.1 (la démo), 60 à 90 s, si elle est tournée | Reel de l'extrait | Extrait vertical | Extrait + lien |
-| **J10** | Retouches IA dans CapCut | Avant / après d'un même rush : sous-titres automatiques, silences enlevés, cadrage 9:16 (vrai rush de Fabrice, sans chiffre de temps) | Reel avant / après | Même vidéo | Capture avant / après |
-| **J11** | Pour qui, pas pour qui | Post texte : « Cette formation n'est pas pour toi si… » (liste honnête de la page) | Carrousel | Face caméra | Message WhatsApp n° 4 (relance des personnes qui ont demandé des infos) |
-| **J12** | Pub, accroche C ou D | Pub accroche retenue par le marketing | Reel | Pub | Pub |
-| **J13** | Premium | Post : ce que contient la correction personnalisée (retour plan par plan), pour qui c'est utile | Story + carrousel | Face caméra 30 s | Présentation du Premium + lien |
-| **J14** | Récapitulatif | Post récapitulatif : programme, bonus, prix, ce qu'il faut avoir, lien. Rappeler, une seule fois et sans dramatiser, que le prix de lancement est valable jusqu'au 31 janvier 2027 inclus | Carrousel récapitulatif | Pub accroche gagnante | Message WhatsApp n° 5 (relance finale douce) |
+**Dates (décision de Fabrice) :** J1 = **lundi 18 janvier 2027**, J14 = **dimanche 31 janvier 2027**, dernier jour du prix de lancement. Le **compte à rebours** de la page Chariow s'affiche à partir de J8 (lundi 25 janvier) et jusqu'au 31 janvier à 23 h 59 ; il est retiré le 1er février.
+
+| Jour | Date | Thème | Facebook | Instagram | TikTok | Statut WhatsApp |
+|---|---|---|---|---|---|---|
+| **J1** | lun. 18/01/2027 | Annonce | Pub (accroche A) + annonce longue de `03_VIDEO_PROMO.md` + lien Chariow | Reel : pub accroche A + légende courte | Pub accroche A + légende TikTok longue | Message WhatsApp n° 1 (ci-dessous) + la pub |
+| **J2** | mar. 19/01 | La différence | Post texte : « Créer avec l'IA, tout le monde en parle. Monter TES vidéos avec l'IA, c'est autre chose » (expliquer en 5 lignes) | Carrousel 5 diapos : les 5 gestes (connecte, envoie, l'IA monte, tu retouches, tu publies) | Face caméra 30 s : la même idée | Image de la diapo « 5 gestes » + lien |
+| **J3** | mer. 20/01 | Coulisses : le test réel | Vidéo d'écran : le projet créé par l'IA qui s'ouvre dans CapCut 10 (test du 19/12) + texte honnête : test court, étape d'adaptation nécessaire | Reel de la même capture | Même vidéo, légende « Je l'ai testé avant de te le vendre » | Capture d'écran du projet ouvert dans CapCut + 1 phrase |
+| **J4** | jeu. 21/01 | Les 3 chemins | Post : officiel, communautaire, universel. Lequel pour toi ? (résumé de la leçon 2.1) | Carrousel : tableau des 3 chemins | Face caméra : « ChatGPT, Claude ou sans connecteur ? » | Message WhatsApp n° 2 (FAQ) |
+| **J5** | ven. 22/01 | Valeur gratuite : 3 prompts | Post : 3 prompts tirés des 100 (un script, un prompt de montage, une demande de correction) | Carrousel : les 3 prompts, à enregistrer | Vidéo écran : un prompt collé dans l'IA, la réponse | Un des 3 prompts en texte + lien |
+| **J6** | sam. 23/01 | Réponse aux questions | Post FAQ : « Est-ce officiel ? » et « Ça marche dans mon pays ? » (réponses de la page) | Story questions-réponses + Reel court | Réponse vidéo au commentaire le plus fréquent | Message WhatsApp n° 3 (groupes) |
+| **J7** | dim. 24/01 | La couronne | Post : « Gratuit ou Pro ? Comment repérer la couronne dans CapCut, et le plan B » (extrait de la leçon 1.2) | Reel : la couronne à l'écran | Astuce 20 s | Astuce en 2 lignes + lien |
+| **J8** | lun. 25/01 | Pub, accroche B (début du compte à rebours sur la page Chariow) | Pub accroche B + annonce courte | Reel accroche B | Pub accroche B | Pub accroche B |
+| **J9** | mar. 26/01 | Démo de la méthode | Extrait de la leçon 0.1 (la démo), 60 à 90 s, si elle est tournée | Reel de l'extrait | Extrait vertical | Extrait + lien |
+| **J10** | mer. 27/01 | Retouches IA dans CapCut | Avant / après d'un même rush : sous-titres automatiques, silences enlevés, cadrage 9:16 (vrai rush de Fabrice, sans chiffre de temps) | Reel avant / après | Même vidéo | Capture avant / après |
+| **J11** | jeu. 28/01 | Pour qui, pas pour qui | Post texte : « Cette formation n'est pas pour toi si… » (liste honnête de la page) | Carrousel | Face caméra | Message WhatsApp n° 4 (relance des personnes qui ont demandé des infos) |
+| **J12** | ven. 29/01 | Pub, accroche C ou D | Pub accroche retenue par le marketing | Reel | Pub | Pub |
+| **J13** | sam. 30/01 | Premium | Post : ce que contient la correction personnalisée (retour plan par plan, délai une fois validé par Fabrice), pour qui c'est utile | Story + carrousel | Face caméra 30 s | Présentation du Premium + lien |
+| **J14** | dim. 31/01 | Récapitulatif | Post récapitulatif : programme, bonus, prix, ce qu'il faut avoir, lien. Rappeler, une seule fois et sans dramatiser, que c'est aujourd'hui le dernier jour du prix de lancement (31 janvier 2027 inclus) ; demain, 25 000 FCFA | Carrousel récapitulatif | Pub accroche gagnante | Message WhatsApp n° 5 (relance finale douce) |
 
 **Après J14 :** on continue avec les contenus qui ont le mieux marché (selon les vrais chiffres des plateformes), et on publie les projets d'élèves **uniquement avec leur accord écrit**, tels quels.
 
@@ -226,7 +234,8 @@ Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est c
 
 ## 3. Messages WhatsApp
 
-*Règles : envoyer dans un groupe seulement si l'administrateur l'accepte ; relancer seulement les personnes qui ont écrit pour demander des informations ; une seule relance par personne, et on arrête si la personne dit non.*
+*Règles : envoyer dans un groupe seulement si l'administrateur l'accepte ; relancer seulement les personnes qui ont écrit pour demander des informations, **par le canal par lequel elles ont écrit** (e-mail du contact de la boutique, ou WhatsApp si la personne a écrit d'elle-même sur WhatsApp) ; une seule relance par personne, et on arrête si la personne dit non. **Aucun message ne donne de numéro de téléphone** : les questions sont renvoyées vers la FAQ et le contact de la page Chariow.*
+*Point d'attention pour Fabrice : un statut WhatsApp n'est vu que par des contacts qui ont déjà ton numéro, mais un message posté dans un groupe (message 3) montre ton numéro à tous les membres du groupe, comme tout message WhatsApp. Si tu veux qu'il reste privé, ne poste pas toi-même dans les groupes (demande à l'administrateur de partager le lien Chariow) ou utilise un numéro dédié.*
 
 ### Message 1 : statut d'annonce (J1)
 > Nouvelle formation 🎬
@@ -249,8 +258,8 @@ Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est c
 > Le principe : tu connectes une IA (ChatGPT ou Claude) à CapCut sur ton ordinateur, tu lui donnes ton script, tes vidéos et ta consigne, elle prépare le montage, et toi tu retouches et tu publies.
 > Je suis honnête sur les limites : il faut un ordinateur, l'app officielle n'est pas disponible dans tous les pays, et le connecteur pour Claude n'est pas officiel. C'est pour ça qu'il y a aussi une méthode sans connecteur, qui marche partout.
 > 28 leçons, 100 prompts, un groupe d'entraide. **15 000 FCFA** (prix de lancement, au lieu de 25 000), Mobile Money ou carte.
-> Le programme complet : [LIEN CHARIOW]
-> Si vous avez des questions, écrivez-moi en privé, je réponds à tout le monde.
+> Le programme complet et les réponses aux questions fréquentes : [LIEN CHARIOW]
+> Une autre question ? Le contact de la boutique est sur la page, je réponds à tout le monde.
 
 ### Message 4 : relance d'une personne qui a demandé des informations (2 à 3 jours après sa demande)
 > Bonjour [Prénom], c'est Fabrice 🙂 Tu m'avais écrit au sujet de la formation « Monte tes vidéos avec l'IA dans CapCut ».
@@ -303,14 +312,14 @@ Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est c
 > - 100 prompts pour monter avec l'IA dans CapCut
 > - le guide d'installation des connecteurs, mis à jour quand les outils changent
 > - la fiche « Couronne ou pas ? », le modèle de plan de montage et la checklist d'export
-> - le groupe d'entraide
+> - le groupe d'entraide WhatsApp ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE])
 >
 > **Prix de lancement :**
 > - **Essentiel : 15 000 FCFA** au lieu de 25 000
-> - **Premium : 30 000 FCFA** au lieu de 50 000, avec ma correction personnalisée de ta vidéo finale, plan par plan
+> - **Premium : 30 000 FCFA** au lieu de 50 000, avec ma correction personnalisée de ta vidéo finale, plan par plan, sous 3 jours ouvrés après l'envoi de ta vidéo *[délai proposé, à valider par Fabrice]*
 >
 > Paiement par Mobile Money ou carte sur ma boutique Chariow.
-> Le prix de lancement est valable jusqu'au 31 janvier 2027 inclus. Accès à vie, mises à jour comprises. Pas de remboursement : pose-moi tes questions avant d'acheter, je réponds à tout.
+> Le prix de lancement est valable jusqu'au dimanche 31 janvier 2027 inclus. Accès à vie, mises à jour comprises. Pas de remboursement : pose-moi tes questions avant d'acheter, je réponds à tout.
 >
 > 👉 **[Voir le programme complet et m'inscrire]([LIEN CHARIOW])**
 >

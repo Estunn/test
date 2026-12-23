@@ -99,3 +99,10 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - **Monteur vidéo** : après l'accord de Fabrice et la nouvelle voix off, monter promo_A à D et recaler les temps sur l'audio réel. Tester `add_image`, `add_audio` et `add_video_keyframe` pour la leçon 8.2.
   - **Constructeur de la page `livrable/`** : reconstruire la page à partir des fichiers actuels.
 - **Destinataire :** Fabrice (décisions regroupées dans le rapport, section « Décisions restant à Fabrice »).
+
+### [23/12/2026] Monteur vidéo : pub v2 montée (avec accord de Fabrice pour la voix)
+- Livré : `formation/audio/promo_voix_off_Fabrice_v2.mp3` (« Voix Fabrice », eleven_v4, 34,8 s, 301 crédits ElevenLabs, texte exact de 03b) ; `formation/montage/pub_v2.json` (réglages) ; `formation/montage/pub_monte_ia_capcut_v2.mp4` (1080×1920, 30 i/s, 36,5 s), monté avec `outils/montage_pub.py`.
+- Plans calés sur la vraie voix : 01_probleme 0–2,6 s · 03_tournage 2,6–4,7 · 02_declic 4,7–11,2 · 04_montage 11,2–23,55 · 05_succes 23,55–28,5 · 06_appel_action + écran prix dès 28,5 s (15 000 FCFA, 25 000 barré, « CLIQUE SUR « EN SAVOIR PLUS » »).
+- Contrôle : images extraites à 1, 9, 16, 25, 31 et 35,5 s ; sous-titres lisibles, mots-clés en couleur, écran prix correct.
+- Écarts avec la fiche de montage 03 : pas de cartes numérotées ① à ⑤ ni de musique (à ajouter dans CapCut si souhaité) ; plans calés sur la voix réelle au lieu des temps théoriques.
+- Destinataire : directeur général.

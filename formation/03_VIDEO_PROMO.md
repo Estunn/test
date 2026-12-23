@@ -3,10 +3,11 @@
 
 **Format :** vertical 9:16 (1080 × 1920) · ≈ 39,5 secondes (fourchette 35-40 s) · 6 images fixes d'Awa animées (zooms lents) + voix off de Fabrice (voix clonée « Voix Fabrice » dans ElevenLabs) + sous-titres + écran prix. Pour TikTok, Reels Facebook/Instagram, Shorts YouTube.
 **Statut :** validé par le directeur le 16/12/2026 ; relu par le marketing le 20/12/2026 (script et voix off validés sans changement, annonces et plan de boost mis à jour pour le lien direct Chariow). **Voix off (vérifié par le directeur le 20/12/2026) :** le fichier `formation/audio/promo_voix_off_Fabrice.mp3` a été enregistré avec l'**ANCIEN texte de la pub** (avant le recentrage sur « Connecte l'IA à CapCut ») : il **ne correspond pas** au texte de la section 2 / `03b_VOIX_OFF_promo.txt` et **ne doit pas être monté**. `promo_voix_off_Tony.mp3` est un ancien essai avec une autre voix : à ne pas utiliser (règle : voix « Voix Fabrice »). **Une nouvelle génération est nécessaire** (voix « Voix Fabrice », texte de 03b, environ **315 crédits ElevenLabs**), **seulement après accord de Fabrice**. Le montage de la pub attend ce fichier.
+**Mise à jour marketing du 23/12/2026 (décisions de Fabrice) :** diffusion du **18 au 31 janvier 2027** ; pays ciblés dans l'ordre Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, Bénin (voir `06_MARKETING.md`, section 5) ; numéro WhatsApp retiré de l'annonce longue (les questions passent par la FAQ et le contact de la boutique Chariow) ; date de fin du prix de lancement ajoutée à l'annonce longue. Script plan par plan, accroches et texte de voix off : **inchangés**.
 
 > **Positionnement (à respecter partout) :** ce n'est PAS une formation « créer des vidéos avec l'IA » (marché saturé). C'est une formation où **l'IA, connectée à CapCut, monte TES propres vidéos** : tu lui donnes ton script, tes vidéos brutes et un prompt de montage, elle prépare le projet, tu l'ouvres dans CapCut, tu retouches (avec les fonctions IA de CapCut : sous-titres auto, silences, son, cadrage) et tu publies.
 >
-> **Règles d'honnêteté :** pas de fausse urgence (pas de « places limitées », pas de compte à rebours), pas de faux chiffres (pas de nombre d'élèves, de vues, de gains ou de « montée en X minutes » inventés). La connexion IA ↔ CapCut demande un **ordinateur** ; l'app CapCut dans ChatGPT (chemin A) est **disponible selon les pays** ; le connecteur pour Claude (chemin B) est **communautaire, non officiel, et dépend de la version de CapCut** ; sans connexion, la formation donne la méthode « recette » (chemin C). On ne dit jamais qu'une fonction CapCut précise est gratuite. Ces conditions figurent sur l'écran final et dans l'annonce longue.
+> **Règles d'honnêteté :** pas de fausse urgence (pas de « places limitées », pas de compte à rebours dans la vidéo ; le seul compte à rebours est celui de la page Chariow, du 25 au 31 janvier 2027, réglé sur la vraie date de fin), **aucun numéro de téléphone** dans la vidéo, les annonces ou les légendes (décision de Fabrice), pas de faux chiffres (pas de nombre d'élèves, de vues, de gains ou de « montée en X minutes » inventés). La connexion IA ↔ CapCut demande un **ordinateur** ; l'app CapCut dans ChatGPT (chemin A) est **disponible selon les pays** ; le connecteur pour Claude (chemin B) est **communautaire, non officiel, et dépend de la version de CapCut** ; sans connexion, la formation donne la méthode « recette » (chemin C). On ne dit jamais qu'une fonction CapCut précise est gratuite. Ces conditions figurent sur l'écran final et dans l'annonce longue.
 
 ---
 
@@ -95,13 +96,14 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 > • 28 leçons vidéo courtes (10 modules, environ 4 h 27)
 > • 100 prompts pour monter avec l'IA dans CapCut
 > • le guide d'installation des connecteurs
-> • un groupe d'entraide
+> • un groupe d'entraide WhatsApp
 >
 > 💰 **Prix de lancement : 15 000 FCFA au lieu de 25 000.**
 > ⭐ Option Premium : 30 000 FCFA au lieu de 50 000, avec la correction personnalisée de ta vidéo finale.
 > 💳 Paiement Mobile Money ou carte, sur ma boutique Chariow. Dès que le paiement est confirmé, la formation est dans ton espace client Chariow.
 > 👉 Clique sur « En savoir plus » : tout le programme, la foire aux questions et le paiement sont sur la page.
-> 💬 Une question avant d'acheter ? Écris-moi sur WhatsApp : [NUMÉRO WHATSAPP DE FABRICE].
+> 💬 Une question avant d'acheter ? Les réponses aux questions fréquentes sont sur la page, et tu peux m'écrire par le contact de la boutique.
+> 📅 Prix de lancement jusqu'au 31 janvier 2027 inclus ; ensuite, 25 000 FCFA (Premium : 50 000).
 >
 > ℹ️ À savoir : il faut un ordinateur (Windows ou Mac) pour connecter l'IA à CapCut. L'app CapCut dans ChatGPT n'est pas encore disponible dans tous les pays, et le connecteur pour Claude est un outil communautaire non officiel qui dépend de ta version de CapCut. Si aucune connexion ne marche chez toi, la formation te donne une méthode sans connecteur : l'IA te dicte le montage, tu l'exécutes dans CapCut. Certaines fonctions de CapCut dépendent de ton appareil, de ton pays et de ton offre : la formation te montre aussi comment t'en sortir sans elles.
 
