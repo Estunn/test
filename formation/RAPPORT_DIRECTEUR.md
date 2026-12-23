@@ -62,7 +62,7 @@
 ## Ce que Fabrice doit fournir ou valider (liste finale)
 1. **Voix off de la pub et pub v3** : à refaire, tu t'en charges. Compte environ 300 crédits (la v2 en a coûté 301). Pour les accroches B, C et D, annonce le coût avant de générer.
 2. **Leçon 0.1** : la voix off à régénérer avec « Voix Fabrice » (coût annoncé avant), ou bien le texte dit face caméra.
-3. **Adresse e-mail de service client** de la boutique (elle remplace [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]), et vérifier que ta page Facebook et ton compte Instagram acceptent les messages privés.
+3. **Adresse e-mail de service client** de la boutique (elle remplace estournedigit@gmail.com), et vérifier que ta page Facebook et ton compte Instagram acceptent les messages privés.
 4. **Présentation du blog et photo réelle** (elles remplacent [PRÉSENTATION DE FABRICE À COLLER]).
 5. **Délai Premium** : valider « sous 3 jours ouvrés après l'envoi de la vidéo », ainsi que le format du retour et le nombre d'allers-retours.
 6. **Budget pub** : 21 000 FCFA en semaine 1, plafond de 56 000 FCFA, répartition 60 / 40.

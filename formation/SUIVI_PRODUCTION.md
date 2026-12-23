@@ -164,7 +164,7 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
   - **Correction Premium.** « Sous 3 jours ouvrés après l'envoi de la vidéo », marqué *proposé, à valider par Fabrice* (offre, FAQ, e-mail, 06). Un onglet de suivi des délais est ajouté (06, section 7).
   - **Groupe d'entraide.** WhatsApp, avec [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] partout. Plus aucune mention de Telegram pour le groupe ; le bot d'alertes de vente Telegram, qui sert seulement à Fabrice, est conservé.
   - **Pays.** Ordre Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, Bénin. Deux ensembles Meta : Cameroun + Côte d'Ivoire à 60 % (8 400 FCFA en semaine 1), les 4 autres à 40 % (5 600 FCFA). Le Bénin sort en premier si un pays doit être retiré. Les totaux sont inchangés : 21 000 en semaine 1, plafond de 56 000. Règle de rééquilibrage à J7 sur les vrais chiffres. Pour TikTok Promote, 2 ou 3 pays au plus par promotion.
-  - **Aucun numéro.** Tous les [NUMÉRO WHATSAPP DE FABRICE] sont retirés de 03, 05 et 06. Les questions passent par la FAQ, le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) et les messages privés Facebook / Instagram. Le plan B « Messages » passe de WhatsApp à Messenger / Instagram Direct, parce qu'une conversation WhatsApp ouverte par une pub montre le numéro. La checklist de 04 interdit tout numéro et tout espace réservé sur les visuels. Pub v2 du monteur contrôlée : aucun numéro.
+  - **Aucun numéro.** Tous les [NUMÉRO WHATSAPP DE FABRICE] sont retirés de 03, 05 et 06. Les questions passent par la FAQ, le contact de la boutique (estournedigit@gmail.com) et les messages privés Facebook / Instagram. Le plan B « Messages » passe de WhatsApp à Messenger / Instagram Direct, parce qu'une conversation WhatsApp ouverte par une pub montre le numéro. La checklist de 04 interdit tout numéro et tout espace réservé sur les visuels. Pub v2 du monteur contrôlée : aucun numéro.
   - **Vidéos.** Hébergées sur Chariow (« Cours »).
   - **Compte à rebours.** Du 25 au 31/01/2027, fin à 23 h 59. Ce fuseau est à vérifier : à 23 h 59 GMT, il est déjà 0 h 59 le 1er février à Douala et à Cotonou, donc la page dira « heure d'Abidjan ».
   - **Présentation.** [PRÉSENTATION DE FABRICE À COLLER], rien d'inventé.
@@ -214,3 +214,10 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - Contrôle : images à 1, 9, 16, 25, 29 et 35 s, textes lisibles, prix correct, aucun numéro.
 - La v2 (voix et vidéo) est périmée : ne pas diffuser.
 - Destinataire : directeur général.
+
+### [23/12/2026] Décisions de Fabrice intégrées (coordination)
+- E-mail de service client de la boutique : estournedigit@gmail.com (fourni par Fabrice pour affichage public) → 05, 06.
+- Correction Premium : « sous 3 jours ouvrés » **validé** → marqueurs « à valider » retirés de 05 et 06.
+- Budget pub : Fabrice le fixe lui-même au lancement ; les montants de 06 §5.2 deviennent un exemple de départ.
+- Paiement (06 §2.5) : recherche web du 23/12 → Cameroun (MTN MoMo, Orange Money), Bénin (MTN MoMo, Moov Money), Mali (Orange, Moov, non officiel), Togo (Flooz / T-Money non confirmés chez Chariow : le plus incertain). Retrait des gains : portefeuille Axa Zara → Mobile Money, MTN de préférence (choix de Fabrice) [S34]-[S36].
+- Présentation : bloc « Qui t'accompagne » de 05 écrit depuis la vidéo de Fabrice (formation/presentation/).

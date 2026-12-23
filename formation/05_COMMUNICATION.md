@@ -8,7 +8,7 @@ Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4
 > - **Prix :** Essentiel **15 000 FCFA** (prix de lancement, ≈ 23 €) au lieu de 25 000 FCFA ; Premium **30 000 FCFA** (≈ 46 €) au lieu de 50 000 FCFA. Rien d'autre.
 > - **Pas de fausse urgence :** pas de « places limitées », pas de « dernière chance » inventée, pas de compte à rebours inventé. Fabrice a fixé une vraie date de fin du prix de lancement : **31 janvier 2027 inclus** ; à partir du 1er février 2027, la formation est vendue au prix normal (25 000 / 50 000 FCFA). Cette date est la seule « échéance » qu'on cite, et elle doit être tenue. **Seul compte à rebours autorisé :** celui de la page Chariow, affiché **du 25 au 31 janvier 2027**, réglé sur la vraie fin (31/01/2027 à 23 h 59), retiré le 1er février (décision de Fabrice).
 > - **Conditions décidées par Fabrice (20/12/2026) :** **pas de remboursement** (écrit clairement avant l'achat) ; **accès à vie** à la formation et à ses mises à jour ; Premium : **Fabrice corrige lui-même** chaque vidéo.
-> - **Décisions de lancement de Fabrice (appliquées le 23/12/2026) :** lancement **du lundi 18 au dimanche 31 janvier 2027** ; correction Premium **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) ; **pas de groupe d'entraide** (décision de Fabrice du 23/12/2026, ni WhatsApp ni autre) : le bonus correspondant est remplacé par **4 fiches pratiques** (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export), et l'aide passe par l'e-mail de service client de la boutique et les messages privés Facebook / Instagram ; vidéos hébergées sur Chariow (produit « Cours ») ; **aucun numéro de téléphone affiché nulle part** : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
+> - **Décisions de lancement de Fabrice (appliquées le 23/12/2026) :** lancement **du lundi 18 au dimanche 31 janvier 2027** ; correction Premium **sous 3 jours ouvrés après l'envoi de la vidéo** (*validé par Fabrice le 23/12/2026*) ; **pas de groupe d'entraide** (décision de Fabrice du 23/12/2026, ni WhatsApp ni autre) : le bonus correspondant est remplacé par **4 fiches pratiques** (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export), et l'aide passe par l'e-mail de service client de la boutique et les messages privés Facebook / Instagram ; vidéos hébergées sur Chariow (produit « Cours ») ; **aucun numéro de téléphone affiché nulle part** : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
 > - **Pas de faux témoignages, pas de faux chiffres :** aucun avis d'élève, aucun nombre d'élèves, de vues ou de ventes, aucun « montage en X minutes ». Les seuls faits mis en avant sont ceux de la formation et du test réel du 19/12/2026.
 > - **Honnêteté sur la connexion :** un ordinateur (Windows ou Mac) est nécessaire pour connecter l'IA à CapCut. Chemin A (app CapCut dans ChatGPT) : officiel, mais pas disponible dans tous les pays. Chemin B (Claude + connecteur MCP CapCut) : **communautaire, non officiel, dépend de la version de CapCut**, il faut toujours vérifier que le brouillon s'ouvre. Chemin C (sans connecteur, l'IA te dicte la recette de montage) : marche partout.
 > - **Fonctions CapCut :** on ne dit jamais qu'une fonction précise est gratuite. On dit : « certaines sont gratuites, d'autres Pro, la liste change ; la formation te donne toujours un plan B gratuit ».
@@ -104,7 +104,7 @@ Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je ve
   2. **Fiche « Couronne ou pas ? »** : les fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli, car la liste change) ;
   3. **Modèle de plan de montage**, avec un exemple rempli ;
   4. **Checklist d'export** par plateforme.
-- **Une question ?** Écris-moi par l'e-mail de service client de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ou en message privé sur Facebook ou Instagram.
+- **Une question ?** Écris-moi par l'e-mail de service client de la boutique (estournedigit@gmail.com) ou en message privé sur Facebook ou Instagram.
 
 ### Ce qu'il te faut
 - **Un ordinateur Windows ou Mac** pour la connexion IA ↔ CapCut (le téléphone sert pour filmer et pour certaines retouches).
@@ -118,12 +118,12 @@ Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je ve
 Les 28 leçons (modules 0 à 9) + les 100 prompts pour monter avec l'IA dans CapCut + les 4 fiches pratiques (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export).
 
 **Premium : 30 000 FCFA** (prix de lancement, au lieu de 50 000 FCFA · ≈ 46 €)
-Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication.]*
+Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**.
 
 Paiement sécurisé sur Chariow, par **Mobile Money ou carte bancaire** (les moyens disponibles dans ton pays s'affichent sur la page de paiement).
 **Prix de lancement valable jusqu'au 31 janvier 2027 inclus.** À partir du 1er février 2027 : 25 000 FCFA (Essentiel) et 50 000 FCFA (Premium).
 **Accès à vie** à la formation et à ses mises à jour.
-**Pas de remboursement :** c'est un produit numérique, accessible dès le paiement confirmé. Lis bien la page, la liste « Ce n'est pas pour toi si… » et la foire aux questions, et pose-moi tes questions **avant** de payer, par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Si tu as payé et que tu n'as pas accès, ce n'est pas un remboursement qu'il te faut : écris-moi à la même adresse, je règle ton accès.
+**Pas de remboursement :** c'est un produit numérique, accessible dès le paiement confirmé. Lis bien la page, la liste « Ce n'est pas pour toi si… » et la foire aux questions, et pose-moi tes questions **avant** de payer, par le contact de la boutique : estournedigit@gmail.com. Si tu as payé et que tu n'as pas accès, ce n'est pas un remboursement qu'il te faut : écris-moi à la même adresse, je règle ton accès.
 
 ### Ce que je te garantis vraiment
 - **La méthode complète en 28 leçons**, telles que décrites dans le programme ci-dessus, **accessibles à vie**, mises à jour comprises.
@@ -177,19 +177,19 @@ Non, ce n'est pas obligatoire. Dans CapCut, certaines fonctions IA sont gratuite
 28 leçons de 6 à 14 minutes, environ 4 h 27 au total. Le parcours est pensé pour être suivi en 7 jours, mais tu avances à ton rythme. Prévois du temps en plus pour les exercices : c'est en les faisant que tu progresses.
 
 **Quelle différence entre Essentiel et Premium ?**
-Les deux donnent accès à toutes les leçons, aux 100 prompts et aux 4 fiches pratiques. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication ; format du retour et nombre d'allers-retours : à préciser par Fabrice.]*
+Les deux donnent accès à toutes les leçons, aux 100 prompts et aux 4 fiches pratiques. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[format du retour et nombre d'allers-retours : à préciser par Fabrice.]*
 
 **Puis-je être remboursé ?**
-Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi avant de payer, par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi à la même adresse : je règle ton accès.
+Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi avant de payer, par le contact de la boutique : estournedigit@gmail.com. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi à la même adresse : je règle ton accès.
 
 **Combien de temps je garde l'accès ?**
 À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent).
 
 **Comment je reçois la formation après le paiement ?**
-Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Les 100 prompts et les 4 fiches pratiques sont dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Tu peux aussi consulter la page d'aide de la boutique (paiement et accès) et le support Chariow (chat ou e-mail).
+Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Les 100 prompts et les 4 fiches pratiques sont dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi par le contact de la boutique : estournedigit@gmail.com. Tu peux aussi consulter la page d'aide de la boutique (paiement et accès) et le support Chariow (chat ou e-mail).
 
 **Comment te poser une question avant d'acheter ?**
-Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sinon, écris-moi par le contact de la boutique Chariow : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE], ou en message privé sur ma page Facebook ou mon compte Instagram. Je réponds à tout le monde.
+Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sinon, écris-moi par le contact de la boutique Chariow : estournedigit@gmail.com, ou en message privé sur ma page Facebook ou mon compte Instagram. Je réponds à tout le monde.
 
 **Et si CapCut fait une mise à jour et que le connecteur ne marche plus ?**
 Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux me poser ta question par l'e-mail de service client.
@@ -322,7 +322,7 @@ Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sin
 >
 > **Prix de lancement :**
 > - **Essentiel : 15 000 FCFA** au lieu de 25 000
-> - **Premium : 30 000 FCFA** au lieu de 50 000, avec ma correction personnalisée de ta vidéo finale, plan par plan, sous 3 jours ouvrés après l'envoi de ta vidéo *[délai proposé, à valider par Fabrice]*
+> - **Premium : 30 000 FCFA** au lieu de 50 000, avec ma correction personnalisée de ta vidéo finale, plan par plan, sous 3 jours ouvrés après l'envoi de ta vidéo
 >
 > Paiement par Mobile Money ou carte sur ma boutique Chariow.
 > Le prix de lancement est valable jusqu'au dimanche 31 janvier 2027 inclus. Accès à vie, mises à jour comprises. Pas de remboursement : pose-moi tes questions avant d'acheter, je réponds à tout.

@@ -15,7 +15,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 >
 > **Décisions de lancement de Fabrice, appliquées le 23/12/2026 (dans ce document, 05, 03, 04) :**
 > 6. **J1 = lundi 18 janvier 2027**, J14 = dimanche 31 janvier 2027 (dernier jour du prix de lancement).
-> 7. **Délai de la correction Premium : « sous 3 jours ouvrés après l'envoi de la vidéo »** (*proposé par le marketing, à valider par Fabrice*).
+> 7. **Délai de la correction Premium : « sous 3 jours ouvrés après l'envoi de la vidéo »** (*validé par Fabrice le 23/12/2026*).
 > 8. **Pas de groupe d'entraide** (décision de Fabrice du 23/12/2026, ni WhatsApp ni autre). Le bonus devient **4 fiches pratiques** (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export) ; l'aide passe par l'**e-mail de service client de la boutique** et les **messages privés Facebook / Instagram**.
 > 9. **Pays ciblés par la pub, par ordre de priorité :** Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, puis Bénin en dernier.
 > 10. **Aucun numéro de téléphone affiché nulle part** (annonces, page, visuels, page de remerciement) : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
@@ -51,7 +51,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 ### Les deux formules
 | | **Essentiel** | **Premium** |
 |---|---|---|
-| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + 4 fiches pratiques : guide des connecteurs (avec script d'adaptation CapCut 10), fiche « Couronne ou pas ? », modèle de plan de montage, checklist d'export | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan, **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) |
+| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + 4 fiches pratiques : guide des connecteurs (avec script d'adaptation CapCut 10), fiche « Couronne ou pas ? », modèle de plan de montage, checklist d'export | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan, **sous 3 jours ouvrés après l'envoi de la vidéo** (*validé par Fabrice le 23/12/2026*) |
 | **Prix de lancement (jusqu'au 31/01/2027 inclus)** | **15 000 FCFA** (≈ 22,87 €) | **30 000 FCFA** (≈ 45,73 €) |
 | Prix normal (à partir du 01/02/2027) | 25 000 FCFA (≈ 38,11 €) | 50 000 FCFA (≈ 76,22 €) |
 | Reçu par Fabrice après 15 % de commission Chariow (lancement) | **12 750 FCFA** | **25 500 FCFA** |
@@ -127,7 +127,7 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 - **Option recommandée : 2 variantes de prix sur le même produit** [S15] : « Essentiel » 15 000 FCFA et « Premium » 30 000 FCFA, chacune avec son lien de paiement (le bouton « Je prends le Premium » pointe sur le lien Premium).
 - **Prix barré** (25 000 / 50 000) : à vérifier dans le tableau de bord Chariow. Sinon, le prix normal reste écrit dans la description.
 - **Durée d'accès : aucune durée de validité** sur les variantes (accès à vie), pas de renouvellement automatique.
-- **Premium :** Fabrice repère les acheteurs Premium dans sa liste de clients [S23] et leur écrit par e-mail pour expliquer comment envoyer leur vidéo finale (lien Google Drive) et le délai de retour : **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*). Le délai court à partir de la réception d'un lien qui marche.
+- **Premium :** Fabrice repère les acheteurs Premium dans sa liste de clients [S23] et leur écrit par e-mail pour expliquer comment envoyer leur vidéo finale (lien Google Drive) et le délai de retour : **sous 3 jours ouvrés après l'envoi de la vidéo** (*validé par Fabrice le 23/12/2026*). Le délai court à partir de la réception d'un lien qui marche.
 - *Si les variantes ne conviennent pas* : 2 produits séparés, « … Essentiel » et « … Premium ».
 - **Le 01/02/2027 :** passer les variantes à 25 000 et 50 000 FCFA (voir 1).
 
@@ -139,17 +139,19 @@ Les 6 pays ciblés, dans l'ordre de priorité décidé par Fabrice (recherche da
 
 | Priorité | Pays | Ce que Chariow confirme publiquement | Moyens affichés sur la page de paiement (à noter à l'écran) | Vérifié le |
 |---|---|---|---|---|
-| 1 | Cameroun | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 1 | Cameroun | Chariow cite MTN MoMo et Orange Money parmi ses moyens [S34] ; pas de page propre au pays | Attendu : MTN MoMo, Orange Money, carte — à confirmer à l'écran | |
 | 2 | Côte d'Ivoire | Wave, Orange Money, Moov Money, MTN MoMo, Djamo, carte [S6] | à confirmer à l'écran | |
-| 3 | Mali | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 3 | Mali | Pas de page propre au pays ; opérateurs du pays : Orange Money, Moov Money (source non officielle) | Attendu : Orange Money, Moov Money, carte — à confirmer à l'écran | |
 | 4 | Burkina Faso | Wave [S30] | Wave à confirmer à l'écran ; autres moyens à vérifier dans le tableau de bord Chariow | |
-| 5 | Togo | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
-| 6 | Bénin | Rien de propre au pays trouvé | à vérifier dans le tableau de bord Chariow | |
+| 5 | Togo | Rien trouvé : les opérateurs du pays sont Flooz (Moov) et T-Money, **aucune source ne confirme que Chariow les accepte** | **Point le plus incertain** : sans Mobile Money à l'écran, le Togo n'est pas ciblé | |
+| 6 | Bénin | Chariow cite MTN MoMo et Moov Money [S34] ; pas de page propre au pays | Attendu : MTN MoMo, Moov Money, carte — à confirmer à l'écran | |
+
+**Recevoir l'argent (Fabrice, 23/12/2026 : « si c'est MTN, on utilise MTN ; sinon le Mobile Money disponible »)** [S35] [S36] : les ventes d'une journée arrivent le lendemain dans « Revenus », puis passent dans le portefeuille **Axa Zara** (sous 72 h au plus) ; de là, Fabrice retire vers son compte Mobile Money (MTN, Orange, Wave, Moov… **selon le pays**), à partir de 1 $, en quelques heures (72 h au plus). Il faut avoir vérifié son identité et créé le code à 4 chiffres du portefeuille. **Choix :** MTN Mobile Money si le portefeuille le propose pour son pays ; sinon Moov Money ou un autre Mobile Money proposé. À faire avant J1 : vérification d'identité + un retrait test de 1 $.
 
 **Règle :** un pays dont la page de paiement n'affiche ni Mobile Money ni carte n'est **pas** ciblé, même s'il est dans la liste. Le plus rapide pour lever le doute avant J1 : poser la question au chat du support Chariow (depuis le tableau de bord) pour ces 6 pays, et noter la réponse ici. Sénégal, Gabon, Congo : hors ciblage payant pour ce lancement (ils restent bienvenus en organique).
 
 ### 2.6 Après l'achat : remerciement et support
-1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : tes 100 prompts et tes 4 fiches pratiques y sont. Une question ou un souci d'accès ? Écris au service client de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. » (aucun numéro de téléphone)
+1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : tes 100 prompts et tes 4 fiches pratiques y sont. Une question ou un souci d'accès ? Écris au service client de la boutique : estournedigit@gmail.com. » (aucun numéro de téléphone)
 2. **Support (pas de groupe, décision de Fabrice du 23/12/2026) :** les questions des élèves arrivent par l'e-mail de service client de la boutique et par les messages privés Facebook / Instagram. Préparer des réponses rapides (accès, installation du connecteur, renvoi vers le guide et le chemin C).
 3. **Accueil manuel** au début : à chaque alerte Telegram, un message de bienvenue (et pour le Premium, les consignes d'envoi de la vidéo). Les intégrations automatiques [S12] [S13] ne valent le coût (à vérifier) qu'avec beaucoup de ventes.
 
@@ -245,9 +247,11 @@ Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.**
 - **Étiquette « contenu généré par IA »** activée (images d'Awa, voix clonée).
 
 ### 5.2 Budget en FCFA
+
+> **Décision de Fabrice (23/12/2026) : il fixe lui-même le budget réel au moment de lancer les pubs.** Les montants ci-dessous sont un **exemple de départ** (plafond indicatif 56 000 FCFA sur 14 jours), pas un engagement.
 | Période | Meta | TikTok | Total |
 |---|---|---|---|
-| Semaine 1 (J1-J7) | 2 000 FCFA/jour × 7 = **14 000** | **7 000** (J3-J7, section 6) | **21 000 FCFA** (≈ 32 €, budget déjà validé) |
+| Semaine 1 (J1-J7) | 2 000 FCFA/jour × 7 = **14 000** | **7 000** (J3-J7, section 6) | **21 000 FCFA** (≈ 32 €, exemple ; budget réel fixé par Fabrice) |
 | Semaine 2 (J8-J14), **seulement si les seuils sont atteints** | jusqu'à 3 500 FCFA/jour prospection + 1 000 FCFA/jour reciblage = **jusqu'à 31 500** | jusqu'à **3 500** | **jusqu'à 35 000 FCFA** |
 | **Plafond 14 jours** | | | **56 000 FCFA** (≈ 85 €), **à confirmer par Fabrice** |
 
@@ -308,7 +312,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - **La vérité des ventes = le tableau de bord Chariow** (ventes, rapports de gains). Le pixel Meta sert à comparer les pubs entre elles.
 - **Source :** dans le message de bienvenue, demander « Comment as-tu connu la formation ? » et noter la réponse.
 - **Ventes par pays :** le pays de l'acheteur se lit dans la liste de clients Chariow (champ disponible à vérifier dans le tableau de bord) ; sinon, le demander dans le message de bienvenue.
-- **Premium :** un onglet à part : date de réception de la vidéo, date limite (réception + 3 jours ouvrés, délai proposé à valider par Fabrice), date du retour de Fabrice. Une ligne en retard = on prévient l'élève avant la date limite.
+- **Premium :** un onglet à part : date de réception de la vidéo, date limite (réception + 3 jours ouvrés, délai validé par Fabrice), date du retour de Fabrice. Une ligne en retard = on prévient l'élève avant la date limite.
 - **Chaque semaine :** total dépensé, total net, coût par vente, taux visites → achats, part du Premium, questions récurrentes (→ FAQ), retours reçus par e-mail et messages privés.
 - **Retraits :** gains disponibles sous 72 h maximum [S19] ; noter les frais réels au premier retrait.
 - **Seuil de 10 % :** vers 5 000 $ de chiffre d'affaires cumulé (≈ 3 millions de FCFA), vérifier le passage à 10 % [S2].
@@ -338,7 +342,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - Calendrier : renvoi vers ce document pour le boost.
 
 **Mise à jour du 23/12/2026 (décisions de lancement de Fabrice) :**
-- `05_COMMUNICATION.md` : vraies dates du 18 au 31 janvier 2027 dans le calendrier ; compte à rebours de la page du 25 au 31 janvier ; délai Premium « sous 3 jours ouvrés » marqué *proposé, à valider* (offre, FAQ, e-mail) ; groupe WhatsApp (bonus, FAQ accès, e-mail) *[annulé le même jour par Fabrice : pas de groupe, remplacé par 4 fiches pratiques ; retiré partout par le directeur]* ; tous les [NUMÉRO WHATSAPP DE FABRICE] remplacés par le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ; nouvelle FAQ « Comment te poser une question avant d'acheter ? » ; message 3 sans « écrivez-moi en privé » ; point d'attention sur la visibilité du numéro dans les groupes WhatsApp ; « Qui t'accompagne » = [PRÉSENTATION DE FABRICE À COLLER].
+- `05_COMMUNICATION.md` : vraies dates du 18 au 31 janvier 2027 dans le calendrier ; compte à rebours de la page du 25 au 31 janvier ; délai Premium « sous 3 jours ouvrés » marqué *proposé, à valider* (offre, FAQ, e-mail) ; groupe WhatsApp (bonus, FAQ accès, e-mail) *[annulé le même jour par Fabrice : pas de groupe, remplacé par 4 fiches pratiques ; retiré partout par le directeur]* ; tous les [NUMÉRO WHATSAPP DE FABRICE] remplacés par le contact de la boutique (estournedigit@gmail.com) ; nouvelle FAQ « Comment te poser une question avant d'acheter ? » ; message 3 sans « écrivez-moi en privé » ; point d'attention sur la visibilité du numéro dans les groupes WhatsApp ; « Qui t'accompagne » = [PRÉSENTATION DE FABRICE À COLLER].
 - `03_VIDEO_PROMO.md` : numéro retiré de l'annonce longue, date de fin du prix ajoutée, règle « aucun numéro » ; **script plan par plan, accroches et voix off (03b) inchangés.**
 - `04_VISUELS.md` : checklist « aucun numéro, aucun compte à rebours sur les visuels, photo réelle de Fabrice » ; rappel sur V13.
 
@@ -351,7 +355,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
 2. *(Supprimé : pas de groupe d'entraide, décision du 23/12/2026.)*
 3. **Présentation** : faite (05, bloc « Qui t'accompagne », depuis sa vidéo) ; reste à confirmer l'orthographe « Estunn Digit » et à fournir une photo ou la vidéo sans filigrane.
-4. **Adresse e-mail de service client** de la boutique (remplace [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]).
+4. **Adresse e-mail de service client** de la boutique (remplace estournedigit@gmail.com).
 5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
 6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.
 7. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
@@ -394,6 +398,9 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - [S30] Chariow, nouveautés, « Wave est désormais disponible pour vos clients au Burkina Faso » : https://roadmap.chariow.com/en/changelogs/wave-est-desormais-disponible-pour-vos-clients-au-burkina-faso
 - [S31] Aide Chariow, « Contact customer service for a shop on Chariow » (onglet Service client, rubrique Communication) : https://help.chariow.com/en/articles/154-contact-customer-service-for-a-shop-on-chariow
 - [S32] Aide Chariow, « How to optimize the customer experience with your shop's built-in help page » (page `/help`, paramètre `?help=buy`) : https://help.chariow.com/en/articles/291-how-to-optimize-the-customer-experience-with-your-shop-s-built-in-help-page
+- [S34] Blog Chariow, « Vendre des produits digitaux en Afrique » (Orange Money, MTN MoMo, Wave, Moov Money, cartes ; disponibilité selon les pays) : https://blog.chariow.com/vendre-ses-produits-numeriques-en-afrique/
+- [S35] Aide Chariow, « Vos revenus sur Chariow » : https://help.chariow.com/fr/articles/93-vos-revenus-sur-chariow
+- [S36] Aide Chariow, « Comment retirer vos gains sur Chariow ? » : https://help.chariow.com/fr/articles/70-comment-retirer-vos-gains-sur-chariow
 - [S33] Aide Chariow, « Contact Chariow support » (chat depuis le tableau de bord, e-mail) : https://help.chariow.com/en/articles/199-contact-chariow-support-get-help-fast
 - Pays recherchés sans résultat propre à Chariow le 23/12/2026 : Cameroun, Mali, Togo, Bénin (la page [S4] renvoie à une liste de pays qui n'a pas pu être lue).
 
