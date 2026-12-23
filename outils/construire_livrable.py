@@ -6,7 +6,7 @@ from pathlib import Path
 
 import markdown
 
-ROOT = Path("/home/user/test")
+ROOT = Path(__file__).resolve().parent.parent
 F = ROOT / "formation"
 OUT = ROOT / "livrable" / "index.html"
 

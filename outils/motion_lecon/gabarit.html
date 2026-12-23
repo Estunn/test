@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!--
+  Générique animé des leçons (intro 4 s / fin 3 s), 1920x1080.
+  Tout l'état visuel est fixé par render(t) : aucune animation CSS automatique,
+  pour une capture image par image exacte (voir rendu.js).
+  Paramètres : window.PARAMS = {mode, module, moduleTitre, lecon, titre, suivante, formation}
+-->
+<style>
+@font-face {
+  font-family: "MontserratLocal";
+  src: url("file:///root/.fonts/Montserrat.ttf") format("truetype");
+  font-weight: 100 900;
+}
+:root {
+  --nuit: #0F1B2D;
+  --orange: #FF7A1A;
+  --sable: #F6EFE4;
+  --vert: #1FA37A;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--nuit); }
+body { font-family: "MontserratLocal", sans-serif; color: var(--sable); position: relative; }
+
+#scene { position: absolute; inset: 0; overflow: hidden; }
+#fond {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(1200px 700px at 78% 18%, rgba(31,163,122,0.13), transparent 60%),
+    radial-gradient(900px 600px at 10% 95%, rgba(255,122,26,0.10), transparent 60%),
+    var(--nuit);
+}
+#grille {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(246,239,228,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(246,239,228,0.045) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+svg#reseau { position: absolute; left: 0; top: 0; }
+
+/* Nœuds IA / CapCut */
+.noeud {
+  position: absolute; width: 150px; height: 150px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; letter-spacing: 1px;
+  background: rgba(15,27,45,0.92);
+}
+#noeudIA { border: 5px solid var(--vert); color: var(--sable); font-size: 54px; }
+#noeudCC { border: 5px solid var(--orange); color: var(--sable); font-size: 30px; }
+.halo { position: absolute; border-radius: 50%; pointer-events: none; }
+
+/* Bloc texte */
+#textes { position: absolute; left: 140px; top: 340px; width: 1640px; }
+#ligneModule { display: flex; align-items: baseline; gap: 28px; height: 70px; }
+#module { font-weight: 800; font-size: 56px; letter-spacing: 8px; color: var(--orange); white-space: nowrap; }
+#curseur { display: inline-block; width: 6px; height: 50px; background: var(--orange); margin-left: 6px; vertical-align: -6px; }
+#moduleTitre { font-weight: 600; font-size: 30px; color: rgba(246,239,228,0.75); white-space: nowrap; letter-spacing: 1px; }
+#barre { height: 8px; width: 0; background: var(--vert); border-radius: 4px; margin: 26px 0 30px; }
+#titre { font-weight: 800; color: var(--sable); line-height: 1.12; }
+#titre .mot { display: inline-block; white-space: pre; }
+#titre .ligne { display: block; overflow: hidden; padding-bottom: 8px; }
+#etiquette { font-weight: 700; font-size: 34px; letter-spacing: 4px; color: var(--vert); margin-bottom: 18px; white-space: nowrap; }
+#etiquette .fleche { display: inline-block; color: var(--orange); font-size: 44px; font-weight: 800; margin: 0 14px; vertical-align: -3px; }
+#formation { position: absolute; left: 140px; top: 165px; font-weight: 700; font-size: 32px; color: var(--orange); letter-spacing: 1px; white-space: nowrap; }
+#formation span { color: rgba(246,239,228,0.75); font-weight: 600; letter-spacing: 3px; font-size: 26px; }
+
+/* Timeline */
+#timeline { position: absolute; left: 140px; width: 1640px; height: 190px; }
+.piste { position: absolute; left: 0; width: 100%; height: 50px; border-radius: 10px; background: rgba(246,239,228,0.05); }
+.clip { position: absolute; height: 50px; border-radius: 10px; }
+.clip::after { content: ""; position: absolute; left: 12px; right: 12px; top: 50%; height: 4px; margin-top: -2px; border-radius: 2px; background: rgba(15,27,45,0.25); }
+#tete { position: absolute; top: -18px; width: 4px; height: 226px; background: var(--sable); border-radius: 2px; }
+#tete::before { content: ""; position: absolute; left: -10px; top: -6px; width: 24px; height: 18px; background: var(--sable); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+
+#voile { position: absolute; inset: 0; background: var(--nuit); pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="scene">
+  <div id="fond"></div>
+  <div id="grille"></div>
+  <svg id="reseau" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <defs>
+      <linearGradient id="gradFil" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#1FA37A"/>
+        <stop offset="1" stop-color="#FF7A1A"/>
+      </linearGradient>
+      <filter id="lueur" x="-20%" y="-200%" width="140%" height="500%">
+        <feGaussianBlur stdDeviation="7" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <radialGradient id="gradPulse">
+        <stop offset="0" stop-color="#F6EFE4" stop-opacity="1"/>
+        <stop offset="0.4" stop-color="#F6EFE4" stop-opacity="0.6"/>
+        <stop offset="1" stop-color="#F6EFE4" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <path id="filFond" fill="none" stroke="rgba(246,239,228,0.10)" stroke-width="4"/>
+    <path id="fil" fill="none" stroke="url(#gradFil)" stroke-width="6" stroke-linecap="round" filter="url(#lueur)"/>
+    <circle id="pulse" r="22" fill="url(#gradPulse)"/>
+  </svg>
+  <div class="halo" id="haloIA"></div>
+  <div class="halo" id="haloCC"></div>
+  <div class="noeud" id="noeudIA">IA</div>
+  <div class="noeud" id="noeudCC">CapCut</div>
+
+  <div id="textes">
+    <div id="etiquette"></div>
+    <div id="ligneModule"><div id="module"></div><div id="moduleTitre"></div></div>
+    <div id="barre"></div>
+    <div id="titre"></div>
+  </div>
+
+  <div id="timeline">
+    <div class="piste" style="top:0"></div>
+    <div class="piste" style="top:70px"></div>
+    <div class="piste" style="top:140px"></div>
+    <div id="clips"></div>
+    <div id="tete"></div>
+  </div>
+  <div id="formation"></div>
+  <div id="voile"></div>
+</div>
+
+<script>
+const P = window.PARAMS || {
+  mode: "intro", module: "2", moduleTitre: "Connecter l'IA à CapCut", lecon: "2.3",
+  titre: "Chemin B : Claude + un connecteur MCP CapCut, installation pas à pas",
+  suivante: "Chemin C : sans connecteur, l'IA te dicte la recette", suivanteNum: "2.4",
+  formation: "Monte tes vidéos avec l'IA dans CapCut"
+};
+const W = 1920, H = 1080;
+const $ = (id) => document.getElementById(id);
+
+/* ---------- utilitaires de temps ---------- */
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+const easeInOut = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const easeBack = (x) => { const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+
+/* ---------- mise en page selon le mode ---------- */
+const INTRO = P.mode === "intro";
+const DUREE = INTRO ? 4.0 : 3.0;
+
+// Nœuds : en haut, de part et d'autre
+const NIA = { x: 1240, y: 190 }, NCC = { x: 1700, y: 190 };
+const R = 75;
+function placerNoeud(el, n) { el.style.left = (n.x - R) + "px"; el.style.top = (n.y - R) + "px"; }
+placerNoeud($("noeudIA"), NIA); placerNoeud($("noeudCC"), NCC);
+
+// Fil : courbe en S entre les deux nœuds (part du bord droit de IA, arrive au bord gauche de CapCut)
+const x0 = NIA.x + R + 4, x1 = NCC.x - R - 4;
+const dFil = `M ${x0} ${NIA.y} C ${x0 + 90} ${NIA.y - 90}, ${x1 - 90} ${NCC.y + 90}, ${x1} ${NCC.y}`;
+$("fil").setAttribute("d", dFil); $("filFond").setAttribute("d", dFil);
+const LFIL = $("fil").getTotalLength();
+$("fil").style.strokeDasharray = LFIL;
+
+// Timeline en bas
+const TL_TOP = 800;
+$("timeline").style.top = TL_TOP + "px";
+
+/* ---------- textes ---------- */
+$("formation").innerHTML = INTRO ? "" : `<span>FORMATION ·</span> ${escapeHtml(P.formation)}`;
+if (!INTRO) $("ligneModule").style.display = "none";
+$("moduleTitre").textContent = INTRO ? ("· " + P.moduleTitre) : "";
+const texteModule = INTRO ? `MODULE ${P.module}` : "";
+$("etiquette").innerHTML = INTRO ? "" : `LEÇON SUIVANTE <span class="fleche">→</span> ${escapeHtml(P.suivanteNum || "")}`;
+const titreTexte = INTRO ? `${P.lecon}  ${P.titre}` : P.suivante;
+
+function escapeHtml(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+// Découpe le titre en lignes (max 3) à la plus grande taille qui tient dans 1640 px
+function composerTitre() {
+  const zone = $("titre");
+  const mots = titreTexte.split(/\s+/).filter(Boolean);
+  const largeurMax = INTRO ? 1640 : 1640;
+  const mesure = document.createElement("span");
+  mesure.style.cssText = "position:absolute;visibility:hidden;white-space:pre;font-weight:800;font-family:MontserratLocal";
+  document.body.appendChild(mesure);
+  let taille = INTRO ? 88 : 92, lignes;
+  const maxLignes = 3;
+  while (taille >= 40) {
+    mesure.style.fontSize = taille + "px";
+    lignes = []; let cour = "";
+    for (const m of mots) {
+      const essai = cour ? cour + " " + m : m;
+      mesure.textContent = essai;
+      if (mesure.getBoundingClientRect().width > largeurMax && cour) { lignes.push(cour); cour = m; }
+      else cour = essai;
+    }
+    if (cour) lignes.push(cour);
+    if (lignes.length <= maxLignes && lignes.length <= (taille > 70 ? 2 : 3)) break;
+    taille -= 4;
+  }
+  mesure.remove();
+  zone.style.fontSize = taille + "px";
+  zone.innerHTML = "";
+  let idx = 0;
+  lignes.forEach((l) => {
+    const ligne = document.createElement("span"); ligne.className = "ligne";
+    l.split(" ").forEach((m, j, arr) => {
+      const s = document.createElement("span"); s.className = "mot";
+      s.textContent = m + (j < arr.length - 1 ? " " : "");
+      s.dataset.i = idx++;
+      // numéro de leçon en vert dans l'intro
+      if (INTRO && idx === 1) s.style.color = "#1FA37A";
+      ligne.appendChild(s);
+    });
+    zone.appendChild(ligne);
+  });
+  return { n: idx, taille, nLignes: lignes.length };
+}
+let INFO_TITRE = null;
+
+/* ---------- clips de la timeline ---------- */
+// piste, début et fin (en px, timeline de 1640), couleur, délai d'arrivée
+const CLIPS = [
+  { p: 0, a: 0,    b: 420,  c: "#FF7A1A", d: 0.00 },
+  { p: 0, a: 420,  b: 900,  c: "#FF7A1A", d: 0.12 },
+  { p: 0, a: 900,  b: 1240, c: "#FF7A1A", d: 0.24 },
+  { p: 0, a: 1240, b: 1640, c: "#FF7A1A", d: 0.36 },
+  { p: 1, a: 120,  b: 640,  c: "#1FA37A", d: 0.18 },
+  { p: 1, a: 640,  b: 1100, c: "#1FA37A", d: 0.30 },
+  { p: 1, a: 1100, b: 1500, c: "#1FA37A", d: 0.42 },
+  { p: 2, a: 0,    b: 760,  c: "#F6EFE4", d: 0.08 },
+  { p: 2, a: 760,  b: 1640, c: "#F6EFE4", d: 0.26 },
+];
+const clipsEl = CLIPS.map((k) => {
+  const e = document.createElement("div"); e.className = "clip";
+  e.style.top = (k.p * 70) + "px"; e.style.background = k.c;
+  e.style.width = (k.b - k.a - 6) + "px";
+  $("clips").appendChild(e); return e;
+});
+
+/* ---------- render(t) : état complet à l'instant t ---------- */
+function render(t) {
+  if (!INFO_TITRE) INFO_TITRE = composerTitre();
+
+  // Fondu d'entrée / sortie
+  const fin = INTRO ? prog(t, DUREE - 0.35, DUREE) : prog(t, DUREE - 0.45, DUREE);
+  const debut = 1 - prog(t, 0, 0.25);
+  $("voile").style.opacity = Math.max(debut, easeInOut(fin));
+
+  // Grille qui dérive lentement
+  $("grille").style.backgroundPosition = `${-t * 18}px ${t * 10}px`;
+
+  /* Timeline : les clips glissent depuis la droite et s'emboîtent */
+  const tl0 = INTRO ? 0.15 : -2;   // en fin de leçon, la timeline est déjà en place
+  CLIPS.forEach((k, i) => {
+    const x = prog(t, tl0 + k.d, tl0 + k.d + 0.75);
+    const e = easeBack(x);
+    const depart = 1900 + i * 60;
+    let pos = lerp(depart, k.a, e);
+    let op = clamp(x * 3);
+    if (!INTRO) {
+      // fin : les clips repartent vers la gauche un par un
+      const s = prog(t, 1.9 + k.d * 0.6, 2.6 + k.d * 0.6);
+      pos = k.a - easeInOut(s) * 1900; op = 1 - s;
+    }
+    clipsEl[i].style.transform = `translateX(${pos + 3}px)`;
+    clipsEl[i].style.opacity = op;
+  });
+  // éclair au moment de l'emboîtement
+  const snap = INTRO ? prog(t, 1.0, 1.35) : 0;
+  $("clips").style.filter = snap > 0 && snap < 1 ? `brightness(${1 + 0.5 * Math.sin(snap * Math.PI)})` : "none";
+
+  // Tête de lecture
+  const th = INTRO ? easeInOut(prog(t, 1.1, 3.8)) : lerp(0.55, 1, easeInOut(prog(t, 0.0, 1.8)));
+  $("tete").style.left = (th * 1636) + "px";
+  $("tete").style.opacity = INTRO ? prog(t, 1.0, 1.3) : 1 - prog(t, 2.2, 2.6);
+
+  /* Fil lumineux IA -> CapCut */
+  const fA = INTRO ? 0.5 : -1;
+  const nIA = easeBack(prog(t, fA, fA + 0.45));
+  const nCC = easeBack(prog(t, fA + 0.9, fA + 1.35));
+  $("noeudIA").style.transform = `scale(${nIA})`;
+  $("noeudCC").style.transform = `scale(${nCC})`;
+  const fil = easeInOut(prog(t, fA + 0.35, fA + 1.05));
+  $("fil").style.strokeDashoffset = LFIL * (1 - fil);
+  $("filFond").style.opacity = nIA;
+  // impulsion qui circule en boucle une fois le fil tracé
+  const cycle = 1.1;
+  const tp = t - (fA + 1.05);
+  const pulse = $("pulse");
+  if (tp >= 0) {
+    const u = (tp % cycle) / cycle;
+    const pt = $("fil").getPointAtLength(LFIL * easeInOut(u));
+    pulse.setAttribute("cx", pt.x); pulse.setAttribute("cy", pt.y);
+    pulse.setAttribute("opacity", Math.sin(u * Math.PI));
+  } else pulse.setAttribute("opacity", 0);
+  // halos qui respirent quand l'impulsion arrive
+  const arrive = tp >= 0 ? Math.max(0, 1 - Math.abs(((tp % cycle) / cycle) - 1) * 4) : 0;
+  const depart = tp >= 0 ? Math.max(0, 1 - ((tp % cycle) / cycle) * 4) : 0;
+  halo("haloIA", NIA, "31,163,122", depart * clamp(nIA), clamp(nIA));
+  halo("haloCC", NCC, "255,122,26", arrive * clamp(nCC), clamp(nCC));
+
+  /* Textes */
+  if (INTRO) {
+    // MODULE X : effet de frappe
+    const nCar = Math.floor(lerp(0, texteModule.length, prog(t, 0.55, 1.15)) + 0.0001);
+    const clignote = (Math.floor(t * 4) % 2 === 0) || prog(t, 0.55, 1.15) < 1;
+    $("module").innerHTML = escapeHtml(texteModule.slice(0, nCar)) +
+      (t > 0.45 && t < 2.4 && clignote ? '<span id="curseur"></span>' : "");
+    const mt = easeOut(prog(t, 1.2, 1.7));
+    $("moduleTitre").style.opacity = mt;
+    $("moduleTitre").style.transform = `translateX(${(1 - mt) * 40}px)`;
+    $("barre").style.width = (easeOut(prog(t, 1.05, 1.6)) * 220) + "px";
+    animerMots(t, 1.3, 0.07);
+  } else {
+    const e = easeOut(prog(t, 0.15, 0.6));
+    $("etiquette").style.opacity = e;
+    $("etiquette").style.transform = `translateX(${(1 - e) * -60}px)`;
+    const fl = $("etiquette").querySelector(".fleche");
+    if (fl) fl.style.transform = `translateX(${Math.sin(Math.max(0, t - 0.6) * 6) * 8 * prog(t, 0.6, 0.8)}px)`;
+    $("barre").style.width = (easeOut(prog(t, 0.3, 0.8)) * 220) + "px";
+    animerMots(t, 0.45, 0.06);
+    const f = easeOut(prog(t, 1.0, 1.5));
+    $("formation").style.opacity = f;
+    $("formation").style.transform = `translateY(${(1 - f) * 30}px)`;
+  }
+}
+
+function animerMots(t, t0, pas) {
+  document.querySelectorAll("#titre .mot").forEach((m) => {
+    const i = +m.dataset.i;
+    const x = easeOut(prog(t, t0 + i * pas, t0 + i * pas + 0.45));
+    m.style.opacity = x;
+    m.style.transform = `translateY(${(1 - x) * 70}px)`;
+  });
+}
+
+function halo(id, n, rgb, force, presence) {
+  const el = $(id), r = R + 18 + force * 26;
+  el.style.left = (n.x - r) + "px"; el.style.top = (n.y - r) + "px";
+  el.style.width = el.style.height = (2 * r) + "px";
+  el.style.boxShadow = `0 0 ${40 + force * 50}px rgba(${rgb},${0.25 + force * 0.55})`;
+  el.style.border = `2px solid rgba(${rgb},${0.15 + force * 0.5})`;
+  el.style.opacity = presence;
+}
+
+window.render = render;
+window.DUREE = DUREE;
+window.pret = document.fonts.load('800 80px "MontserratLocal"').then(() => document.fonts.ready).then(() => { render(0); return true; });
+</script>
+</body>
+</html>

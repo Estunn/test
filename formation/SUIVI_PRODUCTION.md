@@ -236,3 +236,28 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - **Verdict global : À REPRENDRE** (script d'adaptation, tests du chemin B, tournage). **Bon pour production :** pub v3, textes de vente 03/03b/05/06, 100 prompts et 3 fiches.
 - **Renvois :** constructeur de `livrable/` → relancer `outils/construire_livrable.py` ; Fabrice → messages WhatsApp 3 et 4, photo réelle, format du retour Premium, retrait test de 1 $ vers MTN.
 - **Destinataire :** Fabrice.
+
+### [23/12/2026] Monteur vidéo : génériques animés des leçons (motion design, 0 crédit)
+- **Livré (code)** : `outils/motion_lecon/gabarit.html` (page 1920×1080, fonction `render(t)`), `outils/motion_lecon/rendu.js` (capture image par image avec Playwright + ffmpeg), `outils/motion_lecon/planche.sh` (planche de contrôle de 6 images).
+- **Livré (vidéos)** dans `formation/montage/lecons/` : `lecon_0-1_intro.mp4`, `lecon_0-1_fin.mp4`, `lecon_2-3_intro.mp4`, `lecon_2-3_fin.mp4`, `lecon_4-3_intro.mp4`, `lecon_4-3_fin.mp4`. Format : 1920×1080, 30 i/s, H.264, avec une piste son AAC muette pour faciliter le collage dans CapCut. Durées : intro 4 s, fin 3 s.
+- **Contenu** :
+  - fond bleu nuit #0F1B2D avec une grille qui dérive ;
+  - timeline de montage dont les clips (orange, vert, sable) glissent et s'emboîtent, avec une tête de lecture ;
+  - fil lumineux du nœud « IA » au nœud « CapCut », parcouru par une impulsion ;
+  - « MODULE X » en orange tapé à la machine, puis le titre du module ;
+  - numéro de la leçon en vert et titre en sable, qui montent mot par mot ;
+  - fin de leçon : « LEÇON SUIVANTE → X.Y », le titre de la leçon suivante, puis « FORMATION · Monte tes vidéos avec l'IA dans CapCut » ; les clips repartent et l'image se fond au noir.
+- **Respect des consignes** : police Montserrat ; aucun logo (« CapCut » est du texte simple) ; aucun numéro de téléphone ; aucun groupe.
+- **Usage** : `node outils/motion_lecon/rendu.js --lecon 5.2`. Le script lit le module, le titre et la leçon suivante dans `01_PROGRAMME.md`. Il accepte aussi des valeurs forcées : `--module`, `--titre`, `--suivante`, `--suivante-num`, `--mode intro|fin`. Pour les 28 leçons, compter environ 25 s de rendu par leçon. Pour la 9.3, la fin affiche « Fin de la formation : à toi de publier ! ».
+- **Contrôle** :
+  - planches de 6 images par vidéo regardées ;
+  - 1re passe : le titre de la formation touchait le nœud IA, les halos apparaissaient avant les nœuds, il y avait un trou sous « LEÇON SUIVANTE » et la flèche était trop petite ;
+  - 2e passe : tout est corrigé, aucun texte coupé, aucun chevauchement, contraste correct.
+- **À faire à la main dans CapCut** : placer l'intro au début de chaque leçon et la fin à la fin. Option : ajouter un petit son libre de droits (« whoosh ») sur l'intro, car la piste son est muette.
+- **Destinataire :** directeur général.
+
+### [23/12/2026] Monteur vidéo (session principale) : pub v4 en motion design
+- Livré : `formation/montage/pub_motion_v4.mp4` (1080×1920, 30 i/s, 36 s, voix « Voix Fabrice » v3, son 48 kHz à −14 LUFS). Moteur : `outils/motion_pub/pub.html` (fonction `render(t)`), `rendre.js` (capture Playwright + ffmpeg), `apercu.js` (images fixes), `mots_v3.json`. 0 crédit.
+- Scènes calées sur la voix : téléphone bloqué / vidéos qui dorment / bulles « IA » balayées / « Ici, l'IA monte TES vidéos dans CapCut » / connexion ordi → IA → CapCut (ChatGPT, Claude en texte, aucun logo) / script, rushes, consigne envoyés / timeline analysée puis montée / étapes ouvrir-retoucher-publier / compteurs 28, 100, 4 / carte prix (PRIX DE LANCEMENT, 25 000 barré, 15 000 FCFA) / bouton « EN SAVOIR PLUS » + mention d'honnêteté.
+- Contrôle : 9 images vérifiées, textes lisibles, aucun numéro, aucun groupe.
+- Remarque : pas de musique (à ajouter dans CapCut si souhaité). Destinataire : directeur général.

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Pub motion</title>
+<style>
+@font-face{font-family:M;src:url(file:///root/.fonts/Montserrat.ttf)}
+:root{--n:#0F1B2D;--o:#FF7A1A;--g:#1FA37A;--s:#F6EFE4}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--n);font-family:M,sans-serif;color:var(--s)}
+.a{position:absolute}
+#bg{inset:0;overflow:hidden}
+#bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+#shade{inset:0;background:linear-gradient(180deg,rgba(15,27,45,.15) 0%,rgba(15,27,45,.35) 45%,rgba(15,27,45,.92) 72%,var(--n) 100%)}
+#panel{inset:0;background:var(--n);opacity:0}
+#grid{inset:0;opacity:0;background-image:linear-gradient(rgba(246,239,228,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(246,239,228,.06) 2px,transparent 2px);background-size:90px 90px}
+.big{left:60px;right:60px;font-weight:900;text-align:center;line-height:1.02;text-transform:uppercase;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.w{display:inline-block;margin:0 .14em}
+.o{color:var(--o)}.g{color:var(--g)}
+#cap{left:60px;right:60px;top:1610px;text-align:center;font-weight:800;font-size:58px;line-height:1.15}
+#cap span{display:inline-block;margin:0 .12em;padding:4px 10px;border-radius:12px}
+#cap .on{background:var(--o);color:var(--n)}
+/* phone */
+.phone{width:420px;height:760px;border-radius:56px;background:#08111d;border:10px solid #22324a;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
+.thumb{position:absolute;width:118px;height:150px;border-radius:14px}
+.zz{position:absolute;font-weight:900;color:var(--s)}
+/* bubbles */
+.bub{position:absolute;padding:22px 34px;border-radius:40px 40px 40px 8px;background:#22324a;font-weight:800;font-size:40px;white-space:nowrap;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+/* nodes */
+.node{position:absolute;width:300px;height:300px;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:46px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.chip{position:absolute;padding:14px 28px;border-radius:999px;font-weight:800;font-size:38px;background:var(--s);color:var(--n)}
+svg{position:absolute;left:0;top:0;overflow:visible}
+/* timeline */
+#tl{left:90px;width:900px;height:430px;border-radius:30px;background:#0b1626;border:4px solid #22324a;overflow:hidden}
+.trk{position:absolute;left:30px;right:30px;height:90px;border-radius:14px;background:rgba(246,239,228,.05)}
+.clip{position:absolute;height:90px;border-radius:14px;border:3px solid rgba(255,255,255,.25)}
+#scan{position:absolute;top:0;bottom:0;width:8px;background:var(--g);box-shadow:0 0 40px 10px rgba(31,163,122,.7)}
+.doc{position:absolute;width:250px;height:300px;border-radius:30px;background:var(--s);color:var(--n);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:40px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.doc i{font-style:normal;font-size:110px;line-height:1.1}
+.step{position:absolute;left:110px;right:110px;height:150px;border-radius:30px;background:#14233a;display:flex;align-items:center;gap:36px;padding:0 40px;font-weight:900;font-size:62px;border:4px solid #22324a}
+.step b{width:96px;height:96px;border-radius:50%;background:var(--o);color:var(--n);display:flex;align-items:center;justify-content:center;font-size:56px;flex:none}
+.stat{position:absolute;left:90px;right:90px;height:230px;display:flex;align-items:center;gap:40px}
+.stat b{font-size:200px;font-weight:900;color:var(--o);width:430px;text-align:right;line-height:1}
+.stat span{font-size:64px;font-weight:900;line-height:1.05}
+#price{left:70px;right:70px;top:300px;height:840px;border-radius:60px;background:var(--s);color:var(--n);text-align:center;box-shadow:0 40px 100px rgba(0,0,0,.6)}
+#badge{left:50%;top:-50px;transform:translateX(-50%);background:var(--o);color:#fff;font-weight:900;font-size:50px;padding:18px 48px;border-radius:999px;white-space:nowrap}
+#old{left:0;right:0;top:150px;font-size:110px;font-weight:800;opacity:.55}
+#strike{left:220px;top:220px;height:16px;background:var(--o);border-radius:8px}
+#new{left:0;right:0;top:330px;font-size:190px;font-weight:900;color:var(--g);line-height:1}
+#fc{left:0;right:0;top:530px;font-size:80px;font-weight:900;color:var(--g)}
+#ttl{left:60px;right:60px;top:700px;font-size:46px;font-weight:800;line-height:1.2}
+#cta{left:110px;right:110px;top:1300px;height:170px;border-radius:999px;background:var(--g);color:#fff;font-weight:900;font-size:66px;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 60px rgba(31,163,122,.55)}
+#hand{left:800px;top:1400px;font-size:140px}
+#note{left:90px;right:90px;top:1600px;text-align:center;font-size:34px;line-height:1.35;color:rgba(246,239,228,.8);font-weight:600}
+#prog{left:0;top:0;height:10px;background:var(--o)}
+</style></head><body>
+<div id="bg" class="a">
+ <img id="i1" src="../../formation/images/01_probleme.jpg">
+ <img id="i3" src="../../formation/images/03_tournage.jpg">
+ <img id="i2" src="../../formation/images/02_declic.jpg">
+ <img id="i4" src="../../formation/images/04_montage.jpg">
+ <img id="i5" src="../../formation/images/05_succes.jpg">
+ <img id="i6" src="../../formation/images/06_appel_action.jpg">
+</div>
+<div id="shade" class="a"></div>
+<div id="panel" class="a"></div>
+<div id="grid" class="a"></div>
+<div id="stage" class="a" style="inset:0"></div>
+<div id="cap" class="a"></div>
+<div id="prog" class="a"></div>
+<script>
+let W=[];window.setWords=w=>{W=w};
+const $=i=>document.getElementById(i);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const st=document.getElementById('stage');
+function el(html){st.insertAdjacentHTML('beforeend',html);return st.lastElementChild}
+// build scene elements once
+const S={};
+// S1 phone timeline blocked
+S.ph=el(`<div class="a phone" style="left:330px;top:520px"><div class="a" style="left:30px;right:30px;top:470px;height:16px;border-radius:8px;background:#22324a"></div><div id="ld" class="a" style="left:30px;top:470px;height:16px;border-radius:8px;background:#e5484d;width:0"></div><div class="a" style="left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:40px;color:#e5484d">MONTAGE… 12 %</div></div>`);
+['#FF7A1A','#1FA37A','#F6EFE4','#5b7bd5','#FF7A1A','#1FA37A','#d55b8f','#F6EFE4','#5b7bd5'].forEach((c,k)=>{S['t'+k]=el(`<div class="thumb" style="background:${c}"></div>`)});
+S.z1=el('<div class="zz" style="font-size:90px">Z</div>');S.z2=el('<div class="zz" style="font-size:70px">z</div>');S.z3=el('<div class="zz" style="font-size:54px">z</div>');
+S.h1=el('<div class="a big" style="top:150px;font-size:92px"></div>');
+// S3 bubbles
+const BUB=["Crée une vidéo avec l'IA !","Vidéo IA en 1 clic","Avatar IA","L'IA génère tout","Prompt vidéo magique"];
+BUB.forEach((b,k)=>{S['b'+k]=el(`<div class="bub">${b}</div>`)});
+// S4 connect
+S.nl=el('<div class="node" style="background:#22324a;left:390px;top:330px"><div style="font-size:120px">💻</div><div style="font-size:40px">Ton ordi</div></div>');
+S.nA=el('<div class="node" style="background:var(--o);color:var(--n);left:390px;top:760px">IA</div>');
+S.nC=el('<div class="node" style="background:var(--s);color:var(--n);left:390px;top:1190px;font-size:52px">CapCut</div>');
+S.cg=el('<div class="chip" style="left:120px;top:830px">ChatGPT</div>');S.cc=el('<div class="chip" style="left:740px;top:830px">Claude</div>');
+S.svg=el('<svg width="1080" height="1920"><path id="w1" d="M540 630 L540 760" stroke="#1FA37A" stroke-width="16" stroke-linecap="round" fill="none"/><path id="w2" d="M540 1060 L540 1190" stroke="#1FA37A" stroke-width="16" stroke-linecap="round" fill="none"/><circle id="dot" r="20" fill="#F6EFE4"/></svg>');
+// S5 docs
+S.d1=el('<div class="doc"><i>📝</i>Script</div>');S.d2=el('<div class="doc"><i>🎬</i>Rushes</div>');S.d3=el('<div class="doc"><i>💬</i>Consigne</div>');
+// S6 timeline
+S.tl=el(`<div id="tl" class="a" style="top:600px"><div class="trk" style="top:50px"></div><div class="trk" style="top:170px"></div><div class="trk" style="top:290px"></div><div id="scan"></div></div>`);
+const CL=[[0,30,210,'#FF7A1A'],[0,250,170,'#1FA37A'],[0,430,240,'#5b7bd5'],[0,680,160,'#d55b8f'],[1,30,300,'#F6EFE4'],[1,340,260,'#F6EFE4'],[1,610,230,'#F6EFE4'],[2,30,810,'#1FA37A']];
+CL.forEach((c,k)=>{S['c'+k]=el(`<div class="clip" style="background:${c[3]};width:${c[2]}px"></div>`)});
+S.h6=el('<div class="a big" style="top:190px;font-size:104px"></div>');
+// S7 steps
+S.s1=el('<div class="step"><b>1</b>Tu ouvres</div>');S.s2=el('<div class="step"><b>2</b>Tu retouches</div>');S.s3=el('<div class="step"><b>3</b>Tu publies ✓</div>');
+// S8 stats
+S.a1=el('<div class="stat"><b>28</b><span>LEÇONS<br>VIDÉO</span></div>');S.a2=el('<div class="stat"><b>100</b><span>PROMPTS<br>DE MONTAGE</span></div>');S.a3=el('<div class="stat"><b>4</b><span>FICHES<br>PRATIQUES</span></div>');
+// S9 price
+S.pr=el(`<div id="price" class="a"><div id="badge" class="a">PRIX DE LANCEMENT</div><div id="old" class="a">25 000</div><div id="strike" class="a"></div><div id="new" class="a">15 000</div><div id="fc" class="a">FCFA</div><div id="ttl" class="a">MONTE TES VIDÉOS AVEC L'IA DANS CAPCUT</div></div>`);
+S.cta=el('<div id="cta" class="a">EN SAVOIR PLUS</div>');
+S.hand=el('<div id="hand" class="a">👆</div>');
+S.note=el('<div id="note" class="a">Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse</div>');
+
+function show(e,o,tx=0,ty=0,sc=1,rot=0){e.style.opacity=o;e.style.transform=`translate(${tx}px,${ty}px) scale(${sc}) rotate(${rot}deg)`;e.style.visibility=o>0.001?'visible':'hidden'}
+function pos(e,x,y){e.style.left=x+'px';e.style.top=y+'px'}
+function words(e,txt,t,t0,stag=.09,d=.35){ // ~mot = orange, +mot = vert, | = retour à la ligne
+  if(e._h!==txt){e.innerHTML=txt.split(' ').map(w=>w==='|'?'<br>':`<span class="w ${w[0]=='~'?'o':w[0]=='+'?'g':''}">${w.replace(/^[~+]/,'')}</span>`).join(' ');e._h=txt}
+  [...e.querySelectorAll('span')].forEach((s,k)=>{const q=p(t,t0+k*stag,t0+k*stag+d);s.style.opacity=q;s.style.transform=`translateY(${(1-eo(q))*60}px) scale(${.6+.4*back(q)})`})
+}
+const IMG=[['i1',0,2.45],['i3',2.45,4.5],['i2',4.5,10.82],['i4',10.82,22.92],['i5',22.92,27.78],['i6',27.78,36.1]];
+function render(t){
+  // backgrounds: crossfade + ken burns
+  IMG.forEach(([id,a,b],k)=>{const e=$(id);const o=cl(p(t,a-.15,a+.15))*(1-cl(p(t,b-.15,b+.15)));const z=1.04+.10*p(t,a,b);e.style.opacity=o;e.style.transform=`scale(${z}) translateX(${(k%2?1:-1)*20*p(t,a,b)}px)`});
+  // dark panel for motion-heavy scenes
+  const pan=Math.max(cl(p(t,10.6,11.0))*(1-cl(p(t,22.7,23.1)))*.86, cl(p(t,22.9,23.3))*(1-cl(p(t,27.6,27.9)))*.78, cl(p(t,27.7,28.1))*.72, cl(p(t,4.6,4.9))*(1-cl(p(t,7.3,7.6)))*.45);
+  $('panel').style.opacity=pan; $('grid').style.opacity=pan>.5?pan*.9:0;
+  // S1 0-2.45 blocked montage
+  const s1=p(t,0,.3)*(1-p(t,2.3,2.6));
+  show(S.ph,s1,0,(1-eo(p(t,0,.4)))*300 + Math.sin(t*40)*(t>1.6&&t<2.4?6:0));
+  $('ld').style.width=(cl(t/1.2)*0.12*360)+'px';
+  words(S.h1,'Le montage | ~te ~bloque ?',t,.15); show(S.h1,s1);
+  // S2 2.45-4.5 videos sleeping in phone
+  const s2=p(t,2.4,2.7)*(1-p(t,4.4,4.7));
+  for(let k=0;k<9;k++){const e=S['t'+k];const r=Math.floor(k/3),c=k%3;pos(e,355+c*130,570+r*165);const q=p(t,2.5+k*.05,2.9+k*.05);show(e,Math.min(s2,q)*.9,0,(1-eo(q))*-80,1,(k%2?-4:4)*(1-q))}
+  if(t>2.4&&t<4.7){show(S.ph,s2,0,0);$('ld').style.width='0px'}
+  S.ph.lastElementChild.style.opacity=t<2.45?1:0;
+  [S.z1,S.z2,S.z3].forEach((e,k)=>{const ph=(t*0.9+k*.33)%1;pos(e,720+k*60+ph*60,560-ph*160-k*20);show(e,s2*(1-ph)*1.2)});
+  if(t>2.4) {words(S.h1,'Tes vidéos ~dorment | dans ton téléphone ?',t,2.5,.07); show(S.h1,s2)}
+  // S3 4.5-7.2 everybody talks about AI creation
+  const s3=p(t,4.5,4.8)*(1-p(t,7.2,7.6));
+  BUB.forEach((b,k)=>{const e=S['b'+k];const q=eo(p(t,4.6+k*.35,5.0+k*.35));const sweep=eo(p(t,7.2,7.6));pos(e,[90,420,130,470,200][k],[620,780,960,1140,1320][k]);show(e,s3*q,(k%2?1:-1)*sweep*900,Math.sin(t*3+k)*8,.7+.3*q)});
+  S.h3=S.h3||el('<div class="a big" style="top:150px;font-size:92px"></div>');
+  words(S.h3,'Créer avec l\'IA ? | ~Tout ~le ~monde | en parle',t,4.6,.08); show(S.h3,s3);
+  // S3b 7.28-10.8 here AI edits YOUR videos
+  const s3b=p(t,7.3,7.6)*(1-p(t,10.6,10.9));
+  S.h4=S.h4||el('<div class="a big" style="top:380px;font-size:130px"></div>');
+  words(S.h4,'Ici, l\'IA | ~monte | +TES | vidéos',t,7.35,.12,.4); show(S.h4,s3b,0,0,1+.04*Math.sin(p(t,7.3,10.8)*Math.PI));
+  S.h5=S.h5||el('<div class="a big" style="top:1000px;font-size:100px"></div>');
+  words(S.h5,'dans ~CapCut',t,9.8,.15,.4); show(S.h5,s3b);
+  // S4 10.84-14.64 connect
+  const s4=p(t,10.8,11.1)*(1-p(t,14.6,14.9));
+  show(S.nl,s4*eo(p(t,10.9,11.3)),0,(1-eo(p(t,10.9,11.3)))*-200);
+  show(S.nA,s4*eo(p(t,12.0,12.4)),0,0,.5+.5*back(p(t,12.0,12.4)));
+  show(S.nC,s4*eo(p(t,13.7,14.1)),0,0,.5+.5*back(p(t,13.7,14.1)));
+  show(S.cg,s4*eo(p(t,12.4,12.7)),(1-eo(p(t,12.4,12.7)))*-300);
+  show(S.cc,s4*eo(p(t,13.2,13.5)),(1-eo(p(t,13.2,13.5)))*300);
+  S.svg.style.opacity=s4;
+  const w1=$('w1'),w2=$('w2');[w1,w2].forEach((w,k)=>{w.style.strokeDasharray='130';w.style.strokeDashoffset=130*(1-p(t,k?13.9:11.9,k?14.3:12.2))});
+  const dp=(t*0.9)%1;$('dot').setAttribute('cx',540);$('dot').setAttribute('cy',630+dp*560);$('dot').style.opacity=t>14.2&&t<14.7?1:0;
+  // S5 14.72-17.68 send docs
+  const s5=p(t,14.7,15.0)*(1-p(t,17.9,18.2));
+  [S.d1,S.d2,S.d3].forEach((e,k)=>{const a=15.0+k*.8;const q=eo(p(t,a,a+.45));const fly=eo(p(t,17.4+k*.08,17.9+k*.08));pos(e,[90,415,740][k],760);show(e,s5*q*(1-fly),fly*(415-[90,415,740][k]+0)*1,(1-q)*500+fly*300,1-.6*fly,(k-1)*6*(1-q))});
+  S.h7=S.h7||el('<div class="a big" style="top:250px;font-size:96px"></div>');
+  words(S.h7,'Tu envoies | ~tout à l\'IA',t,14.8,.1); show(S.h7,s5);
+  // S6 17.76-19.6 analyse et monte
+  const s6=p(t,17.7,18.0)*(1-p(t,19.6,19.9));
+  show(S.tl,s6,0,(1-eo(p(t,17.7,18.1)))*200);
+  $('scan').style.left=(30+840*p(t,17.9,18.9))+'px';$('scan').style.opacity=t<19?1:0;
+  CL.forEach((c,k)=>{const e=S['c'+k];const q=back(p(t,18.6+k*.1,18.95+k*.1));pos(e,90+30+c[1]-30, 600+50+c[0]*120);show(e,s6*cl(q*2),(1-q)*(k%2?600:-600),0)});
+  words(S.h6,'L\'IA +analyse | et ~monte',t,17.8,.12); show(S.h6,s6);
+  // S7 19.68-22.9 steps
+  const s7=p(t,19.6,19.9)*(1-p(t,22.85,23.1));
+  [S.s1,S.s2,S.s3].forEach((e,k)=>{const a=[19.7,21.3,22.1][k];const q=eo(p(t,a,a+.35));e.style.top=(560+k*200)+'px';show(e,s7*q,(1-q)*-700);e.style.borderColor=k==2&&t>22.3?'var(--g)':'#22324a'});
+  S.h8=S.h8||el('<div class="a big" style="top:300px;font-size:84px"></div>');
+  words(S.h8,'Dans ~CapCut :',t,19.8,.1); show(S.h8,s7);
+  // S8 22.93-27.76 stats
+  const s8=p(t,22.9,23.2)*(1-p(t,27.7,28.0));
+  [[S.a1,22.95,28],[S.a2,24.0,100],[S.a3,26.5,4]].forEach(([e,a,n],k)=>{const q=eo(p(t,a,a+.5));e.style.top=(450+k*300)+'px';show(e,s8*q,(1-q)*400);e.querySelector('b').textContent=Math.round(n*eo(p(t,a,a+(n<10?.25:.8))))});
+  // S9 27.8- price
+  const s9=p(t,27.8,28.2);
+  show(S.pr,s9,0,(1-back(p(t,27.8,28.3)))*900);
+  $('strike').style.width=(640*eo(p(t,29.9,30.4)))+'px';
+  const nq=p(t,28.85,29.25);$('new').style.transform=`scale(${.3+.7*back(nq)})`;$('new').style.opacity=nq;$('fc').style.opacity=p(t,29.2,29.5);
+  $('ttl').style.opacity=p(t,30.3,30.7);
+  const cq=p(t,30.9,31.3);const pulse=t>31.3?1+.05*Math.sin((t-31.3)*7):1;show(S.cta,cq,0,(1-eo(cq))*200,(.6+.4*back(cq))*pulse);
+  show(S.hand,p(t,31.4,31.7),0,Math.sin(t*7)*18-40);
+  show(S.note,p(t,32,32.5));
+  // captions (hidden on heavy-text scenes)
+  const capOn=t<27.75;
+  const cur=W.filter(w=>w.start<=t+.02);let g=[];
+  if(capOn&&cur.length){const i=cur.length-1;const gi=Math.floor(i/3)*3;g=W.slice(gi,gi+3)}
+  $('cap').innerHTML=g.map(w=>`<span class="${w.start<=t&&t<w.end+.15?'on':''}">${w.text}</span>`).join(' ');
+  $('cap').style.opacity=capOn?1:0;
+  $('prog').style.width=(1080*t/36)+'px';
+}
+window.render=render;
+</script></body></html>
