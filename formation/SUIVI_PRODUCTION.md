@@ -281,3 +281,10 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - Outil : `outils/motion_pub/rendre_accroche.js` + mode accroche dans `pub.html`. 0 crédit.
 - Remarque : la voix change entre l'accroche (Tom) et la suite (Fabrice). À tester en A/B contre la v4 ; si une accroche gagne, Fabrice pourra la réenregistrer lui-même au téléphone (gratuit) pour garder une seule voix.
 - Destinataire : directeur général.
+
+### [23/12/2026] Monteur vidéo (session principale) : musique de fond
+- Demande de Fabrice : ajouter un son de fond pour animer.
+- Musique composée par code (`outils/musique/fond.py`) : 112 BPM, accords La mineur / Fa / Do / Sol, kick, clap, basse, arpèges ; « whoosh » sur chaque changement de scène, « impact » à l'arrivée du prix. Libre de droits (aucune source externe), 0 crédit. Fichier : `formation/audio/musique_fond_pub.wav`.
+- Mixage (`outils/musique/mixer.sh`) : musique baissée automatiquement sous la voix (ducking), −14 LUFS. Voix vérifiée intelligible (transcription Whisper).
+- Livrés : `pub_motion_v4_musique.mp4` (version à publier) et `pub_motion_v4_accroche_{B,C,D}_musique.mp4`. Les versions sans musique restent disponibles.
+- Destinataire : directeur général.
