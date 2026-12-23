@@ -3,7 +3,8 @@
 
 **Format :** vertical 9:16 (1080 × 1920) · ≈ 39,5 secondes (fourchette 35-40 s) · 6 images fixes d'Awa animées (zooms lents) + voix off de Fabrice (voix clonée « Voix Fabrice » dans ElevenLabs) + sous-titres + écran prix. Pour TikTok, Reels Facebook/Instagram, Shorts YouTube.
 **Statut :** validé par le directeur le 16/12/2026 ; relu par le marketing le 20/12/2026 (script et voix off validés sans changement, annonces et plan de boost mis à jour pour le lien direct Chariow). **Voix off (vérifié par le directeur le 20/12/2026) :** le fichier `formation/audio/promo_voix_off_Fabrice.mp3` a été enregistré avec l'**ANCIEN texte de la pub** (avant le recentrage sur « Connecte l'IA à CapCut ») : il **ne correspond pas** au texte de la section 2 / `03b_VOIX_OFF_promo.txt` et **ne doit pas être monté**. `promo_voix_off_Tony.mp3` est un ancien essai avec une autre voix : à ne pas utiliser (règle : voix « Voix Fabrice »). **Une nouvelle génération est nécessaire** (voix « Voix Fabrice », texte de 03b, environ **315 crédits ElevenLabs**), **seulement après accord de Fabrice**. Le montage de la pub attend ce fichier.
-**Mise à jour marketing du 23/12/2026 (décisions de Fabrice) :** diffusion du **18 au 31 janvier 2027** ; pays ciblés dans l'ordre Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, Bénin (voir `06_MARKETING.md`, section 5) ; numéro WhatsApp retiré de l'annonce longue (les questions passent par la FAQ et le contact de la boutique Chariow) ; date de fin du prix de lancement ajoutée à l'annonce longue. Script plan par plan, accroches et texte de voix off : **inchangés**.
+**Mise à jour marketing du 23/12/2026 (décisions de Fabrice) :** diffusion du **18 au 31 janvier 2027** ; pays ciblés dans l'ordre Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, Bénin (voir `06_MARKETING.md`, section 5) ; numéro WhatsApp retiré de l'annonce longue (les questions passent par la FAQ et le contact de la boutique Chariow) ; date de fin du prix de lancement ajoutée à l'annonce longue. Script plan par plan, accroches et texte de voix off : **inchangés** ce jour-là.
+**Décision de Fabrice du 23/12/2026 (appliquée par le directeur) :** **pas de groupe d'entraide** (ni WhatsApp ni autre). Le bonus devient « 4 fiches pratiques » (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export) ; le support passe par l'e-mail de service client de la boutique et les messages privés Facebook / Instagram. Plan 5 et voix off modifiés : « Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et quatre fiches pratiques. » **Conséquence : `audio/promo_voix_off_Fabrice_v2.mp3`, `montage/pub_v2.json` et `montage/pub_monte_ia_capcut_v2.mp4` disent encore « un groupe d'entraide » : ne pas les diffuser, voix off et pub à refaire (Fabrice s'en charge).**
 
 > **Positionnement (à respecter partout) :** ce n'est PAS une formation « créer des vidéos avec l'IA » (marché saturé). C'est une formation où **l'IA, connectée à CapCut, monte TES propres vidéos** : tu lui donnes ton script, tes vidéos brutes et un prompt de montage, elle prépare le projet, tu l'ouvres dans CapCut, tu retouches (avec les fonctions IA de CapCut : sous-titres auto, silences, son, cadrage) et tu publies.
 >
@@ -24,7 +25,7 @@ Texte à l'écran : court, en MAJUSCULES, en haut de l'image (zone sûre). Les s
 | 3a | 5,5 – 12,0 s | `02_declic` (Awa souriante devant son ordinateur) | Zoom arrière lent 112 → 100 % (effet « ça s'ouvre ») | 5,5 – 8,5 s : **CRÉER AVEC L'IA ? TOUT LE MONDE EN PARLE.** puis 8,5 – 12,0 s : **ICI, L'IA MONTE TES VIDÉOS. DANS CAPCUT.** | Créer des vidéos avec l'IA, tout le monde en parle. Ici, l'IA monte tes vidéos à toi, dans CapCut. |
 | 3b | 12,0 – 16,5 s | `02_declic` (même image, cadrage serré sur l'écran de l'ordinateur) | Coupe sèche sur un cadrage 125 %, puis zoom avant 125 → 132 % | Carte 1 : **① CONNECTE L'IA À CAPCUT** (ChatGPT · Claude) | Sur ton ordinateur, tu connectes ChatGPT ou Claude à CapCut. |
 | 4 | 16,5 – 25,0 s | `04_montage` (Awa monte sur son téléphone, timeline visible) | Zoom avant lent 100 → 115 % vers la timeline | Cartes qui s'empilent sous la carte 1 : **② SCRIPT + VIDÉOS + CONSIGNE** (16,5 s) · **③ L'IA MONTE** (19,5 s) · **④ TU RETOUCHES** (21,5 s) · **⑤ TU PUBLIES** (23,5 s) | Tu envoies ton script, tes vidéos brutes, ta consigne. L'IA analyse et monte. Tu ouvres le projet dans CapCut, tu retouches, tu publies. |
-| 5 | 25,0 – 30,0 s | `05_succes` (Awa rit en regardant son téléphone) | Zoom avant lent 100 → 108 %, légère rotation 0 → 1° | **28 LEÇONS · 100 PROMPTS · GROUPE D'ENTRAIDE** (3 lignes qui apparaissent l'une après l'autre) | Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et un groupe d'entraide. |
+| 5 | 25,0 – 30,0 s | `05_succes` (Awa rit en regardant son téléphone) | Zoom avant lent 100 → 108 %, légère rotation 0 → 1° | **28 LEÇONS · 100 PROMPTS · 4 FICHES PRATIQUES** (3 lignes qui apparaissent l'une après l'autre) | Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et quatre fiches pratiques. |
 | 6 | 30,0 – 34,0 s | `06_appel_action` (Awa face caméra, pointe vers le bas) | Zoom avant lent 100 → 105 % | Carte prix : **~~25 000~~** (barré) puis **15 000 FCFA** qui grossit · **PRIX DE LANCEMENT** | Prix de lancement : quinze mille francs, au lieu de vingt-cinq mille. |
 | 7 | 34,0 – 37,0 s | `06_appel_action` (suite) | Zoom continu 105 → 108 % | **👇 CLIQUE SUR LE BOUTON** | Clique sur le bouton. Laisse l'IA monter ta prochaine vidéo. » (la fin de la phrase se termine sur l'écran final) |
 | Fin | 37,0 – 39,5 s | Écran final, fond bleu nuit | Seul le texte s'anime | **MONTE TES VIDÉOS AVEC L'IA DANS CAPCUT · 15 000 FCFA** + petite mention : *Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse* | — |
@@ -44,7 +45,7 @@ Fichier brut : `03b_VOIX_OFF_promo.txt`
 >
 > Sur ton ordinateur, tu connectes ChatGPT ou Claude à CapCut. Tu envoies ton script, tes vidéos brutes, ta consigne. L'IA analyse et monte. Tu ouvres le projet dans CapCut, tu retouches, tu publies.
 >
-> Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et un groupe d'entraide.
+> Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et quatre fiches pratiques.
 >
 > Prix de lancement : quinze mille francs, au lieu de vingt-cinq mille.
 >
@@ -95,14 +96,13 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 > 📦 Ce que tu reçois :
 > • 28 leçons vidéo courtes (10 modules, environ 4 h 27)
 > • 100 prompts pour monter avec l'IA dans CapCut
-> • le guide d'installation des connecteurs
-> • un groupe d'entraide WhatsApp
+> • 4 fiches pratiques : guide des connecteurs, fiche « Couronne ou pas ? », modèle de plan de montage, checklist d'export
 >
 > 💰 **Prix de lancement : 15 000 FCFA au lieu de 25 000.**
 > ⭐ Option Premium : 30 000 FCFA au lieu de 50 000, avec la correction personnalisée de ta vidéo finale.
 > 💳 Paiement Mobile Money ou carte, sur ma boutique Chariow. Dès que le paiement est confirmé, la formation est dans ton espace client Chariow.
 > 👉 Clique sur « En savoir plus » : tout le programme, la foire aux questions et le paiement sont sur la page.
-> 💬 Une question avant d'acheter ? Les réponses aux questions fréquentes sont sur la page, et tu peux m'écrire par le contact de la boutique.
+> 💬 Une question avant d'acheter ? Les réponses aux questions fréquentes sont sur la page, et tu peux m'écrire par l'e-mail de service client de la boutique ou en message privé ici.
 > 📅 Prix de lancement jusqu'au 31 janvier 2027 inclus ; ensuite, 25 000 FCFA (Premium : 50 000).
 >
 > ℹ️ À savoir : il faut un ordinateur (Windows ou Mac) pour connecter l'IA à CapCut. L'app CapCut dans ChatGPT n'est pas encore disponible dans tous les pays, et le connecteur pour Claude est un outil communautaire non officiel qui dépend de ta version de CapCut. Si aucune connexion ne marche chez toi, la formation te donne une méthode sans connecteur : l'IA te dicte le montage, tu l'exécutes dans CapCut. Certaines fonctions de CapCut dépendent de ton appareil, de ton pays et de ton offre : la formation te montre aussi comment t'en sortir sans elles.
@@ -111,7 +111,7 @@ Règle : enregistrer chaque accroche en fichier audio séparé (même voix, mêm
 > Tu filmes mais le montage te bloque ? Connecte l'IA à CapCut : elle monte TES vidéos, tu retouches 🎬 15 000 FCFA au lieu de 25 000 👉 lien en bio (en pub : bouton « En savoir plus »)
 
 ### TikTok — version longue (légende)
-> Créer des vidéos avec l'IA, tout le monde le montre. Moi je t'apprends à faire MONTER tes vidéos par l'IA dans CapCut : tu connectes ChatGPT ou Claude, tu envoies script + vidéos + consigne, l'IA monte, tu retouches et tu publies ✂️ 28 leçons, 100 prompts, groupe d'entraide. Ordinateur nécessaire pour la connexion. Prix de lancement : 15 000 FCFA au lieu de 25 000. Lien en bio 👆
+> Créer des vidéos avec l'IA, tout le monde le montre. Moi je t'apprends à faire MONTER tes vidéos par l'IA dans CapCut : tu connectes ChatGPT ou Claude, tu envoies script + vidéos + consigne, l'IA monte, tu retouches et tu publies ✂️ 28 leçons, 100 prompts, 4 fiches pratiques. Ordinateur nécessaire pour la connexion. Prix de lancement : 15 000 FCFA au lieu de 25 000. Lien en bio 👆
 
 ### 15 hashtags
 `#CapCut` `#MontageVideo` `#MontageIA` `#CapCutTutorial` `#MontageCapCut` `#IA` `#IntelligenceArtificielle` `#ChatGPT` `#Claude` `#CreationDeContenu` `#FormationEnLigne` `#VideoMarketing` `#EntrepreneurAfricain` `#TikTokAfrique` `#Abidjan`

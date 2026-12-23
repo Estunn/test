@@ -82,15 +82,17 @@
 
 ## Bonus inclus
 - 📄 **100 prompts pour monter avec l'IA dans CapCut** : scripts parlés, plans de montage, prompts de montage à envoyer à ChatGPT / Claude, analyse de vidéos de référence, demandes de corrections, sous-titres, textes à l'écran, musique, textes de publication, réponses aux commentaires.
-- 📄 **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP VectCutAPI) + **script d'adaptation pour CapCut 10** (dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent.
-- 📄 **Fiche « Couronne ou pas ? »** : fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli).
-- 📄 **Modèle de plan de montage** (Google Sheets) + **checklist d'export** par plateforme.
-- 🎁 **Groupe WhatsApp / Telegram d'entraide** (inclus dès l'offre Essentiel), notamment pour l'aide à l'installation.
+- 📄 **4 fiches pratiques** (dossier `ressources/`) :
+  1. **Guide des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP VectCutAPI) + **script d'adaptation pour CapCut 10** (dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent ;
+  2. **Fiche « Couronne ou pas ? »** : fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli) ;
+  3. **Modèle de plan de montage** ;
+  4. **Checklist d'export** par plateforme.
+- ✉️ **Support** : par l'e-mail de service client de la boutique Chariow et en message privé Facebook / Instagram (pas de groupe, décision de Fabrice du 23/12/2026).
 
 ## Offres et prix
 | Offre | Contenu | Prix de lancement | Prix normal |
 |---|---|---|---|
-| **Essentiel** | 28 leçons (modules 0 à 9) + 100 prompts pour monter avec l'IA dans CapCut + guide des connecteurs + fiches + groupe d'entraide | **15 000 FCFA** (≈ 23 €) | 25 000 FCFA (≈ 38 €) |
+| **Essentiel** | 28 leçons (modules 0 à 9) + 100 prompts pour monter avec l'IA dans CapCut + 4 fiches pratiques (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export) | **15 000 FCFA** (≈ 23 €) | 25 000 FCFA (≈ 38 €) |
 | **Premium** | Tout l'Essentiel + **correction personnalisée** de ta vidéo du projet final (retour plan par plan) | **30 000 FCFA** (≈ 46 €) | 50 000 FCFA (≈ 76 €) |
 
 **Conditions (décidées par Fabrice le 20/12/2026) :** prix de lancement valable **jusqu'au 31 janvier 2027 inclus**, puis prix normal à partir du 1er février 2027 · **accès à vie** à la formation et à ses mises à jour · **pas de remboursement** (écrit clairement avant l'achat) · correction Premium faite **par Fabrice lui-même**.

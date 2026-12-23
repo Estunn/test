@@ -16,7 +16,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 > **Décisions de lancement de Fabrice, appliquées le 23/12/2026 (dans ce document, 05, 03, 04) :**
 > 6. **J1 = lundi 18 janvier 2027**, J14 = dimanche 31 janvier 2027 (dernier jour du prix de lancement).
 > 7. **Délai de la correction Premium : « sous 3 jours ouvrés après l'envoi de la vidéo »** (*proposé par le marketing, à valider par Fabrice*).
-> 8. **Groupe d'entraide sur WhatsApp**, durée : **[DURÉE DU GROUPE À CONFIRMER PAR FABRICE]** ; on ne promet rien d'autre.
+> 8. **Pas de groupe d'entraide** (décision de Fabrice du 23/12/2026, ni WhatsApp ni autre). Le bonus devient **4 fiches pratiques** (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export) ; l'aide passe par l'**e-mail de service client de la boutique** et les **messages privés Facebook / Instagram**.
 > 9. **Pays ciblés par la pub, par ordre de priorité :** Cameroun, Côte d'Ivoire, Mali, Burkina Faso, Togo, puis Bénin en dernier.
 > 10. **Aucun numéro de téléphone affiché nulle part** (annonces, page, visuels, page de remerciement) : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
 > 11. **Vidéos hébergées sur Chariow** (produit « Cours », téléversement direct).
@@ -34,7 +34,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 | **Formation vidéo** | Produit de type **« Cours »** : chapitres et leçons ; leçon en vidéo, audio ou texte. Vidéo ajoutée de 3 façons : **téléversement direct sur Chariow** (nouveau), **lien YouTube ou Vimeo**, ou **code d'intégration (iframe)**. | [S8] [S9] | Taille maximale des fichiers vidéo et pièces jointes (PDF des bonus) : à vérifier dans le tableau de bord Chariow. |
 | **Accès de l'acheteur** | Les achats sont dans l'**espace client** **portal.chariow.com**. Connexion sans mot de passe : e-mail utilisé pour payer → code reçu par e-mail. | [S10] [S11] | L'envoi automatique d'un e-mail de confirmation avec lien d'accès n'est pas décrit clairement : à vérifier avec un achat test. |
 | **Page de remerciement** | Pour les coachings, Chariow permet d'écrire un message affiché sur la page de succès après l'achat. | [S11] | Même option pour un produit « Cours », et lien cliquable possible : à vérifier dans le tableau de bord Chariow. |
-| **Groupe WhatsApp après achat** | Pas de fonction « groupe » native trouvée. Intégrations WhatsApp (WaChap, Green-API) pour envoyer des messages automatiques aux clients (Automatisations > Intégrations). | [S12] [S13] | Coût et fonctionnement de WaChap / Green-API : à vérifier (pas nécessaire au lancement, voir 2.6). |
+| **Intégrations WhatsApp** | Pas de fonction « groupe » native trouvée. Intégrations WhatsApp (WaChap, Green-API) pour envoyer des messages automatiques aux clients (Automatisations > Intégrations). | [S12] [S13] | Non utilisées : pas de groupe (décision du 23/12/2026) et aucun numéro affiché. |
 | **Codes promo** | Oui : Marketing > Réductions > Créer une réduction. | [S14] | Champs disponibles (pourcentage, date de fin, nombre d'utilisations) : à vérifier dans le tableau de bord Chariow. |
 | **Plusieurs prix pour un produit** | **Variantes de prix** : plusieurs options de prix pour le même produit, **chacune avec son propre lien de paiement** ; une variante peut avoir une **durée de validité** (renouvellement automatique possible). | [S15] | Affichage d'un prix barré (« au lieu de 25 000 ») et texte propre à chaque variante : à vérifier dans le tableau de bord Chariow. |
 | **Pixel Meta** | Paramètres > Paramètres avancés > champ Analytics : coller l'identifiant du pixel. Chariow envoie automatiquement les événements de base (PageView, Purchase…). | [S16] | Rien trouvé sur le **pixel TikTok** : à vérifier dans le tableau de bord Chariow. |
@@ -51,7 +51,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 ### Les deux formules
 | | **Essentiel** | **Premium** |
 |---|---|---|
-| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + guide des connecteurs et script d'adaptation CapCut 10 + fiche « Couronne ou pas ? » + modèle de plan de montage + checklist d'export + groupe d'entraide WhatsApp ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE]) | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan, **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) |
+| Contenu | 28 leçons vidéo (10 modules, 6 à 14 min chacune, ≈ 4 h 27) + 100 prompts pour monter avec l'IA dans CapCut + 4 fiches pratiques : guide des connecteurs (avec script d'adaptation CapCut 10), fiche « Couronne ou pas ? », modèle de plan de montage, checklist d'export | Tout l'Essentiel + **correction personnalisée de ta vidéo du projet final, faite par Fabrice lui-même**, retour plan par plan, **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) |
 | **Prix de lancement (jusqu'au 31/01/2027 inclus)** | **15 000 FCFA** (≈ 22,87 €) | **30 000 FCFA** (≈ 45,73 €) |
 | Prix normal (à partir du 01/02/2027) | 25 000 FCFA (≈ 38,11 €) | 50 000 FCFA (≈ 76,22 €) |
 | Reçu par Fabrice après 15 % de commission Chariow (lancement) | **12 750 FCFA** | **25 500 FCFA** |
@@ -63,19 +63,20 @@ Conversions au taux fixe 1 € = 655,957 FCFA (même valeur pour le franc CFA d'
 
 ### Les bonus (déjà promis partout, inclus dès l'Essentiel)
 1. **100 prompts pour monter avec l'IA dans CapCut** (PDF).
-2. **Guide d'installation des connecteurs** + **script d'adaptation CapCut 10** (`deposer_test.py` ou équivalent remis aux élèves).
-3. **Fiche « Couronne ou pas ? »**.
-4. **Modèle de plan de montage** (Google Sheets) + **checklist d'export**.
-5. **Groupe d'entraide WhatsApp** (durée : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE]).
+2. **4 fiches pratiques** (dossier `formation/ressources/`) :
+   - **Guide des connecteurs** + **script d'adaptation CapCut 10** (`deposer_test.py` ou équivalent remis aux élèves) ;
+   - **Fiche « Couronne ou pas ? »** ;
+   - **Modèle de plan de montage** ;
+   - **Checklist d'export**.
 
-**Pas de nouveau bonus** : les 5 existants suffisent ; un bonus pas encore produit serait une promesse de plus à tenir avant le lancement.
+**Pas de nouveau bonus** : les 100 prompts et les 4 fiches suffisent (pas de groupe, décision de Fabrice du 23/12/2026) ; un bonus pas encore produit serait une promesse de plus à tenir avant le lancement.
 
 ### Ce qui justifie le prix (arguments vrais, à utiliser)
 - **Un contenu concret :** 28 leçons, ≈ 4 h 27, un parcours en 7 étapes, un atelier où l'IA monte une vraie pub de A à Z (module 8).
 - **Personne n'est laissé de côté :** 3 chemins de connexion, dont un (chemin C) qui marche partout, et un plan B gratuit pour chaque fonction Pro de CapCut. Important puisqu'il n'y a pas de remboursement : l'acheteur ne paie pas pour une méthode qui ne marchera peut-être pas chez lui.
 - **Le travail technique est déjà fait :** le guide des connecteurs et le script d'adaptation CapCut 10 évitent de chercher seul pourquoi un projet ne s'ouvre pas (problème réel, constaté le 19/12/2026).
 - **Accès à vie et mises à jour :** les outils changent vite ; l'élève garde la version à jour.
-- **L'aide humaine :** groupe d'entraide pour l'installation ; Premium = le regard de Fabrice lui-même sur sa vidéo.
+- **L'aide humaine :** réponse de Fabrice par l'e-mail de service client ou en message privé Facebook / Instagram ; Premium = le regard de Fabrice lui-même sur sa vidéo.
 - **La transparence :** ce qui est officiel, ce qui ne l'est pas, ce qui a été testé.
 - **Le Premium coûte 15 000 FCFA de plus** parce qu'il contient du temps de Fabrice : 12 750 FCFA nets de plus par correction. À lui de vérifier que c'est rentable au regard du temps réel d'une correction, **et que le délai proposé de 3 jours ouvrés est tenable** si plusieurs vidéos arrivent la même semaine (sinon, choisir un délai plus long avant publication : mieux vaut promettre moins et tenir).
 
@@ -117,10 +118,10 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 
 ### 2.3 Contenu du cours
 - **Chapitres = modules 0 à 9**, **leçons = les 28 leçons** de `01_PROGRAMME.md`, mêmes titres (leçon 2.3 : 14 min).
-- **En tête, une section texte « Commence ici »** (pas une leçon vidéo ; il y a toujours 28 leçons) : mot d'accueil, **lien du groupe d'entraide WhatsApp** (et sa durée, une fois confirmée), règles du groupe, adresse e-mail de service client pour l'aide à l'accès (pas de numéro), ordre conseillé sur 7 jours, lien des bonus, et pour le Premium la marche à suivre pour envoyer sa vidéo. C'est **la façon la plus sûre de donner le groupe** : seuls les acheteurs voient le contenu du cours.
+- **En tête, une section texte « Commence ici »** (pas une leçon vidéo ; il y a toujours 28 leçons) : mot d'accueil, **les 100 prompts et les 4 fiches pratiques**, adresse e-mail de service client pour toute question (pas de numéro) et rappel des messages privés Facebook / Instagram, ordre conseillé sur 7 jours, et pour le Premium la marche à suivre pour envoyer sa vidéo. Seuls les acheteurs voient le contenu du cours.
 - **Vidéos : décision de Fabrice = téléversement direct sur Chariow** (produit « Cours ») [S9] : pas de compte tiers, pas de lien YouTube « non répertorié » qui peut circuler. Taille maximale d'un fichier : à vérifier dans le tableau de bord Chariow avant d'exporter les leçons ; si une leçon dépasse, réexporter en 1080p avec un débit plus bas plutôt que changer d'hébergeur.
 - **Bonus :** PDF joints dans une leçon « Bonus » si Chariow l'accepte (à vérifier dans le tableau de bord Chariow) ; sinon lien Google Drive en lecture seule dans « Commence ici ».
-- **Mises à jour (accès à vie) :** quand le guide ou une leçon change, remplacer le fichier dans le cours et prévenir dans le groupe.
+- **Mises à jour (accès à vie) :** quand le guide ou une leçon change, remplacer le fichier dans le cours et prévenir les acheteurs par e-mail (liste de clients Chariow).
 
 ### 2.4 Prix : Essentiel et Premium
 - **Option recommandée : 2 variantes de prix sur le même produit** [S15] : « Essentiel » 15 000 FCFA et « Premium » 30 000 FCFA, chacune avec son lien de paiement (le bouton « Je prends le Premium » pointe sur le lien Premium).
@@ -147,9 +148,9 @@ Les 6 pays ciblés, dans l'ordre de priorité décidé par Fabrice (recherche da
 
 **Règle :** un pays dont la page de paiement n'affiche ni Mobile Money ni carte n'est **pas** ciblé, même s'il est dans la liste. Le plus rapide pour lever le doute avant J1 : poser la question au chat du support Chariow (depuis le tableau de bord) pour ces 6 pays, et noter la réponse ici. Sénégal, Gabon, Congo : hors ciblage payant pour ce lancement (ils restent bienvenus en organique).
 
-### 2.6 Après l'achat : remerciement et groupe
-1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : le lien du groupe d'entraide WhatsApp y est. Un souci d'accès ? Écris au service client de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. » (aucun numéro de téléphone)
-2. **Groupe d'entraide WhatsApp** (durée : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE]) : activer la **validation des nouveaux membres par l'administrateur** si l'option est disponible dans WhatsApp, pour qu'un lien partagé ne fasse pas entrer des non-acheteurs ; comparer avec la liste de clients Chariow [S23]. **Point à décider par Fabrice :** dans un groupe WhatsApp, les membres voient en principe le numéro des autres participants, y compris celui de l'administrateur. Si son numéro personnel doit rester privé, créer le groupe avec un numéro dédié (deuxième puce ou WhatsApp Business), à vérifier dans l'application. Ce numéro n'est de toute façon jamais affiché sur la page ni dans les pubs.
+### 2.6 Après l'achat : remerciement et support
+1. **Message de la page de succès** (si disponible pour un Cours, à vérifier) : « Merci ! Ta formation est dans ton espace client, à vie : portal.chariow.com, connecte-toi avec l'e-mail utilisé pour payer (un code t'est envoyé, pense aux spams). Commence par « Commence ici » : tes 100 prompts et tes 4 fiches pratiques y sont. Une question ou un souci d'accès ? Écris au service client de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. » (aucun numéro de téléphone)
+2. **Support (pas de groupe, décision de Fabrice du 23/12/2026) :** les questions des élèves arrivent par l'e-mail de service client de la boutique et par les messages privés Facebook / Instagram. Préparer des réponses rapides (accès, installation du connecteur, renvoi vers le guide et le chemin C).
 3. **Accueil manuel** au début : à chaque alerte Telegram, un message de bienvenue (et pour le Premium, les consignes d'envoi de la vidéo). Les intégrations automatiques [S12] [S13] ne valent le coût (à vérifier) qu'avec beaucoup de ventes.
 
 ### 2.7 Compte à rebours et codes promo
@@ -159,7 +160,7 @@ Les 6 pays ciblés, dans l'ordre de priorité décidé par Fabrice (recherche da
 ### 2.8 Test complet avant J1 (obligatoire)
 1. Créer une variante test à petit prix (ou un code promo de 100 % si Chariow l'accepte, à vérifier), cachée.
 2. Acheter avec un vrai compte Mobile Money (et une carte si possible), sur téléphone.
-3. Vérifier : e-mail reçu ? connexion à portal.chariow.com avec le code ? les 28 leçons se lisent sur téléphone et ordinateur ? « Commence ici » et le lien du groupe marchent ? les PDF s'ouvrent ? la vente apparaît dans Chariow et dans Meta (Purchase) ? l'alerte Telegram arrive ? la mention « pas de remboursement » est visible **avant** le bouton de paiement ? **aucun numéro de téléphone** n'apparaît (page produit, page d'aide, paiement, page de succès, e-mail) ? un message envoyé au contact de la boutique arrive bien dans la boîte de Fabrice ?
+3. Vérifier : e-mail reçu ? connexion à portal.chariow.com avec le code ? les 28 leçons se lisent sur téléphone et ordinateur ? « Commence ici », les 100 prompts et les 4 fiches s'ouvrent ? les PDF s'ouvrent ? la vente apparaît dans Chariow et dans Meta (Purchase) ? l'alerte Telegram arrive ? la mention « pas de remboursement » est visible **avant** le bouton de paiement ? **aucun numéro de téléphone** n'apparaît (page produit, page d'aide, paiement, page de succès, e-mail) ? un message envoyé au contact de la boutique arrive bien dans la boîte de Fabrice ?
 4. Supprimer la variante test ; garder des captures pour « Commence ici » et pour les réponses rapides.
 
 ---
@@ -179,7 +180,8 @@ Statuts et messages WhatsApp┘       accès à vie, pas de remboursement)
           page de succès → espace client portal.chariow.com (e-mail + code)
                                                                      │
                                                                      ▼
-          « Commence ici » → groupe d'entraide WhatsApp → leçons → (Premium : vidéo finale envoyée à Fabrice)
+          « Commence ici » (100 prompts + 4 fiches) → leçons → (Premium : vidéo finale envoyée à Fabrice)
+          Support : e-mail de service client de la boutique, messages privés Facebook / Instagram
 
 À côté : une question avant d'acheter → FAQ de la page Chariow → sinon contact de la boutique
          (e-mail de service client) ou commentaire / message privé Facebook-Instagram → réponse rapide
@@ -201,7 +203,7 @@ Objectif « Ventes » (optimisation sur l'achat) : **pas pendant les 14 jours.**
 
 **Dates décidées par Fabrice :** **J1 = lundi 18 janvier 2027**, **J14 = dimanche 31 janvier 2027**, dernier jour du prix de lancement. Les 14 jours se déroulent donc entièrement au prix de lancement. Si une condition de départ manque le 18 janvier, J1 recule et le lancement est plus court (ou Fabrice lance directement au prix normal) : **on ne repousse pas la date du 31 janvier** une fois annoncée.
 
-**Conditions de départ (sinon on décale J1)** : celles de `05_COMMUNICATION.md` (28 leçons en ligne, 100 prompts et guide des connecteurs rédigés, page publiée, groupe prêt, réponses rapides, pub montée) **+** test complet 2.8 réussi **+** pixel Meta vérifié **+** moyens de paiement notés pour chaque pays ciblé (2.5) **+** délai de retour Premium validé par Fabrice (3 jours ouvrés proposés) **+** durée du groupe WhatsApp confirmée **+** présentation de Fabrice collée **+** adresse e-mail de service client renseignée, aucun numéro affiché **+** compatibilité « pas de remboursement » vérifiée auprès de Chariow (section 0).
+**Conditions de départ (sinon on décale J1)** : celles de `05_COMMUNICATION.md` (28 leçons en ligne, 100 prompts et guide des connecteurs rédigés, page publiée, 4 fiches prêtes, réponses rapides, pub montée) **+** test complet 2.8 réussi **+** pixel Meta vérifié **+** moyens de paiement notés pour chaque pays ciblé (2.5) **+** délai de retour Premium validé par Fabrice (3 jours ouvrés proposés) **+** présentation de Fabrice collée **+** adresse e-mail de service client renseignée, aucun numéro affiché **+** compatibilité « pas de remboursement » vérifiée auprès de Chariow (section 0).
 
 | Jour | Date | Organique (calendrier de `05_COMMUNICATION.md`) | Pub payante | Vente et suivi |
 |---|---|---|---|---|
@@ -307,7 +309,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - **Source :** dans le message de bienvenue, demander « Comment as-tu connu la formation ? » et noter la réponse.
 - **Ventes par pays :** le pays de l'acheteur se lit dans la liste de clients Chariow (champ disponible à vérifier dans le tableau de bord) ; sinon, le demander dans le message de bienvenue.
 - **Premium :** un onglet à part : date de réception de la vidéo, date limite (réception + 3 jours ouvrés, délai proposé à valider par Fabrice), date du retour de Fabrice. Une ligne en retard = on prévient l'élève avant la date limite.
-- **Chaque semaine :** total dépensé, total net, coût par vente, taux visites → achats, part du Premium, questions récurrentes (→ FAQ), retours du groupe.
+- **Chaque semaine :** total dépensé, total net, coût par vente, taux visites → achats, part du Premium, questions récurrentes (→ FAQ), retours reçus par e-mail et messages privés.
 - **Retraits :** gains disponibles sous 72 h maximum [S19] ; noter les frais réels au premier retrait.
 - **Seuil de 10 % :** vers 5 000 $ de chiffre d'affaires cumulé (≈ 3 millions de FCFA), vérifier le passage à 10 % [S2].
 - **Témoignages :** seulement des retours réels d'élèves, avec leur accord écrit, publiés tels quels ; jamais avant d'en avoir.
@@ -330,13 +332,13 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - Description courte : ajout de la méthode sans connecteur (objection n° 1).
 - **Preuve :** nouveau bloc « Testé avant de te le vendre » après l'accroche (test réel du 19/12/2026, avec ses limites).
 - Nouveau bloc **« Qui t'accompagne »**, vide, à remplir par Fabrice avec des faits vrais.
-- FAQ « Comment je reçois la formation ? » : fonctionnement vérifié de l'espace client Chariow et emplacement du lien du groupe.
+- FAQ « Comment je reçois la formation ? » : fonctionnement vérifié de l'espace client Chariow et emplacement du lien du groupe *(groupe supprimé le 23/12/2026 : remplacé par les bonus dans « Commence ici »)*.
 - **Décisions de Fabrice appliquées :** date du 31 janvier 2027 (offres, bouton, message WhatsApp 1 et 5, e-mail, J14) ; accès à vie ; pas de remboursement (offres, garanties, sous le bouton, e-mail, nouvelle question FAQ « Puis-je être remboursé ? ») ; nouvelle FAQ « Combien de temps je garde l'accès ? » ; Premium corrigé par Fabrice lui-même, délai à confirmer.
 - Durées : 4 h 27, leçons de 6 à 14 min, module 2 = 41 min.
 - Calendrier : renvoi vers ce document pour le boost.
 
 **Mise à jour du 23/12/2026 (décisions de lancement de Fabrice) :**
-- `05_COMMUNICATION.md` : vraies dates du 18 au 31 janvier 2027 dans le calendrier ; compte à rebours de la page du 25 au 31 janvier ; délai Premium « sous 3 jours ouvrés » marqué *proposé, à valider* (offre, FAQ, e-mail) ; groupe WhatsApp avec [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] (bonus, FAQ accès, e-mail) ; tous les [NUMÉRO WHATSAPP DE FABRICE] remplacés par le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ; nouvelle FAQ « Comment te poser une question avant d'acheter ? » ; message 3 sans « écrivez-moi en privé » ; point d'attention sur la visibilité du numéro dans les groupes WhatsApp ; « Qui t'accompagne » = [PRÉSENTATION DE FABRICE À COLLER].
+- `05_COMMUNICATION.md` : vraies dates du 18 au 31 janvier 2027 dans le calendrier ; compte à rebours de la page du 25 au 31 janvier ; délai Premium « sous 3 jours ouvrés » marqué *proposé, à valider* (offre, FAQ, e-mail) ; groupe WhatsApp (bonus, FAQ accès, e-mail) *[annulé le même jour par Fabrice : pas de groupe, remplacé par 4 fiches pratiques ; retiré partout par le directeur]* ; tous les [NUMÉRO WHATSAPP DE FABRICE] remplacés par le contact de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ; nouvelle FAQ « Comment te poser une question avant d'acheter ? » ; message 3 sans « écrivez-moi en privé » ; point d'attention sur la visibilité du numéro dans les groupes WhatsApp ; « Qui t'accompagne » = [PRÉSENTATION DE FABRICE À COLLER].
 - `03_VIDEO_PROMO.md` : numéro retiré de l'annonce longue, date de fin du prix ajoutée, règle « aucun numéro » ; **script plan par plan, accroches et voix off (03b) inchangés.**
 - `04_VISUELS.md` : checklist « aucun numéro, aucun compte à rebours sur les visuels, photo réelle de Fabrice » ; rappel sur V13.
 
@@ -344,16 +346,16 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 ## 9. Décisions qui restent à Fabrice
 
-*Déjà décidé et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même (20/12/2026) ; J1 = 18/01/2027, groupe sur WhatsApp, pays ciblés et ordre de priorité, aucun numéro affiché, vidéos hébergées sur Chariow, compte à rebours du 25 au 31/01/2027, présentation tirée du blog (23/12/2026).*
+*Déjà décidé et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même (20/12/2026) ; J1 = 18/01/2027, **pas de groupe d'entraide** (remplacé par 4 fiches pratiques, support par e-mail et messages privés), pays ciblés et ordre de priorité, aucun numéro affiché, vidéos hébergées sur Chariow, compte à rebours du 25 au 31/01/2027, présentation tirée du blog (23/12/2026).*
 
 1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
-2. **Durée du groupe WhatsApp** : remplacer [DURÉE DU GROUPE À CONFIRMER PAR FABRICE] (à vie, ou une durée précise) ; qui l'anime ; règles. Et décider avec quel numéro le groupe est créé (dans un groupe, les membres voient le numéro de l'administrateur : numéro dédié si le tien doit rester privé).
+2. *(Supprimé : pas de groupe d'entraide, décision du 23/12/2026.)*
 3. **Présentation** : coller le texte du blog à la place de [PRÉSENTATION DE FABRICE À COLLER], avec une photo réelle.
 4. **Adresse e-mail de service client** de la boutique (remplace [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]).
 5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
 6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.
 7. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
-8. **Voix off :** `promo_voix_off_Fabrice.mp3` lit l'ancien texte de la pub (vérifié par le directeur) : donner ou non l'accord pour générer la nouvelle voix off de 03b avec « Voix Fabrice » (environ 315 crédits ElevenLabs). Même question pour la leçon 0.1 (`lecon_0-1_voix_off_Fabrice.mp3` = ancien texte).
+8. **Voix off :** la v2 (`promo_voix_off_Fabrice_v2.mp3`, 23/12/2026) dit encore « un groupe d'entraide » : voix off et pub v2 à refaire avec la nouvelle phrase de 03b (Fabrice s'en charge). Leçon 0.1 : `lecon_0-1_voix_off_Fabrice.mp3` = ancien texte, à régénérer (coût annoncé avant) ou à dire face caméra.
 
 ---
 

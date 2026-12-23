@@ -20,7 +20,7 @@ Une chose avant de commencer : **tu n'as besoin que d'un seul chemin qui marche.
 
 **Ma règle :** commence par le chemin qui marche chez toi. Garde toujours le chemin C en secours.
 
-**Rappel honnête :** ChatGPT ne fabrique plus de vidéo lui-même (Sora est fermé). Dans les trois chemins, l'IA monte **tes** fichiers : tes vidéos, tes photos, ta voix.
+**Rappel honnête :** ici, on ne génère pas de vidéo (Sora, l'outil vidéo d'OpenAI, est d'ailleurs fermé). Dans les trois chemins, l'IA monte **tes** fichiers : tes vidéos, tes photos, ta voix.
 
 ---
 
@@ -168,14 +168,14 @@ Après, dis-moi dans quel dossier le brouillon a été enregistré.
 | Ce que tu vois | La cause probable | Ce que tu fais |
 |---|---|---|
 | Le projet apparaît avec **0 s** et ne s'ouvre pas | **L'adaptation a été oubliée** : c'est la sortie brute du connecteur | Ferme CapCut. Dépose le brouillon avec le script d'adaptation, **sous un nouveau nom**. |
-| 0 s alors que tu as bien utilisé le script, juste après une mise à jour de CapCut | Le nouveau CapCut a peut-être changé de format | Ne fais pas de vrai projet. Regarde si ce guide a été mis à jour, et signale-le dans le groupe d'entraide. Utilise le chemin C en attendant. |
+| 0 s alors que tu as bien utilisé le script, juste après une mise à jour de CapCut | Le nouveau CapCut a peut-être changé de format | Ne fais pas de vrai projet. Regarde si ce guide a été mis à jour, et signale-le par l'e-mail de service client de la boutique. Utilise le chemin C en attendant. |
 | Le projet n'apparaît pas du tout | Mauvais dossier de brouillons, ou CapCut était ouvert pendant le dépôt | Vérifie le chemin des brouillons (leçon 1.1 et réglages de CapCut). Ferme CapCut, redépose, puis rouvre CapCut. |
 | Le script refuse de déposer | Un projet porte déjà ce nom : le script te protège | Choisis un nouveau nom (`-v2`, `-v3`…). |
 | Le projet s'ouvre mais des médias manquent | Le dossier des médias du brouillon a été déplacé ou supprimé, ou les noms de fichiers ont des accents ou des espaces | Remets le dossier à sa place, ou renomme tes fichiers (tirets, sans accents) et refais le brouillon. |
 | Claude ne voit pas les 11 outils | Claude n'a pas été redémarré, ou le bloc de configuration est faux | Ferme complètement Claude et rouvre-le. Vérifie le bloc de configuration. |
 | Claude te donne un lien « draft_url » | Comportement normal du connecteur | Ne l'ouvre pas. Le brouillon est sur ton ordinateur. |
 | Ton ancien projet a disparu | `save_draft` a été lancé sans `auto_deploy: false`, avec le nom d'un projet existant | C'est pour ça que la règle 2 existe. Regarde ta sauvegarde. À partir de maintenant, `auto_deploy: false` à chaque fois. |
-| Rien ne marche après tout ça | Version de CapCut, système ou installation différente | Pas grave du tout : passe au chemin C. Poste ton message d'erreur dans le groupe d'entraide. |
+| Rien ne marche après tout ça | Version de CapCut, système ou installation différente | Pas grave du tout : passe au chemin C. Envoie ton message d'erreur par l'e-mail de service client de la boutique ou en message privé Facebook / Instagram. |
 
 ### 3.9 Ce qui a été testé, et ce qui ne l'a pas été
 
@@ -201,7 +201,7 @@ Après, dis-moi dans quel dossier le brouillon a été enregistré.
 
 **Pour qui :** tout le monde. Sur ordinateur ou sur téléphone, avec n'importe quelle IA, même en version gratuite.
 
-**Le principe :** l'IA réfléchit, tes mains exécutent. Tu donnes ton script et la liste de tes fichiers. L'IA te rend une recette numérotée, et tu la suis dans CapCut. Ça prend environ 10 minutes de plus, sans aucune installation.
+**Le principe :** l'IA réfléchit, tes mains exécutent. Tu donnes ton script et la liste de tes fichiers. L'IA te rend une recette numérotée, et tu la suis dans CapCut. Ça te demande un peu plus de clics, mais aucune installation.
 
 ```
 Tu es mon monteur vidéo. Je monte dans CapCut sur [ordinateur / téléphone], je suis débutant.

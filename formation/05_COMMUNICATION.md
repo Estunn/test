@@ -8,7 +8,7 @@ Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4
 > - **Prix :** Essentiel **15 000 FCFA** (prix de lancement, ≈ 23 €) au lieu de 25 000 FCFA ; Premium **30 000 FCFA** (≈ 46 €) au lieu de 50 000 FCFA. Rien d'autre.
 > - **Pas de fausse urgence :** pas de « places limitées », pas de « dernière chance » inventée, pas de compte à rebours inventé. Fabrice a fixé une vraie date de fin du prix de lancement : **31 janvier 2027 inclus** ; à partir du 1er février 2027, la formation est vendue au prix normal (25 000 / 50 000 FCFA). Cette date est la seule « échéance » qu'on cite, et elle doit être tenue. **Seul compte à rebours autorisé :** celui de la page Chariow, affiché **du 25 au 31 janvier 2027**, réglé sur la vraie fin (31/01/2027 à 23 h 59), retiré le 1er février (décision de Fabrice).
 > - **Conditions décidées par Fabrice (20/12/2026) :** **pas de remboursement** (écrit clairement avant l'achat) ; **accès à vie** à la formation et à ses mises à jour ; Premium : **Fabrice corrige lui-même** chaque vidéo.
-> - **Décisions de lancement de Fabrice (appliquées le 23/12/2026) :** lancement **du lundi 18 au dimanche 31 janvier 2027** ; correction Premium **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) ; groupe d'entraide sur **WhatsApp**, durée : **[DURÉE DU GROUPE À CONFIRMER PAR FABRICE]** (rien d'autre n'est promis) ; vidéos hébergées sur Chariow (produit « Cours ») ; **aucun numéro de téléphone affiché nulle part** : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
+> - **Décisions de lancement de Fabrice (appliquées le 23/12/2026) :** lancement **du lundi 18 au dimanche 31 janvier 2027** ; correction Premium **sous 3 jours ouvrés après l'envoi de la vidéo** (*proposé, à valider par Fabrice*) ; **pas de groupe d'entraide** (décision de Fabrice du 23/12/2026, ni WhatsApp ni autre) : le bonus correspondant est remplacé par **4 fiches pratiques** (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export), et l'aide passe par l'e-mail de service client de la boutique et les messages privés Facebook / Instagram ; vidéos hébergées sur Chariow (produit « Cours ») ; **aucun numéro de téléphone affiché nulle part** : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
 > - **Pas de faux témoignages, pas de faux chiffres :** aucun avis d'élève, aucun nombre d'élèves, de vues ou de ventes, aucun « montage en X minutes ». Les seuls faits mis en avant sont ceux de la formation et du test réel du 19/12/2026.
 > - **Honnêteté sur la connexion :** un ordinateur (Windows ou Mac) est nécessaire pour connecter l'IA à CapCut. Chemin A (app CapCut dans ChatGPT) : officiel, mais pas disponible dans tous les pays. Chemin B (Claude + connecteur MCP CapCut) : **communautaire, non officiel, dépend de la version de CapCut**, il faut toujours vérifier que le brouillon s'ouvre. Chemin C (sans connecteur, l'IA te dicte la recette de montage) : marche partout.
 > - **Fonctions CapCut :** on ne dit jamais qu'une fonction précise est gratuite. On dit : « certaines sont gratuites, d'autres Pro, la liste change ; la formation te donne toujours un plan B gratuit ».
@@ -93,10 +93,12 @@ Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé
 
 ### Tes bonus (inclus dès l'offre Essentiel)
 - **100 prompts pour monter avec l'IA dans CapCut** : scripts parlés, plans de montage, prompts de montage à envoyer à ChatGPT ou Claude, analyse de vidéos de référence, demandes de corrections, sous-titres, textes à l'écran, musique, textes de publication, réponses aux commentaires.
-- **Guide d'installation des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP) + **script d'adaptation pour CapCut 10** (il dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent.
-- **Fiche « Couronne ou pas ? »** : les fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli, car la liste change).
-- **Modèle de plan de montage** (Google Sheets) + **checklist d'export** par plateforme.
-- **Groupe d'entraide WhatsApp** ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE]), notamment pour t'aider à l'installation.
+- **4 fiches pratiques :**
+  1. **Guide des connecteurs** (ChatGPT + CapCut, Claude + connecteur MCP) + **script d'adaptation pour CapCut 10** (il dépose les brouillons sans jamais écraser un projet existant), mis à jour quand les outils changent ;
+  2. **Fiche « Couronne ou pas ? »** : les fonctions IA de CapCut et leur alternative gratuite (à revérifier dans ton appli, car la liste change) ;
+  3. **Modèle de plan de montage**, avec un exemple rempli ;
+  4. **Checklist d'export** par plateforme.
+- **Une question ?** Écris-moi par l'e-mail de service client de la boutique ([E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]) ou en message privé sur Facebook ou Instagram.
 
 ### Ce qu'il te faut
 - **Un ordinateur Windows ou Mac** pour la connexion IA ↔ CapCut (le téléphone sert pour filmer et pour certaines retouches).
@@ -107,7 +109,7 @@ Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé
 
 ### Les offres
 **Essentiel : 15 000 FCFA** (prix de lancement, au lieu de 25 000 FCFA · ≈ 23 €)
-Les 28 leçons (modules 0 à 9) + les 100 prompts pour monter avec l'IA dans CapCut + le guide des connecteurs + les fiches + le groupe d'entraide.
+Les 28 leçons (modules 0 à 9) + les 100 prompts pour monter avec l'IA dans CapCut + les 4 fiches pratiques (guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export).
 
 **Premium : 30 000 FCFA** (prix de lancement, au lieu de 50 000 FCFA · ≈ 46 €)
 Tout l'Essentiel + **la correction personnalisée de ta vidéo du projet final**, par Fabrice, avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication.]*
@@ -122,7 +124,7 @@ Paiement sécurisé sur Chariow, par **Mobile Money ou carte bancaire** (les moy
 - **Une solution pour chaque situation de connexion :** si l'app officielle n'est pas disponible dans ton pays et si le connecteur ne marche pas avec ta version de CapCut, le chemin C (l'IA te dicte la recette de montage) marche partout.
 - **Un plan B gratuit** pour chaque fonction de CapCut qui peut porter la couronne.
 - **Un guide des connecteurs mis à jour** quand les outils changent.
-- **De l'aide dans le groupe d'entraide**, notamment pour l'installation.
+- **Une réponse à tes questions** par l'e-mail de service client de la boutique ou en message privé Facebook / Instagram, notamment pour l'installation.
 - **De la transparence :** je te dis ce qui est officiel, ce qui ne l'est pas, et ce que j'ai vraiment testé.
 
 **Ce que je ne peux pas te garantir (et personne ne le peut honnêtement) :** que l'app CapCut dans ChatGPT arrive dans ton pays à une date précise, qu'un connecteur communautaire marche avec toutes les futures versions de CapCut, ni un nombre de vues ou de ventes.
@@ -157,7 +159,7 @@ Pour connecter l'IA à CapCut, il faut un ordinateur Windows ou Mac. Sans ordina
 Les deux sont pris en charge pour CapCut et pour les IA. Le test du connecteur Claude présenté plus haut a été fait sur Windows ; le guide des connecteurs indique ce qui est vérifié pour chaque système.
 
 **Je suis grand débutant. C'est trop technique ?**
-On commence par installer CapCut et faire le tour de l'écran. L'installation du connecteur (chemin B) est la partie la plus technique : elle est montrée pas à pas, et le groupe d'entraide est là si tu bloques. Si c'est trop pour toi, le chemin C ne demande aucune installation.
+On commence par installer CapCut et faire le tour de l'écran. L'installation du connecteur (chemin B) est la partie la plus technique : elle est montrée pas à pas, et si tu bloques, tu m'écris par l'e-mail de service client ou en message privé. Si c'est trop pour toi, le chemin C ne demande aucune installation.
 
 **Dois-je payer CapCut Pro, ChatGPT Plus ou Claude Pro ?**
 Non, ce n'est pas obligatoire. Dans CapCut, certaines fonctions IA sont gratuites, d'autres sont Pro (la couronne), et la liste change souvent : la formation t'apprend à la repérer et te donne **toujours un plan B gratuit**. Certaines fonctions de connexion peuvent demander un abonnement selon l'outil et le pays : on te montre comment le vérifier avant de payer quoi que ce soit.
@@ -169,22 +171,22 @@ Non, ce n'est pas obligatoire. Dans CapCut, certaines fonctions IA sont gratuite
 28 leçons de 6 à 14 minutes, environ 4 h 27 au total. Le parcours est pensé pour être suivi en 7 jours, mais tu avances à ton rythme. Prévois du temps en plus pour les exercices : c'est en les faisant que tu progresses.
 
 **Quelle différence entre Essentiel et Premium ?**
-Les deux donnent accès à toutes les leçons, aux 100 prompts, au guide, aux fiches et au groupe d'entraide. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication ; format du retour et nombre d'allers-retours : à préciser par Fabrice.]*
+Les deux donnent accès à toutes les leçons, aux 100 prompts et aux 4 fiches pratiques. Le Premium ajoute la **correction personnalisée de ta vidéo finale**, faite **par Fabrice lui-même** (pas par un assistant ni par une IA), avec un retour plan par plan, **sous 3 jours ouvrés après l'envoi de ta vidéo**. *[Délai proposé, à valider par Fabrice avant publication ; format du retour et nombre d'allers-retours : à préciser par Fabrice.]*
 
 **Puis-je être remboursé ?**
 Non. La formation est un produit numérique, accessible dès que ton paiement est confirmé : il n'y a pas de remboursement. C'est pour ça que tout est écrit sur cette page avant l'achat, y compris les limites (ordinateur nécessaire, chemins de connexion selon ton pays et ta version de CapCut). Un doute ? Écris-moi avant de payer, par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Et si tu as payé mais n'arrives pas à accéder à la formation, écris-moi à la même adresse : je règle ton accès.
 
 **Combien de temps je garde l'accès ?**
-À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent). Le groupe d'entraide WhatsApp : [DURÉE DU GROUPE À CONFIRMER PAR FABRICE].
+À vie, mises à jour comprises (par exemple le guide des connecteurs quand les outils changent).
 
 **Comment je reçois la formation après le paiement ?**
-Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Le lien du groupe d'entraide WhatsApp est dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Tu peux aussi consulter la page d'aide de la boutique (paiement et accès) et le support Chariow (chat ou e-mail).
+Tu paies sur la page Chariow (Mobile Money ou carte). Dès que le paiement est confirmé, la formation est dans ton **espace client Chariow** : va sur **portal.chariow.com**, entre l'adresse e-mail utilisée pour payer, et tu reçois un code de connexion par e-mail (pas de mot de passe à retenir). Pense à regarder dans les spams si le code n'arrive pas en 2 minutes. Les 100 prompts et les 4 fiches pratiques sont dans la section « Commence ici », tout en haut du cours. Un souci d'accès ? Écris-moi par le contact de la boutique : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Tu peux aussi consulter la page d'aide de la boutique (paiement et accès) et le support Chariow (chat ou e-mail).
 
 **Comment te poser une question avant d'acheter ?**
-Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sinon, écris-moi par le contact de la boutique Chariow : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]. Je réponds à tout le monde.
+Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sinon, écris-moi par le contact de la boutique Chariow : [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE], ou en message privé sur ma page Facebook ou mon compte Instagram. Je réponds à tout le monde.
 
 **Et si CapCut fait une mise à jour et que le connecteur ne marche plus ?**
-Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux poser ta question dans le groupe d'entraide.
+Ça peut arriver : c'est un outil communautaire. Dans ce cas, tu passes au chemin C le temps que le connecteur soit corrigé, le guide des connecteurs est mis à jour, et tu peux me poser ta question par l'e-mail de service client.
 
 ### Appel à l'action (bouton et texte au-dessus)
 **Texte :** Tes vidéos méritent mieux que de dormir dans ton téléphone. Laisse l'IA préparer le montage, et garde la touche finale.
@@ -202,7 +204,7 @@ Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sin
 - les 28 leçons sont en ligne sur Chariow ;
 - le bonus **« 100 prompts pour monter avec l'IA dans CapCut »** et le **guide des connecteurs** sont rédigés (ils sont promis partout) ;
 - la page Chariow est publiée, le paiement Mobile Money et carte est testé ;
-- le groupe d'entraide WhatsApp existe et son lien est prêt (et sa durée est confirmée par Fabrice) ;
+- les 4 fiches pratiques sont prêtes à télécharger dans « Commence ici » (guide des connecteurs sans aucun [À FINALISER]) ;
 - l'adresse e-mail de service client est renseignée dans la boutique Chariow (aucun numéro de téléphone) ;
 - les réponses rapides sont prêtes (lien Chariow, résumé du programme, phrase « ordinateur nécessaire pour la connexion IA ↔ CapCut ») ;
 - la pub est montée (accroches A, B, C, D).
@@ -241,7 +243,7 @@ Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sin
 > Nouvelle formation 🎬
 > **Monte tes vidéos avec l'IA dans CapCut**
 > Tu donnes ton script et tes vidéos à l'IA, elle prépare le montage dans CapCut, tu retouches, tu publies.
-> 28 leçons en français · 100 prompts · groupe d'entraide
+> 28 leçons en français · 100 prompts · 4 fiches pratiques
 > Prix de lancement : **15 000 FCFA** au lieu de 25 000, jusqu'au 31 janvier 2027
 > Ordinateur nécessaire pour la connexion IA ↔ CapCut.
 > 👉 [LIEN CHARIOW]
@@ -257,7 +259,7 @@ Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sin
 > Beaucoup d'entre nous filment leurs produits, mais le montage bloque. J'ai préparé une formation pour ça : **« Monte tes vidéos avec l'IA dans CapCut »**.
 > Le principe : tu connectes une IA (ChatGPT ou Claude) à CapCut sur ton ordinateur, tu lui donnes ton script, tes vidéos et ta consigne, elle prépare le montage, et toi tu retouches et tu publies.
 > Je suis honnête sur les limites : il faut un ordinateur, l'app officielle n'est pas disponible dans tous les pays, et le connecteur pour Claude n'est pas officiel. C'est pour ça qu'il y a aussi une méthode sans connecteur, qui marche partout.
-> 28 leçons, 100 prompts, un groupe d'entraide. **15 000 FCFA** (prix de lancement, au lieu de 25 000), Mobile Money ou carte.
+> 28 leçons, 100 prompts, 4 fiches pratiques. **15 000 FCFA** (prix de lancement, au lieu de 25 000), Mobile Money ou carte.
 > Le programme complet et les réponses aux questions fréquentes : [LIEN CHARIOW]
 > Une autre question ? Le contact de la boutique est sur la page, je réponds à tout le monde.
 
@@ -310,9 +312,7 @@ Regarde d'abord cette foire aux questions : la plupart des réponses y sont. Sin
 > **Ce que tu reçois :**
 > - 28 leçons vidéo en français (10 modules, environ 4 h 27), accès à vie
 > - 100 prompts pour monter avec l'IA dans CapCut
-> - le guide d'installation des connecteurs, mis à jour quand les outils changent
-> - la fiche « Couronne ou pas ? », le modèle de plan de montage et la checklist d'export
-> - le groupe d'entraide WhatsApp ([DURÉE DU GROUPE À CONFIRMER PAR FABRICE])
+> - 4 fiches pratiques : le guide des connecteurs (mis à jour quand les outils changent), la fiche « Couronne ou pas ? », le modèle de plan de montage et la checklist d'export
 >
 > **Prix de lancement :**
 > - **Essentiel : 15 000 FCFA** au lieu de 25 000

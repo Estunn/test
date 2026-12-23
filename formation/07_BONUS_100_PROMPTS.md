@@ -28,7 +28,7 @@ Garde tout le reste identique.
 - **L'IA peut se tromper.** Elle peut mal compter les secondes, inventer un nom de bouton, oublier un plan ou écrire un mauvais prix. **Ouvre toujours le projet dans CapCut et regarde la vidéo en entier** avant de publier. Vérifie surtout les prix, les numéros et les noms.
 - **Gratuit ou Pro ?** Dans CapCut, certaines fonctions sont gratuites, d'autres sont réservées à CapCut Pro, et la liste change. Personne (ni l'IA, ni moi) ne peut te garantir qu'une fonction est gratuite chez toi. **Regarde s'il y a la couronne ou le badge « Pro »**. Si oui, prends le plan B gratuit.
 - **Le chemin B n'est pas officiel.** Le connecteur VectCutAPI est un outil communautaire, pas un produit de CapCut. Il dépend de ta version de CapCut (avec CapCut 10, il faut le script d'adaptation fourni avec la formation). Règles : CapCut fermé pendant le dépôt, `save_draft` avec `auto_deploy: false`, un nom de projet tout neuf à chaque fois, et ne clique jamais sur un lien « draft_url ». S'il ne marche pas chez toi, le chemin C marche partout.
-- **L'IA monte, elle n'invente pas.** ChatGPT ne génère plus de vidéo (Sora est fermé). Tes vidéos, ce sont tes vrais produits, ton vrai visage, tes vrais clients. Ne fais jamais croire à un faux produit.
+- **L'IA monte, elle n'invente pas.** Sora, l'outil vidéo d'OpenAI, est fermé, et ce n'est de toute façon pas le sujet ici. Tes vidéos, ce sont tes vrais produits, ton vrai visage, tes vrais clients. Ne fais jamais croire à un faux produit.
 - **Tes données.** N'envoie pas en ligne de vidéos privées ni de personnes qui n'ont pas donné leur accord.
 
 ---
@@ -789,7 +789,7 @@ Le son de ma vidéo n'est pas bon. Voici ce que j'entends : [EXEMPLE : un souffl
 J'ai filmé avec [TÉLÉPHONE] dans [LIEU].
 1. Explique-moi la cause probable de chaque problème, en une ligne.
 2. Dis-moi ce que je peux corriger dans CapCut (réduction de bruit, voix plus claire : préviens-moi que ça peut porter la couronne).
-3. Donne-moi 5 astuces gratuites pour mieux enregistrer la prochaine fois (sans acheter de matériel, puis avec un micro à moins de 10 000 FCFA).
+3. Donne-moi 5 astuces gratuites pour mieux enregistrer la prochaine fois (sans acheter de matériel, puis avec un petit micro dans mon budget : [TON BUDGET, EXEMPLE : 10 000 FCFA]).
 ```
 
 ### 62. Nettoyer la voix, la recette

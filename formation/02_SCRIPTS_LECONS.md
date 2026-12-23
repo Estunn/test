@@ -116,7 +116,7 @@ Quatre : le connecteur pour Claude est un outil communautaire. Ça veut dire qu'
 
 🎥 **Texte :**
 
-Comment suivre cette formation ? Une leçon, un exercice, tout de suite. Garde ta vidéo fil rouge, elle va s'améliorer à chaque module. Et si ton écran ne ressemble pas exactement au mien, pas de panique : les noms des boutons peuvent varier. Cherche l'action, pas le mot exact. Et si tu bloques, le groupe d'entraide est là.
+Comment suivre cette formation ? Une leçon, un exercice, tout de suite. Garde ta vidéo fil rouge, elle va s'améliorer à chaque module. Et si ton écran ne ressemble pas exactement au mien, pas de panique : les noms des boutons peuvent varier. Cherche l'action, pas le mot exact. Et si tu bloques, écris-moi : par l'e-mail du service client de la boutique, ou en message privé sur Facebook ou Instagram.
 
 **🎯 Exercice :** recopie les 7 étapes sur une feuille et colle-la à côté de ton écran. Ouvre l'assistant de ton choix et envoie-lui ce message, pour qu'il te connaisse :
 
@@ -393,7 +393,7 @@ Le chemin B, c'est celui qui donne l'effet « waouh » : tu parles à Claude, et
 
 Le connecteur que je te montre s'appelle VectCutAPI. Je l'ai testé moi-même, sur mon ordinateur, avec CapCut version dix. Et je vais te dire ce qui marche, mais aussi ce qui ne marche pas tout seul.
 
-Les règles d'abord. Ce connecteur n'est pas officiel : il a été créé par un développeur de la communauté, pas par CapCut. Il est gratuit, et son code est public. Il ne demande ni compte, ni clé, ni carte bancaire. Mais il dépend de ta version de CapCut. Et à la fin, il faut toujours vérifier que le brouillon s'ouvre. Si à un moment ça bloque, pas de panique : le chemin C marche toujours, et le groupe d'entraide est là pour t'aider.
+Les règles d'abord. Ce connecteur n'est pas officiel : il a été créé par un développeur de la communauté, pas par CapCut. Il est gratuit, et son code est public. Il ne demande ni compte, ni clé, ni carte bancaire. Mais il dépend de ta version de CapCut. Et à la fin, il faut toujours vérifier que le brouillon s'ouvre. Si à un moment ça bloque, pas de panique : le chemin C marche toujours, et tu peux m'écrire par l'e-mail du service client ou en message privé.
 
 Règle de sécurité : un connecteur, c'est un programme qui tourne sur ton ordinateur. Installe uniquement celui que je te montre, depuis sa vraie page, et jamais un fichier reçu par message. Attention : sur internet, il existe beaucoup de copies avec des noms qui se ressemblent. Vérifie bien l'adresse.
 
@@ -510,9 +510,9 @@ Quatre : Claude ne voit pas le connecteur. Ferme complètement Claude et rouvre-
 
 🎥 **Texte :**
 
-Et si après tout ça, ça ne marche toujours pas chez toi ? Ce n'est pas grave du tout. Le chemin C t'attend dans la leçon suivante, et tu pourras suivre toute la formation avec. Poste aussi ton message d'erreur dans le groupe d'entraide.
+Et si après tout ça, ça ne marche toujours pas chez toi ? Ce n'est pas grave du tout. Le chemin C t'attend dans la leçon suivante, et tu pourras suivre toute la formation avec. Tu peux aussi m'envoyer ton message d'erreur par l'e-mail du service client.
 
-**🎯 Exercice :** installe Claude pour ordinateur (ou Claude Code) et le connecteur VectCutAPI en suivant le guide. Fais le test « TEST-connexion » : brouillon enregistré avec auto_deploy: false, puis déposé avec le script d'adaptation, CapCut fermé. Fais une capture d'écran du projet ouvert dans CapCut et partage-la dans le groupe d'entraide.
+**🎯 Exercice :** installe Claude pour ordinateur (ou Claude Code) et le connecteur VectCutAPI en suivant le guide. Fais le test « TEST-connexion » : brouillon enregistré avec auto_deploy: false, puis déposé avec le script d'adaptation, CapCut fermé. Fais une capture d'écran du projet ouvert dans CapCut et garde-la : c'est ta preuve que la connexion marche.
 
 ---
 
@@ -935,7 +935,7 @@ Astuce : sur ordinateur, les sous-titres s'affichent souvent en liste dans le pa
 ```
 Voici les sous-titres automatiques de ma vidéo : [COLLER]
 Corrige uniquement l'orthographe, les accents et la ponctuation, sans changer les mots que j'ai dits.
-Écris exactement ainsi ces noms : [EXEMPLE : Treichville, bissap, 07 00 00 00 00]
+Écris exactement ainsi ces noms : [EXEMPLE : Treichville, bissap, TON NUMÉRO DE BOUTIQUE]
 Liste ensuite toutes les corrections, pour que je les reporte dans CapCut.
 ```
 
@@ -1230,7 +1230,7 @@ Prix : 15 000 FCFA au lieu de 25 000, prix de lancement
 Cible : commerçants et créateurs d'Afrique francophone qui filment au téléphone mais bloquent au montage
 Action finale : cliquer sur le bouton
 Message central : l'IA, connectée à CapCut, monte TES propres vidéos ; tu ouvres le projet dans CapCut, tu retouches, tu publies.
-Contenu : 28 leçons, 100 prompts pour monter avec l'IA dans CapCut, un groupe d'entraide.
+Contenu : 28 leçons, 100 prompts pour monter avec l'IA dans CapCut, 4 fiches pratiques.
 J'ai 6 images dans cet ordre : 1. femme découragée devant son téléphone, 2. elle se filme dans sa boutique, 3. déclic devant l'ordinateur, 4. elle monte sur son téléphone, 5. elle est heureuse du résultat, 6. elle invite à la rejoindre.
 Le texte suit ces images dans l'ordre. 100 mots maximum, phrases courtes, tutoiement, aucune promesse de gain chiffré, aucune fausse urgence.
 ```
@@ -1357,7 +1357,7 @@ Idée de pro : fais trois versions avec trois accroches différentes. Demande si
 
 ✍️ *Afficher : 1 pub → 3 accroches → on garde la gagnante*
 
-**🎯 Exercice :** termine ta pub, passe la checklist, exporte, et crée au moins une 2e version avec une autre accroche. Poste-la dans le groupe d'entraide.
+**🎯 Exercice :** termine ta pub, passe la checklist, exporte, et crée au moins une 2e version avec une autre accroche. Compare les deux avant de publier.
 
 ---
 
@@ -1491,15 +1491,15 @@ Un live d'une heure, c'est cinq à dix vidéos courtes, deux semaines de contenu
 
 🎥 **Texte :**
 
-Poste ta vidéo dans le groupe d'entraide. Et si tu as l'offre Premium, envoie-la-moi pour ta correction personnalisée, plan par plan.
+Publie ta vidéo. Et si tu as l'offre Premium, envoie-la-moi pour ta correction personnalisée, plan par plan.
 
-N'oublie pas ton bonus : les cent prompts pour monter avec l'IA dans CapCut, et le guide d'installation des connecteurs, que je mets à jour quand les outils changent.
+N'oublie pas tes bonus : les cent prompts pour monter avec l'IA dans CapCut, et les quatre fiches pratiques, dont le guide des connecteurs, que je mets à jour quand les outils changent.
 
 Regarde le chemin parcouru. Tu sais connecter l'IA à CapCut. Tu sais lui écrire un script et un prompt de montage. Tu sais lui envoyer tes vidéos, ouvrir son travail dans CapCut, et le finir comme un pro.
 
 La première vidéo t'a pris du temps. La dixième ira beaucoup plus vite. Merci de m'avoir fait confiance. J'ai hâte de voir tes vidéos. À très vite !
 
-**🎯 Exercice final :** réalise ton projet final avec les 7 étapes. Publie-le, puis partage dans le groupe d'entraide le lien, le chemin utilisé (A, B ou C), ton temps total et tes résultats à 48 heures.
+**🎯 Exercice final :** réalise ton projet final avec les 7 étapes. Publie-le, puis note le lien, le chemin utilisé (A, B ou C), ton temps total et tes résultats à 48 heures.
 
 ---
 

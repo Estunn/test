@@ -4,7 +4,7 @@ Créer des vidéos avec l'IA, tout le monde en parle. Ici, l'IA monte tes vidéo
 
 Sur ton ordinateur, tu connectes ChatGPT ou Claude à CapCut. Tu envoies ton script, tes vidéos brutes, ta consigne. L'IA analyse et monte. Tu ouvres le projet dans CapCut, tu retouches, tu publies.
 
-Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et un groupe d'entraide.
+Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et quatre fiches pratiques.
 
 Prix de lancement : quinze mille francs, au lieu de vingt-cinq mille.
 

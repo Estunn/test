@@ -178,3 +178,32 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - **Inchangés :** script plan par plan, accroches, texte de voix off (03b). Rien à refaire pour le monteur.
 - **Restent à Fabrice :** valider le délai Premium, la durée du groupe et son numéro, la présentation et la photo, l'e-mail de service client, le budget et la répartition 60 / 40, les moyens de paiement des 4 pays non confirmés, les codes promo.
 - **Destinataire :** directeur général.
+
+### [23/12/2026] Agent : directeur général (relecture pub v2, 100 prompts, ressources, décisions de lancement)
+- **Livré :** `formation/RAPPORT_DIRECTEUR.md` (remplace celui du 20/12) : un verdict par livrable, les corrections, les bloquants et la liste finale de ce que Fabrice doit fournir ou valider.
+- **Décision de Fabrice appliquée ce jour : pas de groupe d'entraide** (ni WhatsApp ni autre).
+  - Le groupe est retiré de 01, 02, 03, 03b, 05, 06 et `ressources/GUIDE_CONNECTEURS.md`. Il était déjà absent de 04, de 07 et des 3 autres ressources.
+  - L'offre propose maintenant « 4 fiches pratiques » : guide des connecteurs, fiche couronne, modèle de plan de montage, checklist d'export.
+  - Le support passe par l'e-mail de service client de la boutique et les messages privés Facebook / Instagram.
+  - 03b et 03 disent exactement : « Vingt-huit leçons, cent prompts pour monter avec l'IA dans CapCut, et quatre fiches pratiques. »
+  - *Les fiches plus haut (marketing du 23/12 : « groupe sur WhatsApp », « Inchangés : voix off 03b ») sont donc dépassées sur ce point.*
+- **Pub v2 contrôlée (JSON) : ❌ à refaire, Fabrice s'en charge.**
+  - Ce qui est conforme : texte identique à l'ancien 03b, écran prix juste, 36,5 s, aucun numéro.
+  - Ce qui ne va pas : elle dit « un groupe d'entraide ». L'écran final n'a pas la mention d'honnêteté (« Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse ») ni l'étiquette « PRIX DE LANCEMENT ».
+  - Nouvelle voix : environ 300 crédits ElevenLabs.
+- **Autres corrections :**
+  - 07 et guide : phrase sur Sora rendue exacte.
+  - 07, prompt 61 : budget micro mis en crochets.
+  - Guide : « environ 10 minutes de plus » retiré.
+  - 02 : faux numéro « 07 00 00 00 00 » remplacé par un crochet.
+- **Validé :**
+  - 07 (100 prompts, règles VectCutAPI respectées, aucun paramètre inventé) ;
+  - fiche couronne, modèle de plan de montage, checklist d'export (statut WhatsApp de 90 s revérifié sur le web) ;
+  - dates 18 au 31/01/2027, 6 pays, aucun numéro, compte à rebours du 25 au 31/01 sur Chariow seulement.
+- **Verdict global : À REPRENDRE.** Il reste : la pub v3 et sa voix ; `deposer_test.py` et les [À FINALISER] (guide, leçons 2.3, 4.3, 8.2) ; les tests add_image / add_audio / add_video_keyframe / add_subtitle ; les vidéos de référence ; le tournage ; `livrable/index.html`.
+- **Renvois :**
+  - **Fabrice** : la voix off et la pub v3.
+  - **Rédacteur, avec Claude Code sur le PC** : le script et les commandes.
+  - **Monteur** : la v3 avec la mention d'honnêteté et « PRIX DE LANCEMENT » sur l'écran final, si Fabrice le lui confie.
+  - **Constructeur de `livrable/`** : la page à reconstruire.
+- **Destinataire :** Fabrice.
