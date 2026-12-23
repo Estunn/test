@@ -39,7 +39,7 @@
 | `ressources/FICHE_COURONNE.md` | ✅ validé | Elle n'affirme jamais qu'une fonction est gratuite. Le prix Pro aux États-Unis (environ 19,99 $) est daté et renvoie à l'application. |
 | `ressources/MODELE_PLAN_DE_MONTAGE.md` | ✅ validé | L'exemple de Lomé est fictif et présenté comme tel. Aucun numéro. |
 | `ressources/CHECKLIST_EXPORT.md` | ✅ validé | Les 90 s du statut WhatsApp sont confirmées. « Vérifie dans l'application » est écrit partout où les règles changent. |
-| `livrable/index.html` | ❌ à refaire | Inchangé depuis le 20/12. C'est l'ancienne version : 27 leçons, groupe WhatsApp / Telegram. Il faut la reconstruire. |
+| `livrable/index.html` | 🔄 reconstruite le 23/12 (28 leçons, 100 prompts, pub v3, sans groupe) : à valider au prochain passage | Inchangé depuis le 20/12. C'est l'ancienne version : 27 leçons, groupe WhatsApp / Telegram. Il faut la reconstruire. |
 
 ---
 
@@ -60,7 +60,7 @@
 - [ ] **Page `livrable/index.html`** à reconstruire.
 
 ## Ce que Fabrice doit fournir ou valider (liste finale)
-1. **Voix off de la pub et pub v3** : à refaire, tu t'en charges. Compte environ 300 crédits (la v2 en a coûté 301). Pour les accroches B, C et D, annonce le coût avant de générer.
+1. **Voix off de la pub et pub v3** : livrées le 23/12 (`promo_voix_off_Fabrice_v3.mp3`, 303 crédits ; `pub_monte_ia_capcut_v3.mp4` avec « quatre fiches pratiques », étiquette PRIX DE LANCEMENT et mention d'honnêteté) : à valider au prochain passage. Compte environ 300 crédits (la v2 en a coûté 301). Pour les accroches B, C et D, annonce le coût avant de générer.
 2. **Leçon 0.1** : la voix off à régénérer avec « Voix Fabrice » (coût annoncé avant), ou bien le texte dit face caméra.
 3. **Adresse e-mail de service client** de la boutique (elle remplace estournedigit@gmail.com), et vérifier que ta page Facebook et ton compte Instagram acceptent les messages privés.
 4. **Présentation du blog et photo réelle** (elles remplacent [PRÉSENTATION DE FABRICE À COLLER]).

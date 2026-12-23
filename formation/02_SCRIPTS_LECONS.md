@@ -1207,7 +1207,7 @@ Avec ce bloc « MON STYLE », chaque vidéo montée par l'IA aura ta signature. 
 # MODULE 8 : ATELIER, L'IA MONTE NOTRE PUB DE A À Z
 
 *Matériel fourni : les 6 images d'Awa (`01_probleme.jpg`, `02_declic.jpg`, `03_tournage.jpg`, `04_montage.jpg`, `05_succes.jpg`, `06_appel_action.jpg`) + la voix off de la publicité + une musique libre de droits. Les élèves suivent avec ces fichiers, puis refont avec leur produit.*
-*[Note de production : la voix off à fournir est celle du texte de `03b_VOIX_OFF_promo.txt`. Le fichier actuel `formation/audio/promo_voix_off_Fabrice.mp3` lit l'ancien texte : ne pas l'utiliser ; nouvelle génération « Voix Fabrice » à faire après accord de Fabrice.]*
+*[Note de production : la voix off de la pub est `formation/audio/promo_voix_off_Fabrice_v3.mp3` (« Voix Fabrice », texte exact de 03b) et la pub montée est `formation/montage/pub_monte_ia_capcut_v3.mp4`. Les anciens fichiers (sans suffixe et v2) sont périmés.]*
 
 ## Leçon 8.1 : Script, plan et prompt de montage de la pub
 **Durée :** 10 min

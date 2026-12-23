@@ -221,3 +221,8 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - Budget pub : Fabrice le fixe lui-même au lancement ; les montants de 06 §5.2 deviennent un exemple de départ.
 - Paiement (06 §2.5) : recherche web du 23/12 → Cameroun (MTN MoMo, Orange Money), Bénin (MTN MoMo, Moov Money), Mali (Orange, Moov, non officiel), Togo (Flooz / T-Money non confirmés chez Chariow : le plus incertain). Retrait des gains : portefeuille Axa Zara → Mobile Money, MTN de préférence (choix de Fabrice) [S34]-[S36].
 - Présentation : bloc « Qui t'accompagne » de 05 écrit depuis la vidéo de Fabrice (formation/presentation/).
+
+### [23/12/2026] Page de consultation reconstruite
+- `livrable/index.html` reconstruite (28 leçons, 100 prompts, 4 fiches, pub v3, présentation de Fabrice, calendrier 18-31/01/2027, sans groupe, aucun numéro). Script de reconstruction : `outils/construire_livrable.py`.
+- Artifact « Formation vidéo IA » mis à jour (version 1798045247-9a5b) avec la pub v3, la voix v3 et la vidéo de présentation ; anciens MP3 retirés.
+- 02 (note de la leçon 8.1) et RAPPORT_DIRECTEUR.md mis à jour : pub v3 et page livrées, à valider par le directeur.
