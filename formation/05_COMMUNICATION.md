@@ -42,8 +42,14 @@ Et si la connexion ne marche pas chez toi ? Tu n'es pas laissé de côté : l'IA
 Le 19 décembre 2026, sur mon ordinateur Windows avec CapCut 10, Claude a créé un projet de test via un connecteur communautaire : 3 clips d'essai, 12 secondes, format vertical, un titre. Le projet s'ouvre dans CapCut avec tout son contenu, **après une étape d'adaptation** que je te montre (sans elle, il ne s'ouvre pas). C'est un test court, pas encore un montage complet : je te le dis tel quel. *[Visuel : capture réelle du projet ouvert dans CapCut, la même que celle du calendrier J3.]*
 
 ### Qui t'accompagne
-[PRÉSENTATION DE FABRICE À COLLER]
-*(Fabrice fournit sa présentation, déjà publiée sur son blog, et une photo réelle. On la colle telle quelle ; on n'ajoute rien, et aucun chiffre qui ne soit pas vérifiable.)*
+Salut, moi c'est **Fabrice**, jeune marketeur passionné de communication digitale.
+
+**Estunn Digit** est née d'un cas pratique : pendant mon cours de gestion des réseaux sociaux, on devait créer une page Facebook, la sécuriser et tout construire de A à Z. Là, j'ai eu le déclic : pourquoi ne pas en faire un vrai projet ? « Estunn », c'est un nom qui vient de mon père ; j'ai ajouté « Digit » pour le digital.
+
+Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je veux construire une vraie communauté autour du marketing et de l'IA. Cette formation, c'est ce que j'ai testé moi-même pour monter mes vidéos plus vite avec l'IA dans CapCut.
+
+*[Vidéo : `estunn_digit_pourquoi_j_ai_cree_la_page.mp4`, 38 s, ou photo réelle de Fabrice.]*
+*(Texte repris fidèlement de la vidéo de présentation de Fabrice, transcrite le 23/12/2026. Orthographe « Estunn Digit » à confirmer par Fabrice. Aucun chiffre ajouté.)*
 
 ### C'est pour toi si…
 - tu es **commerçant(e), créateur ou créatrice, formateur, formatrice ou community manager**, en Afrique francophone ou ailleurs ;

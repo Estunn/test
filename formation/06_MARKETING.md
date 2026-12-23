@@ -21,7 +21,7 @@ Sources internes : `01_PROGRAMME.md` (contenu, prix), `05_COMMUNICATION.md` (pag
 > 10. **Aucun numéro de téléphone affiché nulle part** (annonces, page, visuels, page de remerciement) : les questions passent par la FAQ de la page et par le contact de la boutique Chariow (adresse e-mail de service client).
 > 11. **Vidéos hébergées sur Chariow** (produit « Cours », téléversement direct).
 > 12. **Compte à rebours : oui, du 25 au 31 janvier 2027**, réglé sur la vraie fin (31/01/2027, 23 h 59).
-> 13. **Bloc « Qui t'accompagne » :** la présentation de Fabrice (déjà sur son blog) sera fournie par lui : [PRÉSENTATION DE FABRICE À COLLER], rien d'inventé.
+> 13. **Bloc « Qui t'accompagne » :** texte écrit dans 05 à partir de la vidéo de présentation de Fabrice (23/12/2026), rien d'inventé.
 
 ---
 
@@ -102,7 +102,7 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 *Les noms des menus viennent de l'aide Chariow ; s'ils ont changé, chercher l'équivalent. Chaque étape « à vérifier » doit être confirmée dans le tableau de bord avant le lancement.*
 
 ### 2.1 Boutique
-1. Créer ou ouvrir la boutique [S22] : nom, logo, photo de Fabrice, courte présentation : [PRÉSENTATION DE FABRICE À COLLER] (sa présentation du blog, fournie par lui, même texte que « Qui t'accompagne » de `05_COMMUNICATION.md`).
+1. Créer ou ouvrir la boutique [S22] : nom, logo, photo de Fabrice, courte présentation : la présentation « Qui t'accompagne » de 05 (tirée de sa vidéo de présentation, fournie par lui, même texte que « Qui t'accompagne » de `05_COMMUNICATION.md`).
 1 bis. **Communication > Service client** [S31] : renseigner **uniquement l'adresse e-mail** de service client ; laisser vides les champs téléphone et WhatsApp. Ouvrir ensuite la boutique en navigation privée et vérifier qu'aucun numéro n'apparaît (page produit, page d'aide `/help`, page de paiement, e-mail de confirmation).
 2. Devise d'affichage : **FCFA**. Affichage du prix pour un acheteur en Guinée, en RD Congo ou hors zone franc : à vérifier dans le tableau de bord Chariow.
 3. Paramètres > Paramètres avancés > **Analytics** : identifiant du **pixel Meta** [S16]. Vérifier avec l'extension Chrome « Meta Pixel Helper » que la page produit envoie PageView.
@@ -350,7 +350,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
 2. *(Supprimé : pas de groupe d'entraide, décision du 23/12/2026.)*
-3. **Présentation** : coller le texte du blog à la place de [PRÉSENTATION DE FABRICE À COLLER], avec une photo réelle.
+3. **Présentation** : faite (05, bloc « Qui t'accompagne », depuis sa vidéo) ; reste à confirmer l'orthographe « Estunn Digit » et à fournir une photo ou la vidéo sans filigrane.
 4. **Adresse e-mail de service client** de la boutique (remplace [E-MAIL DE SERVICE CLIENT DE LA BOUTIQUE]).
 5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
 6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.
