@@ -261,3 +261,23 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - Scènes calées sur la voix : téléphone bloqué / vidéos qui dorment / bulles « IA » balayées / « Ici, l'IA monte TES vidéos dans CapCut » / connexion ordi → IA → CapCut (ChatGPT, Claude en texte, aucun logo) / script, rushes, consigne envoyés / timeline analysée puis montée / étapes ouvrir-retoucher-publier / compteurs 28, 100, 4 / carte prix (PRIX DE LANCEMENT, 25 000 barré, 15 000 FCFA) / bouton « EN SAVOIR PLUS » + mention d'honnêteté.
 - Contrôle : 9 images vérifiées, textes lisibles, aucun numéro, aucun groupe.
 - Remarque : pas de musique (à ajouter dans CapCut si souhaité). Destinataire : directeur général.
+
+### [23/12/2026] Monteur vidéo : génériques de toutes les leçons (28/28, 0 crédit)
+- **Livré** dans `formation/montage/lecons/` : intro (4 s) et fin (3 s) des 25 leçons restantes (0.2, 1.1 à 1.3, 2.1, 2.2, 2.4, 3.1, 3.2, 4.1, 4.2, 5.1 à 5.3, 6.1 à 6.3, 7.1, 7.2, 8.1 à 8.3, 9.1 à 9.3), soit 50 nouveaux fichiers. Avec 0.1, 2.3 et 4.3, cela fait **56 fichiers** : `lecon_X-Y_intro.mp4` et `lecon_X-Y_fin.mp4` pour les 28 leçons. Tous les fichiers ont été vérifiés avec ffprobe : 1920×1080, 30 i/s, H.264 et piste AAC muette.
+- **Rendu** : `node outils/motion_lecon/rendu.js --lecon X.Y`. Les titres viennent de `01_PROGRAMME.md`. La fin de la 9.3 affiche « Fin de la formation : à toi de publier ! ».
+- **Contrôle (planches de 6 images regardées)** :
+  - échantillon d'une leçon sur cinq : 0.2, 2.2, 4.1, 6.2 et 8.2 ;
+  - tous les titres longs, de 70 caractères ou plus : 1.1, 2.1, 2.4, 5.3, 6.3, 7.1, 9.1 et 9.3 ;
+  - fins qui annoncent un titre long : 0.2, 5.2, 8.3 et 9.2, ainsi que la fin de la 9.3.
+  - Résultat : les titres passent sur 2 lignes, sans débordement, sans mot coupé et sans chevauchement avec les nœuds IA/CapCut ou la timeline. Les titres de module les plus longs (modules 2, 4 et 5) tiennent aussi sur une ligne.
+- **Corrections** : aucune. Le gabarit n'a pas été modifié et aucune leçon n'a été refaite.
+- **À faire à la main dans CapCut** : placer l'intro au début et la fin à la fin de chaque leçon. Option : ajouter un son « whoosh » libre de droits sur l'intro.
+- **Destinataire :** directeur général.
+
+### [23/12/2026] Monteur vidéo (session principale) : accroches B, C, D en motion design — voix gratuite
+- Décision de Fabrice (23/12) : **ne plus dépenser de crédits ElevenLabs** pour les accroches ; utiliser une voix gratuite.
+- Voix : Piper (logiciel libre, local, sans compte), voix française « Tom » (fr_FR-tom-medium). Testée contre « UPMC » : Tom plus clair (contrôle Whisper). Limite : Piper prononce mal « l'IA » ; le sous-titre et le texte à l'écran l'écrivent correctement. Fichiers : `formation/audio/accroches/`.
+- Vidéos : `formation/montage/pub_motion_v4_accroche_B.mp4` (ciseaux barrés, « Arrête de tout monter toi-même »), `_C.mp4` (robot / tortue, « L'IA peut monter tes vidéos dans CapCut. Toi, tu montes encore à la main ? »), `_D.mp4` (horloge, « 22 h, et tu montes encore ta vidéo du jour ? »). Chaque accroche (~5 s) remplace les 4,45 premières secondes de la pub v4 ; la suite garde « Voix Fabrice ». Durées ~36,3–36,8 s.
+- Outil : `outils/motion_pub/rendre_accroche.js` + mode accroche dans `pub.html`. 0 crédit.
+- Remarque : la voix change entre l'accroche (Tom) et la suite (Fabrice). À tester en A/B contre la v4 ; si une accroche gagne, Fabrice pourra la réenregistrer lui-même au téléphone (gratuit) pour garder une seule voix.
+- Destinataire : directeur général.

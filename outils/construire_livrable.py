@@ -387,12 +387,13 @@ page = f"""<!DOCTYPE html>
 
 <section class="band" id="pub"><div class="wrap">
 <h2>La pub</h2>
-<p class="intro">La publicité verticale à booster, montée à partir des 6 images d'Awa, avec la voix clonée « Voix Fabrice ».</p>
+<p class="intro">La publicité verticale à booster, en motion design (v4) : animations faites par code sur les 6 images d'Awa, avec la voix clonée « Voix Fabrice ». Trois autres débuts (accroches B, C, D) servent à tester ce qui attire le plus.</p>
 <div class="pub">
-<video controls preload="metadata" playsinline src="../formation/montage/pub_monte_ia_capcut_v3.mp4" poster="../formation/images/06_appel_action.jpg"></video>
+<video controls preload="metadata" playsinline src="../formation/montage/pub_motion_v4.mp4" poster="../formation/images/06_appel_action.jpg"></video>
 <div>
-<div class="card"><h3>Vidéo</h3><p><code>formation/montage/pub_monte_ia_capcut_v3.mp4</code> · 1080×1920 · 36 s. Écran final : « PRIX DE LANCEMENT », 15 000 FCFA au lieu de 25 000, et la mention « Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse ».</p></div>
+<div class="card"><h3>Vidéo principale (v4, motion design)</h3><p><code>formation/montage/pub_motion_v4.mp4</code> · 1080×1920 · 36 s. Version simple validée par le directeur : <code>pub_monte_ia_capcut_v3.mp4</code>. Écran final : « PRIX DE LANCEMENT », 15 000 FCFA au lieu de 25 000, et la mention « Ordinateur nécessaire · Connexion selon ton pays et ta version de CapCut · Méthode sans connecteur incluse ».</p></div>
 <div class="card"><h3>Voix off seule</h3><audio controls preload="metadata" src="../formation/audio/promo_voix_off_Fabrice_v3.mp3"></audio><p class="small"><code>formation/audio/promo_voix_off_Fabrice_v3.mp3</code> · « Voix Fabrice » (ElevenLabs) · 34 s</p></div>
+<div class="card"><h3>Accroches à tester (A/B)</h3><p class="small">Début en voix gratuite Piper « Tom », puis la suite avec « Voix Fabrice ».</p><p><b>B</b> · <a href="../formation/montage/pub_motion_v4_accroche_B.mp4">pub_motion_v4_accroche_B.mp4</a></p><p><b>C</b> · <a href="../formation/montage/pub_motion_v4_accroche_C.mp4">pub_motion_v4_accroche_C.mp4</a></p><p><b>D</b> · <a href="../formation/montage/pub_motion_v4_accroche_D.mp4">pub_motion_v4_accroche_D.mp4</a></p></div>
 <div class="card vo"><h3>Texte de la voix off</h3>{voix_html}<p class="small">Source : <code>formation/03b_VOIX_OFF_promo.txt</code></p></div>
 </div></div>
 </div></section>
@@ -446,7 +447,7 @@ page = f"""<!DOCTYPE html>
 <li><span class="ok">✓</span> Décisions vérifiées : prix, dates, 6 pays, aucun numéro, compte à rebours du 25 au 31/01 sur Chariow seulement</li>
 </ul></div>
 <div class="card"><h3>Bloquants avant le lancement</h3><ul class="state">
-<li><span class="ko">!</span> Pub et voix off : nouvelle version livrée le 23/12 par le monteur (section Pub) ; validation du directeur et accroches B à D (coût annoncé avant) à faire</li>
+<li><span class="ok">✓</span> Pub v3 validée par le directeur ; pub v4 en motion design et accroches B, C, D livrées le 23/12 (0 crédit), à valider</li>
 <li><span class="ko">!</span> Script d'adaptation CapCut 10 et commandes exactes : les [À FINALISER] du guide des connecteurs et des leçons 2.3, 4.3 et 8.2 (avec Claude Code sur le PC de Fabrice)</li>
 <li><span class="ko">!</span> Tests restants du chemin B : add_image, add_audio, add_video_keyframe, add_subtitle</li>
 <li><span class="ko">!</span> 1 ou 2 vidéos de référence (leçon 4.2 et atelier)</li>

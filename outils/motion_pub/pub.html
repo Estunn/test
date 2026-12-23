@@ -50,6 +50,14 @@ svg{position:absolute;left:0;top:0;overflow:visible}
 #hand{left:800px;top:1400px;font-size:140px}
 #note{left:90px;right:90px;top:1600px;text-align:center;font-size:34px;line-height:1.35;color:rgba(246,239,228,.8);font-weight:600}
 #prog{left:0;top:0;height:10px;background:var(--o)}
+#hook{inset:0;visibility:hidden}
+#hkt{left:50px;right:50px;top:170px;font-weight:900;text-align:center;line-height:1.05;text-transform:uppercase;font-size:110px;text-shadow:0 8px 34px rgba(0,0,0,.6)}
+#hkt span{display:inline-block;margin:0 .12em}
+#hki{left:0;right:0;top:820px;height:600px;display:flex;align-items:center;justify-content:center;font-size:260px}
+#hkx{left:240px;top:780px;width:600px;height:600px}
+#hkclock{left:240px;top:800px;width:600px;height:600px;border-radius:50%;border:22px solid var(--s);background:rgba(15,27,45,.75)}
+#hkclock i{position:absolute;left:50%;bottom:50%;width:20px;margin-left:-10px;border-radius:10px;background:var(--o);transform-origin:50% 100%}
+
 </style></head><body>
 <div id="bg" class="a">
  <img id="i1" src="../../formation/images/01_probleme.jpg">
@@ -64,6 +72,7 @@ svg{position:absolute;left:0;top:0;overflow:visible}
 <div id="grid" class="a"></div>
 <div id="stage" class="a" style="inset:0"></div>
 <div id="cap" class="a"></div>
+<div id="hook" class="a"><div id="hkt" class="a"></div><div id="hki" class="a"></div><svg id="hkx" class="a" viewBox="0 0 100 100"><path id="x1" d="M15 15 L85 85" stroke="#e5484d" stroke-width="13" stroke-linecap="round"/><path id="x2" d="M85 15 L15 85" stroke="#e5484d" stroke-width="13" stroke-linecap="round"/></svg><div id="hkclock" class="a"><i id="hh" style="height:170px"></i><i id="mm" style="height:240px;background:var(--s);width:14px;margin-left:-7px"></i></div></div>
 <div id="prog" class="a"></div>
 <script>
 let W=[];window.setWords=w=>{W=w};
@@ -190,4 +199,30 @@ function render(t){
   $('prog').style.width=(1080*t/36)+'px';
 }
 window.render=render;
+const BODY0=4.45;
+function renderHook(t){const H=window.HOOK;
+  $('hook').style.visibility='visible';st.style.visibility='hidden';$('panel').style.opacity=.35;$('grid').style.opacity=0;
+  IMG.forEach(([id])=>{$(id).style.opacity=0});const im=$(H.img);im.style.opacity=1;
+  const z=H.kind=='B'?1.04+.14*eo(p(t,0,.6)):H.kind=='C'?1.2+.08*p(t,0,H.dur):1.04+.10*p(t,0,H.dur);
+  im.style.transform=`scale(${z})`;im.style.filter=H.kind=='D'?'brightness(.6) saturate(.8)':'';
+  const e=$('hkt');if(!e._b){e.innerHTML=H.words.map(w=>`<span class="${w[3]||''}">${w[0]}</span>`).join(' ');e._b=1}
+  let seg=0,cs=0;const sg=H.words.map(w=>{const r=seg;if(/[.?!]$/.test(w[0]))seg++;return r});H.words.forEach((w,k)=>{if(w[1]<=t+.02)cs=sg[k]});
+  [...e.children].forEach((sp,k)=>{const q=p(t,H.words[k][1]-.05,H.words[k][1]+.22);sp.style.display=sg[k]==cs?'inline-block':'none';sp.style.opacity=q;sp.style.transform=`translateY(${(1-eo(q))*50}px) scale(${.5+.5*back(q)})`});
+  const fadeOut=1-p(t,H.dur-.25,H.dur);$('hook').style.opacity=fadeOut;
+  $('hki').style.opacity=0;$('hkx').style.opacity=0;$('hkclock').style.opacity=0;
+  if(H.kind=='B'){const q=p(t,.1,.5);$('hki').textContent='✂️';$('hki').style.opacity=q;$('hki').style.transform=`rotate(${Math.sin(t*18)*12}deg) scale(${.6+.4*back(q)})`;
+    $('hkx').style.opacity=1;['x1','x2'].forEach((x,k)=>{const d=$(x);d.style.strokeDasharray=100;d.style.strokeDashoffset=100*(1-eo(p(t,.9+k*.2,1.15+k*.2)))});}
+  if(H.kind=='C'){const q=p(t,0,.4);const ic=t<2.5?'🤖':'🐢';$('hki').textContent=ic;$('hki').style.opacity=q;$('hki').style.transform=`translateY(${Math.sin(t*6)*20}px) scale(${.6+.4*back(q)*(t>2.5?.9+.1*back(p(t,2.5,2.8)):1)})`}
+  if(H.kind=='D'){const q=p(t,0,.4);$('hkclock').style.opacity=q;$('hkclock').style.transform=`scale(${.6+.4*back(q)})`;$('hh').style.transform=`rotate(${300+t*6}deg)`;$('mm').style.transform=`rotate(${t*140}deg)`;}
+  const cur=H.words.filter(w=>w[1]<=t+.02);let g=[];if(cur.length){const i=cur.length-1,gi=Math.floor(i/3)*3;g=H.words.slice(gi,gi+3)}
+  $('cap').innerHTML=g.map(w=>`<span class="${w[1]<=t&&t<w[2]+.15?'on':''}">${w[0]}</span>`).join(' ');$('cap').style.opacity=1;
+  $('prog').style.width=(1080*t/H.total)+'px';
+}
+function renderAll(t){const H=window.HOOK;if(!H)return render(t);
+  if(t<H.dur)return renderHook(t);
+  $('hook').style.visibility='hidden';st.style.visibility='visible';$(H.img).style.filter='';
+  render(t-H.dur+BODY0);$('prog').style.width=(1080*t/H.total)+'px';
+}
+window.renderAll=renderAll;
+
 </script></body></html>
