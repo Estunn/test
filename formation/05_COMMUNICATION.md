@@ -20,7 +20,7 @@ Source de vérité : `01_PROGRAMME.md` (titre, 10 modules, 28 leçons, environ 4
 
 ## 1. Page de vente Chariow
 
-*Textes à copier dans la fiche produit Chariow. Visuel d'en-tête : V13 (bannière héros 16:9, recadrage 4:5 pour mobile), couverture produit : V1 (voir `04_VISUELS.md`). Vidéo de présentation : la pub (`promo_A.mp4`) une fois montée.*
+*Textes à copier dans la fiche produit Chariow. Visuel d'en-tête : V13 (bannière héros 16:9, recadrage 4:5 pour mobile), couverture produit : V1 (voir `04_VISUELS.md`). Vidéo de présentation : la pub v3 (`montage/pub_monte_ia_capcut_v3.mp4`).*
 
 ### Nom du produit (champ « titre »)
 **Monte tes vidéos avec l'IA dans CapCut**
@@ -46,10 +46,10 @@ Salut, moi c'est **Fabrice**, jeune marketeur passionné de communication digita
 
 **Estunn Digit** est née d'un cas pratique : pendant mon cours de gestion des réseaux sociaux, on devait créer une page Facebook, la sécuriser et tout construire de A à Z. Là, j'ai eu le déclic : pourquoi ne pas en faire un vrai projet ? « Estunn », c'est un nom qui vient de mon père ; j'ai ajouté « Digit » pour le digital.
 
-Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je veux construire une vraie communauté autour du marketing et de l'IA. Cette formation, c'est ce que j'ai testé moi-même pour monter mes vidéos plus vite avec l'IA dans CapCut.
+Aujourd'hui, je crée des contenus, je pratique et j'apprends chaque jour. Je veux construire une vraie communauté autour du marketing et de l'IA. Cette formation, je l'ai construite à partir de ce que j'ai testé moi-même : faire monter ses vidéos par l'IA dans CapCut.
 
 *[Vidéo : `estunn_digit_pourquoi_j_ai_cree_la_page.mp4`, 38 s, ou photo réelle de Fabrice.]*
-*(Texte repris fidèlement de la vidéo de présentation de Fabrice, transcrite le 23/12/2026. Aucun chiffre ajouté.)*
+*(Texte repris fidèlement de la vidéo de présentation de Fabrice, transcrite le 23/12/2026, sauf la dernière phrase, ajoutée pour relier la présentation à la formation. Aucun chiffre ajouté.)*
 
 ### C'est pour toi si…
 - tu es **commerçant(e), créateur ou créatrice, formateur, formatrice ou community manager**, en Afrique francophone ou ailleurs ;

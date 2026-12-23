@@ -226,3 +226,13 @@ Chaque agent ajoute sa fiche en bas quand il a fini. Le destinataire relit, renv
 - `livrable/index.html` reconstruite (28 leçons, 100 prompts, 4 fiches, pub v3, présentation de Fabrice, calendrier 18-31/01/2027, sans groupe, aucun numéro). Script de reconstruction : `outils/construire_livrable.py`.
 - Artifact « Formation vidéo IA » mis à jour (version 1798045247-9a5b) avec la pub v3, la voix v3 et la vidéo de présentation ; anciens MP3 retirés.
 - 02 (note de la leçon 8.1) et RAPPORT_DIRECTEUR.md mis à jour : pub v3 et page livrées, à valider par le directeur.
+
+### [23/12/2026] Agent : directeur général (2e passage : pub v3, page de consultation, décisions du jour)
+- **Livré :** `formation/RAPPORT_DIRECTEUR.md` réécrit (verdict par livrable et verdict global).
+- **Pub v3 : ✅ validée** (contrôle du JSON) : 79 mots de sous-titres identiques à 03b jusqu'à « quatre fiches pratiques » ; écran final à 27,78 s avec 15 000 FCFA, 25 000 barré, « PRIX DE LANCEMENT », « CLIQUE SUR « EN SAVOIR PLUS » » et la mention d'honnêteté ; voix v3 « Voix Fabrice » (34 s). La v2 reste interdite de diffusion.
+- **Décisions du 23/12 vérifiées dans 05 et 06 :** délai Premium validé, e-mail estournedigit@gmail.com, budget fixé par Fabrice (5.2 = exemple), paiement par pays avec incertitudes dites, retrait Axa Zara → Mobile Money MTN (revérifié sur l'aide Chariow).
+- **Corrigé :** 05 (vidéo de la page = pub v3 ; dernière phrase de « Qui t'accompagne » rendue honnête) ; 06 (§2.1 retrait MTN, §2.2 pub v3, §8 numéro marqué retiré, §9 décisions restantes remise à jour).
+- **`livrable/index.html` : ⚠️ à régénérer, non modifiée.** Conforme sur 28 leçons, 100 prompts, offre sans groupe, aucun numéro, seul e-mail = estournedigit@gmail.com, Estunn Digit, pub v3. Périmé : « orthographe Estunn Digit à confirmer », « validation du directeur à faire » pour la pub, section « État », dernière phrase de « Qui t'accompagne ».
+- **Verdict global : À REPRENDRE** (script d'adaptation, tests du chemin B, tournage). **Bon pour production :** pub v3, textes de vente 03/03b/05/06, 100 prompts et 3 fiches.
+- **Renvois :** constructeur de `livrable/` → relancer `outils/construire_livrable.py` ; Fabrice → messages WhatsApp 3 et 4, photo réelle, format du retour Premium, retrait test de 1 $ vers MTN.
+- **Destinataire :** Fabrice.

@@ -107,14 +107,14 @@ Pas de « ça vaut 200 000 FCFA », pas de comparaison non vérifiée avec des c
 2. Devise d'affichage : **FCFA**. Affichage du prix pour un acheteur en Guinée, en RD Congo ou hors zone franc : à vérifier dans le tableau de bord Chariow.
 3. Paramètres > Paramètres avancés > **Analytics** : identifiant du **pixel Meta** [S16]. Vérifier avec l'extension Chrome « Meta Pixel Helper » que la page produit envoie PageView.
 4. Paramètres > Notifications > **Telegram** : bot d'alertes de vente [S17].
-5. Moyens de retrait : compte Mobile Money de Fabrice [S19].
+5. Moyens de retrait : compte Mobile Money de Fabrice, **MTN de préférence** (portefeuille Axa Zara → Mobile Money, voir 2.5) [S19] [S36].
 6. Conditions de vente de la boutique (si un champ existe, à vérifier) : « Produit numérique, accès à vie, pas de remboursement. »
 
 ### 2.2 Produit de type « Cours »
 1. Créer un produit, type **Cours** [S8].
 2. **Titre :** Monte tes vidéos avec l'IA dans CapCut
 3. **Textes :** copier la section 1 de `05_COMMUNICATION.md` dans l'ordre : accroche → « Testé avant de te le vendre » → qui t'accompagne → pour qui / pas pour qui → ce que tu sauras faire → 7 étapes → programme → bonus → ce qu'il te faut → offres (avec date, accès à vie, pas de remboursement) → garanties → FAQ.
-4. **Couverture :** visuel V1 ; **vidéo de présentation :** `promo_A.mp4` une fois montée (voir `04_VISUELS.md`).
+4. **Couverture :** visuel V1 ; **vidéo de présentation :** la pub v3 `montage/pub_monte_ia_capcut_v3.mp4` (voir `04_VISUELS.md`).
 
 ### 2.3 Contenu du cours
 - **Chapitres = modules 0 à 9**, **leçons = les 28 leçons** de `01_PROGRAMME.md`, mêmes titres (leçon 2.3 : 14 min).
@@ -328,7 +328,7 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 - Script plan par plan et accroches A-D : validés sans changement → **transmis au monteur**.
 - Statut : « Aucune génération lancée » était faux (`promo_voix_off_Fabrice.mp3` existe). *Correction du directeur (20/12/2026) : ce fichier lit l'ANCIEN texte de la pub, pas celui de 03b ; il faut une nouvelle voix off (≈ 315 crédits ElevenLabs, avec l'accord de Fabrice).*
 - Annonce courte : « Envoyer un message » → « En savoir plus » ; ajout de la méthode sans connecteur et de « Mobile Money ou carte ».
-- Annonce longue : accès dans l'espace client Chariow dès le paiement confirmé ; numéro WhatsApp pour les questions avant achat.
+- Annonce longue : accès dans l'espace client Chariow dès le paiement confirmé ; numéro WhatsApp pour les questions avant achat *(retiré le 23/12/2026 : aucun numéro, contact par e-mail de la boutique)*.
 - Légende TikTok courte : « elle monte TES vidéos » ; mention du bouton en pub.
 - Section 5 (plan de boost) : remplacée par un renvoi vers ce document.
 
@@ -350,16 +350,17 @@ Dans le tableau de suivi : dépense, visites, ventes Essentiel / Premium, coût 
 
 ## 9. Décisions qui restent à Fabrice
 
-*Déjà décidé et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même (20/12/2026) ; J1 = 18/01/2027, **pas de groupe d'entraide** (remplacé par 4 fiches pratiques, support par e-mail et messages privés), pays ciblés et ordre de priorité, aucun numéro affiché, vidéos hébergées sur Chariow, compte à rebours du 25 au 31/01/2027, présentation tirée du blog (23/12/2026).*
+*Déjà décidé et retiré de cette liste : fin du prix de lancement (31/01/2027), pas de remboursement, accès à vie, correction Premium par Fabrice lui-même (20/12/2026) ; J1 = 18/01/2027, **pas de groupe d'entraide** (remplacé par 4 fiches pratiques, support par e-mail et messages privés), pays ciblés et ordre de priorité, aucun numéro affiché, vidéos hébergées sur Chariow, compte à rebours du 25 au 31/01/2027, présentation tirée de sa vidéo de présentation, orthographe « Estunn Digit », **délai Premium « sous 3 jours ouvrés » validé**, **e-mail de service client estournedigit@gmail.com**, **budget pub fixé par Fabrice lui-même au lancement** (5.2 = exemple), **retrait des gains vers MTN Mobile Money de préférence** (2.5), pub v3 et voix v3 livrées (23/12/2026).*
 
-1. **Délai Premium :** valider « sous 3 jours ouvrés après l'envoi de la vidéo » (proposé par le marketing) ou le changer ; format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
+1. **Premium :** format du retour (écrit, vocal, vidéo) et nombre d'allers-retours inclus.
 2. *(Supprimé : pas de groupe d'entraide, décision du 23/12/2026.)*
-3. **Présentation** : faite (05, bloc « Qui t'accompagne », depuis sa vidéo) ; orthographe « Estunn Digit » confirmée ; reste à fournir une photo ou la vidéo sans filigrane.
-4. **Adresse e-mail de service client** de la boutique (remplace estournedigit@gmail.com).
-5. **Budget pub :** confirmer 21 000 FCFA en semaine 1 et le plafond de 56 000 FCFA sur 14 jours (ou un autre), et la répartition 60 / 40 entre les deux zones (5.2).
-6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé.
+3. **Présentation** : reste à fournir une photo réelle ou la vidéo sans filigrane HeyGen.
+4. *(Fait : e-mail de service client = estournedigit@gmail.com.)*
+5. **Budget pub :** montant réel au lancement (Fabrice) ; la répartition 60 / 40 de 5.2 reste une proposition.
+6. **Moyens de paiement** des 6 pays à noter à l'écran ou à faire confirmer par le chat du support Chariow (2.5) ; un pays non confirmé n'est pas ciblé. Vérification d'identité + retrait test de 1 $ vers MTN avant J1.
 7. **Codes promo :** d'accord pour n'en mettre aucun pendant le lancement ?
-8. **Voix off :** la v2 (`promo_voix_off_Fabrice_v2.mp3`, 23/12/2026) dit encore « un groupe d'entraide » : voix off et pub v2 à refaire avec la nouvelle phrase de 03b (Fabrice s'en charge). Leçon 0.1 : `lecon_0-1_voix_off_Fabrice.mp3` = ancien texte, à régénérer (coût annoncé avant) ou à dire face caméra.
+8. **Voix off :** pub v3 faite (`promo_voix_off_Fabrice_v3.mp3`) ; la v2 est périmée, ne pas diffuser. Leçon 0.1 : `lecon_0-1_voix_off_Fabrice.mp3` = ancien texte, à régénérer (coût annoncé avant) ou à dire face caméra.
+9. **Messages WhatsApp 3 (groupes d'autres personnes) et 4 (relance) :** les garder ? Poster soi-même dans un groupe montre ton numéro.
 
 ---
 
